@@ -531,8 +531,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A family restaurant serving Mexican food with an international gourmet touch at km 16.3 of the San Juan del Río–Xilitla road, in Bordo Blanco, about 10 minutes from downtown, in a wood-and-stone house. It serves breakfast and brunch with mimosas, dishes such as octopus or sesame-crusted fish, cocktails and, in season, chiles en nogada. It takes reservations and opens every day from 9 AM.',
   },
   '924d66c1-63b6-5095-9b8d-28989603ae7a': { // Quilombo Grill
-    shortDescription: 'Argentine asado, empanadas and wine downtown',
-    fullDescription: 'An Argentine asado grill downtown, a block from the square, with grilled cuts, empanadas and Argentine wine. It describes itself as relaxed and family-friendly.',
+    shortDescription: 'Argentine grill with a terrace, a block from the square',
+    fullDescription: 'An Argentine-style grill in Plaza La Capilla, at Morelos Norte 5, a block from Plaza Miguel Hidalgo, open since 2016. It grills Sterling Silver steaks and chorizo, and serves empanadas, choripanes, salads and potatoes, with wine. It has a terrace with umbrellas and a view of the church dome, and a family atmosphere. Check the hours before you go.',
   },
   '848836e9-16b7-5d73-ba25-94221ad59621': { // Restaurante Argentino La Tuba
     shortDescription: 'Argentine restaurant with meats, pizza and a kids’ play area',
