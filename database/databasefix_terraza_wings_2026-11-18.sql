@@ -10,8 +10,8 @@
 --   todo lo que puedas comer" ($199); hamburguesas, 1 kg de arrachera para 3 o 4 personas ($420), tostadas de camarón,
 --   cazuela de mariscos, molcajete mar y tierra; micheladas, cantaritos y cubetas de litro ($149); partidos de futbol y
 --   béisbol en pantalla; música en vivo (rock, grupos versátiles, karaoke) los fines de semana -> moderate.
--- Fotos: todo lo que publican son carteles (varios con imágenes que parecen generadas) y las pocas fotos del local llevan
---   su logo o texto encima: se queda la foto genérica.
+-- Fotos: ver databasefix_terraza_wings_fotos_2026-11-18.sql (portada y fotos del local de dic 2024). Al principio se
+--   dejó la genérica porque casi todo lo que publican son carteles.
 BEGIN;
 UPDATE places SET
   name = $v$Terraza Wings$v$,
