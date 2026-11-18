@@ -708,8 +708,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A Mexican restaurant at Av. Juárez Oriente 5, about 170 meters from Plaza Miguel Hidalgo, with an indoor dining room and a garden. It serves pozole, enchiladas and chilaquiles, charcoal-grilled burgers and, on weekends, menudo with handmade tortillas. It has a children’s play area, takes reservations and hosts live music afternoons and special dinners. Check the hours before you go.',
   },
   '4d853372-3004-5594-948d-9ede7923ca4c': { // Casa Suelem
-    shortDescription: 'Contemporary Mexican food with a Mediterranean touch, downtown',
-    fullDescription: 'A contemporary Mexican restaurant with Mediterranean influences, run by chef Adán Flores, on Andador Morelos about 120 meters from Plaza Miguel Hidalgo. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'Mexican fine dining and dry-aged steaks on Andador Morelos',
+    fullDescription: 'Chef Adán Flores’s Mexican fine-dining restaurant at Andador Morelos 21, about 120 meters from Plaza Miguel Hidalgo. Its specialty is dry-aged meat: Black Angus cuts from Argentina, the United States and Mexico on the grill, and Hidalgo-style goat barbacoa, cooked in an earth oven with maguey leaves and served with handmade tortillas. The menu also has tostadas, tamales, a taco tasting menu, house-made pasta and fish. There is a craft cocktail bar and a wine list, brunch on Sundays, and reservations by WhatsApp.',
   },
   '630a4b3d-4b9a-51b8-bcce-8b9b0f34c078': { // Vika Gastrobar
     shortDescription: 'Contemporary Mexican food for adults, with a terrace',
