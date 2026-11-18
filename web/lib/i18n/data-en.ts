@@ -535,8 +535,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'An Argentine-style grill in Plaza La Capilla, at Morelos Norte 5, a block from Plaza Miguel Hidalgo, open since 2016. It grills Sterling Silver steaks and chorizo, and serves empanadas, choripanes, salads and potatoes, with wine. It has a terrace with umbrellas and a view of the church dome, and a family atmosphere. Check the hours before you go.',
   },
   '5b07e8a9-8fba-5c46-8459-76336345eb8a': { // K-18 Grill
-    shortDescription: 'Steaks, bar and terrace, with a kids’ area, toward San Juan del Río',
-    fullDescription: 'A steakhouse and bar on the road to San Juan del Río, five minutes from downtown. It has mixology, a terrace bar and a kids’ area; on Saturdays there is a DJ, and on Sunday afternoons, live saxophone.',
+    shortDescription: 'Grilled steaks and cocktails, on the road to San Juan del Río',
+    fullDescription: 'A grill restaurant on federal highway 120, at km 18, on the way to San Juan del Río and about five minutes from downtown, with a terrace. It serves steaks such as tomahawk, bone marrow, tiraditos, braised oxtail and desserts, with cocktails and wine, and hosts tequila pairing tastings. It takes reservations and opens every day from 1 PM.',
   },
   '05b8540e-e5c6-5b03-83ef-5d7a770fac7d': { // Asadero Ajúa
     shortDescription: 'Mixed grills, steaks and burgers in Bordo Blanco',

@@ -466,6 +466,7 @@ SQL en `database/databasefix_seo_2026-11-16.sql` (aplicado, con respaldo). El de
 - **Los Vitrales** dado de baja (`database/databasefix_los_vitrales_2026-11-18.sql`) a petición del dueño del sitio.
 - **Quilombo Grill** (`database/databasefix_quilombo_grill_2026-11-18.sql`): su Facebook confirma Morelos 5 (Plaza La Capilla) y el 414 273 0761; parrilla argentina desde 2016, cortes Sterling Silver, terraza, `moderate`, redes, cuatro fotos y `content_verified`. Sin horario publicado.
 - **Restaurante Argentino La Tuba** dado de baja (`database/databasefix_la_tuba_2026-11-18.sql`) a petición del dueño del sitio.
+- **K-18 Grill** (`database/databasefix_k18_grill_2026-11-18.sql`): Instagram y Facebook confirman km 18 y el 414 291 7014; horario diario desde las 13 h, cortes y coctelería, terraza, reservaciones, redes, cuatro fotos reales y `content_verified`. Muchas de sus imágenes están marcadas como generadas con IA: no se usaron. Se quitaron "Área de juegos" y "Música en vivo" (sin confirmar).
 - Registro de prospectos sin web o con poca presencia en línea: `docs/negocio/prospectos-presencia-digital.md`.
 - Webs que ese día no respondieron: El Atorón, hotelplazatequis.com (Hotel La Plaza, La Cantina, La Valentina y Las Brasas), hotelstgeorge.mx y pozareal.com.mx (el dominio ya no existe). Quedaron en pendientes.
 
