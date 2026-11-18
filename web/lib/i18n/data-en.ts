@@ -518,10 +518,6 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     shortDescription: 'Homestyle Italian cooking, with a garden and play area',
     fullDescription: 'It describes itself as the first Italian restaurant in Tequisquiapan, with 25 years of traditional, homestyle Italian cooking. It has a garden and open space, a play area for kids, a large parking lot and access for people with reduced mobility, and it welcomes pets. It serves dine-in and takeout, and hosts private events.',
   },
-  '3ad6c1e6-3c85-5936-809d-a5047e3143e4': { // Los Vitrales
-    shortDescription: 'Homestyle breakfasts at Hotel Posada del Virrey',
-    fullDescription: 'The restaurant of Hotel Posada del Virrey, a block from the square. It only serves breakfast, with homestyle cooking.',
-  },
   '553902ff-88c4-59b7-b1eb-9c0eccfd044e': { // El Cortijo
     shortDescription: 'Mexican food at Hotel La Querencia, from breakfast on',
     fullDescription: 'The restaurant of Hotel La Querencia, in the Barrio de San Juan. It calls itself "Tradición mexicana" and serves à la carte breakfast, lunch and dinner every day.',
