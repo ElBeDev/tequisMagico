@@ -563,8 +563,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A ceviche spot in the Fundadores de Hacienda Grande neighborhood, about 500 meters from the square. Check the hours and menu before you go.',
   },
   'b9c19f7d-e2aa-5772-85b6-e73ca0db6006': { // Pozolería Kauil
-    shortDescription: 'Pozole restaurant a block from the square',
-    fullDescription: 'A pozole restaurant on Guillermo Prieto street, a block from the main square. Check the hours before you go.',
+    shortDescription: 'The home of black pozole, a block from the square',
+    fullDescription: 'A pozole restaurant at Guillermo Prieto 10, a block from the main square, that calls itself "the home of black pozole". It serves green, white, red and black pozole, also by the liter to go, and Mexican snacks such as pambazos, enchiladas and tostadas, with aguas frescas like horchata. Check the hours before you go.',
   },
   'a4bfbdc1-4e54-5544-aac9-8492ec73fc4d': { // Terraza Wings (antes Wings Bar)
     shortDescription: 'Sports bar and restaurant for chicken wings, with games and live music',
