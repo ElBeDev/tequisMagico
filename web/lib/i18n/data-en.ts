@@ -740,8 +740,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A restaurant on Juárez Poniente, about 80 meters from Plaza Miguel Hidalgo. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
   },
   '60c6ebb2-1ff9-5f74-97e8-aa3899815dbf': { // Museo del Queso y el Vino
-    shortDescription: 'Cheese and wine museum and restaurant, a block from the square',
-    fullDescription: 'On Salvador Michaus street, about 120 meters from Plaza Miguel Hidalgo. INEGI’s national business directory lists it as a cheese and wine museum and restaurant, and the town’s tourism office restaurant directory links it to Quesos VAI. Check the hours before you go.',
+    shortDescription: 'Quesos VAI restaurant and wine bar, with a patio and wood-fired pizza',
+    fullDescription: 'A Quesos VAI restaurant and wine bar on Salvador Michaus street, about 120 meters from Plaza Miguel Hidalgo, with tables on a patio full of bougainvillea. It serves Mexican dishes and wood-fired pizzas made with Quesos VAI cheese, with regional wine, sweets and beer. Check the hours before you go.',
   },
   '518a2985-d59e-58fe-85ef-168bc9bded15': { // La Taberna Alemana
     shortDescription: 'Tavern on Ezequiel Montes, a block from the square',
