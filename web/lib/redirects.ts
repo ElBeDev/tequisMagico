@@ -13,4 +13,6 @@ export const PLACE_REDIRECTS: Record<string, string> = {
   'la-pila': 'parque-la-pila',
   // 16 nov 2026: "Wine Bar Freixenet" con su nombre real (databasefix_sala_vive_wine_bar_2026-11-16.sql).
   'wine-bar-freixenet': 'sala-vive-wine-bar',
+  // 18 nov 2026: "Wings Bar" con su nombre actual (databasefix_terraza_wings_2026-11-18.sql).
+  'wings-bar': 'terraza-wings',
 };

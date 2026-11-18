@@ -566,9 +566,9 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     shortDescription: 'Pozole restaurant a block from the square',
     fullDescription: 'A pozole restaurant on Guillermo Prieto street, a block from the main square. Check the hours before you go.',
   },
-  'a4bfbdc1-4e54-5544-aac9-8492ec73fc4d': { // Wings Bar
-    shortDescription: 'Chicken wings bar at the junction of the Querétaro road',
-    fullDescription: 'A chicken wings bar at the junction of the roads to Querétaro and Ezequiel Montes, a little over a kilometer from the square. Check the hours before you go.',
+  'a4bfbdc1-4e54-5544-aac9-8492ec73fc4d': { // Terraza Wings (antes Wings Bar)
+    shortDescription: 'Sports bar and restaurant for chicken wings, with games and live music',
+    fullDescription: 'A sports bar and restaurant at the junction of the roads to Querétaro and Ezequiel Montes, a little over a kilometer from the square. It serves chicken wings, boneless wings and snacks, plus burgers, arrachera and seafood such as shrimp tostadas, seafood stew and a surf-and-turf molcajete, with micheladas, cantaritos and beer buckets. It shows games and has live music on weekends; on Wednesdays there is an all-you-can-eat wings, boneless and fries buffet. Open every day from 1 PM to 12:30 AM.',
   },
   'e2b736b6-d82c-5de9-b825-4a12bf787bf6': { // Jäpi
     shortDescription: 'Café and restaurant, from breakfast to lunch',
