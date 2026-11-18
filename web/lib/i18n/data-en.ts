@@ -752,8 +752,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A contemporary open-fire restaurant with a terrace facing Plaza Miguel Hidalgo and the church, on Morelos Norte street. It cooks charcoal-grilled steaks in a Josper oven, such as a 500 g ribeye, and Asian-inspired dishes such as sushi rolls and a ribeye aguachile. The kitchen is open Tuesday to Sunday from 1 PM to 10:30 PM; on weekends it also serves breakfast, and on Saturday nights it turns into a club with a DJ.',
   },
   'a7e10cf4-d15a-50b2-9b37-d5dfbd3034b6': { // Bacha & Co
-    shortDescription: 'Arabic-dough pizza and craft beer, next to the square',
-    fullDescription: 'A pizzeria about 70 meters from Plaza Miguel Hidalgo. It makes pizza on Arabic-style dough and, according to its tourism office listing, pairs it with more than 40 Mexican craft beers. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'Pizza and craft beer with a terrace, a block from the square',
+    fullDescription: 'A pizza and beer place at 20 de Noviembre 2A, about 70 meters from Plaza Miguel Hidalgo, with tables on the pedestrian street and a covered terrace. It makes Arabic-style-dough pizzas, such as the vegetable one or serrano ham with olives, and grilled sausages with its own sauerkraut; according to its tourism office listing, it has more than 40 Mexican craft beers to go with them, and it also serves wine. It used to be called Bashir & Co. Check the hours before you go.',
   },
   '7cc36f3b-e137-54f4-885b-670be2c9749d': { // Lula's Pizza, Pasta & Salad
     shortDescription: 'Thin, crispy, crustless pizza, pasta and salads in La Magdalena',
