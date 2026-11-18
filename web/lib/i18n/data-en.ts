@@ -748,8 +748,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Seckbach Haus, a German family tavern and restaurant on Ezequiel Montes street, across from Mercado Guadalupano and about 120 meters from Plaza Miguel Hidalgo. Its social media shows German-style sausages and hot dogs, pork knuckle, salads, cheese fondue and cheese and cold-cut boards, with imported and craft beer and Mexican wines. Check the hours before you go.',
   },
   'afd3bca6-5d48-58f7-938a-e25e4629d9f9': { // Tres Cuartos Cocina de Brasa
-    shortDescription: 'Wood-fire cooking with an Asian touch, and DJs on weekends',
-    fullDescription: 'A restaurant cooking over an open fire, with Asian-inspired dishes, about 50 meters from Plaza Miguel Hidalgo. According to its tourism office listing, it serves breakfast on weekends and has DJs on Friday and Saturday nights from 9 pm. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'Open-fire cooking with a terrace facing the square, and a club on Saturdays',
+    fullDescription: 'A contemporary open-fire restaurant with a terrace facing Plaza Miguel Hidalgo and the church, on Morelos Norte street. It cooks charcoal-grilled steaks in a Josper oven, such as a 500 g ribeye, and Asian-inspired dishes such as sushi rolls and a ribeye aguachile. The kitchen is open Tuesday to Sunday from 1 PM to 10:30 PM; on weekends it also serves breakfast, and on Saturday nights it turns into a club with a DJ.',
   },
   'a7e10cf4-d15a-50b2-9b37-d5dfbd3034b6': { // Bacha & Co
     shortDescription: 'Arabic-dough pizza and craft beer, next to the square',
