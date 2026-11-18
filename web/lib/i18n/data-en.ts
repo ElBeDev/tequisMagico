@@ -534,10 +534,6 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     shortDescription: 'Argentine grill with a terrace, a block from the square',
     fullDescription: 'An Argentine-style grill in Plaza La Capilla, at Morelos Norte 5, a block from Plaza Miguel Hidalgo, open since 2016. It grills Sterling Silver steaks and chorizo, and serves empanadas, choripanes, salads and potatoes, with wine. It has a terrace with umbrellas and a view of the church dome, and a family atmosphere. Check the hours before you go.',
   },
-  '848836e9-16b7-5d73-ba25-94221ad59621': { // Restaurante Argentino La Tuba
-    shortDescription: 'Argentine restaurant with meats, pizza and a kids’ play area',
-    fullDescription: 'An Argentine restaurant in the El Pedregal neighborhood, also listed as Villa Romántica La Tuba. The menu includes meats, empanadas, pizza, pasta, burgers, chicken, surf and turf, salads, soups, wine, desserts and coffee. It has parking, wifi and a play area for kids.',
-  },
   '5b07e8a9-8fba-5c46-8459-76336345eb8a': { // K-18 Grill
     shortDescription: 'Steaks, bar and terrace, with a kids’ area, toward San Juan del Río',
     fullDescription: 'A steakhouse and bar on the road to San Juan del Río, five minutes from downtown. It has mixology, a terrace bar and a kids’ area; on Saturdays there is a DJ, and on Sunday afternoons, live saxophone.',

@@ -465,6 +465,7 @@ SQL en `database/databasefix_seo_2026-11-16.sql` (aplicado, con respaldo). El de
 - **Restaurante Gourmet La Doña** (`database/databasefix_la_dona_2026-11-18.sql`): sus cuentas confirman la carretera km 16.3 y el 414 690 3855; horario diario desde las 9 (cierra 21, 20 o 18 h según el día), desayunos y brunch, reservaciones, `moderate`, redes, tres fotos (fachada, pulpo, pescado; las dos últimas recortadas) y `content_verified`. Su Facebook publica imágenes marcadas como "Contenido de IA": no se usaron.
 - **Los Vitrales** dado de baja (`database/databasefix_los_vitrales_2026-11-18.sql`) a petición del dueño del sitio.
 - **Quilombo Grill** (`database/databasefix_quilombo_grill_2026-11-18.sql`): su Facebook confirma Morelos 5 (Plaza La Capilla) y el 414 273 0761; parrilla argentina desde 2016, cortes Sterling Silver, terraza, `moderate`, redes, cuatro fotos y `content_verified`. Sin horario publicado.
+- **Restaurante Argentino La Tuba** dado de baja (`database/databasefix_la_tuba_2026-11-18.sql`) a petición del dueño del sitio.
 - Registro de prospectos sin web o con poca presencia en línea: `docs/negocio/prospectos-presencia-digital.md`.
 - Webs que ese día no respondieron: El Atorón, hotelplazatequis.com (Hotel La Plaza, La Cantina, La Valentina y Las Brasas), hotelstgeorge.mx y pozareal.com.mx (el dominio ya no existe). Quedaron en pendientes.
 
