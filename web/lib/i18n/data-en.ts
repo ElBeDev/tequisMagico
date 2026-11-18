@@ -531,8 +531,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'The restaurant of Hotel Boutique La Granja, downtown. It serves traditional Mexican food to hotel guests and the general public.',
   },
   '7c0e8fd6-6315-57a0-a669-b174f4cca683': { // Restaurante Gourmet La Doña
-    shortDescription: 'Mexican food with gourmet touches, in Bordo Blanco',
-    fullDescription: 'A family-run restaurant on the road to San Juan del Río, in Bordo Blanco, about 10 minutes from downtown. Its cooking starts from Mexican dishes and combines them with international gourmet cuisine.',
+    shortDescription: 'Mexican food with a gourmet touch, on the road to San Juan del Río',
+    fullDescription: 'A family restaurant serving Mexican food with an international gourmet touch at km 16.3 of the San Juan del Río–Xilitla road, in Bordo Blanco, about 10 minutes from downtown, in a wood-and-stone house. It serves breakfast and brunch with mimosas, dishes such as octopus or sesame-crusted fish, cocktails and, in season, chiles en nogada. It takes reservations and opens every day from 9 AM.',
   },
   '924d66c1-63b6-5095-9b8d-28989603ae7a': { // Quilombo Grill
     shortDescription: 'Argentine asado, empanadas and wine downtown',
