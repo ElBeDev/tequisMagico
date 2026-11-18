@@ -804,8 +804,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A home-style bistro in Plaza Los Arcos, across from Parque La Pila, about 400 meters from Plaza Miguel Hidalgo. It serves breakfast and lunch, with a terrace and an indoor dining room. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
   },
   'f7411445-4450-5f35-acd8-98e2e5cd9e79': { // Gorditas Las Crucitas
-    shortDescription: 'Gorditas and traditional Querétaro food on Juárez Poniente',
-    fullDescription: 'Gorditas and traditional Querétaro food on Juárez Poniente, about 600 meters from Plaza Miguel Hidalgo. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'Griddle-made gorditas with fifteen fillings, on Juárez Poniente',
+    fullDescription: 'Gorditas and traditional Querétaro food at Av. Juárez Poniente 96, about 600 meters from Plaza Miguel Hidalgo, with a dining room and a patio with wooden tables. The gorditas are made on the comal and filled with any of fifteen guisos, such as migajas, picadillo, rajas con crema, tinga, chicharrón in salsa, huitlacoche or squash blossom; there is also coffee, juice and brownies. You can order by phone for pickup. Open Thursday to Monday in the morning.',
   },
   '9f7c6f4b-7ba2-5e57-8dd5-bd2240660c95': { // La Antigua
     shortDescription: 'Family restaurant with a terrace on highway 120',
