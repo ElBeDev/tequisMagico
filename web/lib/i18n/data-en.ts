@@ -704,8 +704,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A Mexican restaurant on Juárez Poniente, about 40 meters from Plaza Miguel Hidalgo. It describes itself as family-friendly. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
   },
   'fb8a71ab-3f14-5897-b37e-70e2db586dd2': { // Casa Rafaela
-    shortDescription: 'Mexican food with a garden and a play area, near the square',
-    fullDescription: 'A Mexican restaurant with a garden, about 170 meters from Plaza Miguel Hidalgo. Its tourism office listing mentions a children’s play area, wine and cocktails, and on weekends pancita with handmade tortillas, quesadillas and bread with organic coffee. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'Mexican food with a garden, live music and a play area, near the square',
+    fullDescription: 'A Mexican restaurant at Av. Juárez Oriente 5, about 170 meters from Plaza Miguel Hidalgo, with an indoor dining room and a garden. It serves pozole, enchiladas and chilaquiles, charcoal-grilled burgers and, on weekends, menudo with handmade tortillas. It has a children’s play area, takes reservations and hosts live music afternoons and special dinners. Check the hours before you go.',
   },
   '4d853372-3004-5594-948d-9ede7923ca4c': { // Casa Suelem
     shortDescription: 'Contemporary Mexican food with a Mediterranean touch, downtown',
