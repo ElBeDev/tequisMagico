@@ -712,8 +712,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Chef Adán Flores’s Mexican fine-dining restaurant at Andador Morelos 21, about 120 meters from Plaza Miguel Hidalgo. Its specialty is dry-aged meat: Black Angus cuts from Argentina, the United States and Mexico on the grill, and Hidalgo-style goat barbacoa, cooked in an earth oven with maguey leaves and served with handmade tortillas. The menu also has tostadas, tamales, a taco tasting menu, house-made pasta and fish. There is a craft cocktail bar and a wine list, brunch on Sundays, and reservations by WhatsApp.',
   },
   '630a4b3d-4b9a-51b8-bcce-8b9b0f34c078': { // Vika Gastrobar
-    shortDescription: 'Contemporary Mexican food for adults, with a terrace',
-    fullDescription: 'A gastrobar serving Mexican food with a contemporary touch, about 60 meters from Plaza Miguel Hidalgo. Its tourism office listing says it is meant for adults and has a terrace and cocktails. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'Gastrobar with a terrace: seasonal Mexican food, brunch and cocktails',
+    fullDescription: 'A gastrobar with a covered terrace at Andador Morelos 13, about 60 meters from Plaza Miguel Hidalgo. It serves contemporary Mexican food with seasonal dishes, breakfast and brunch such as chilaquiles, French toast and cinnamon rolls, coffee and craft cocktails. It hosts live music nights, wine tastings and special dinners, and takes reservations on WhatsApp. Check the hours before you go.',
   },
   '3916bf0d-1cb0-540c-90af-9744c61dcda0': { // Cilantro y Perejil
     shortDescription: 'Restaurant and bar a block from the square',
