@@ -800,8 +800,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A restaurant of land, sea and wood-fire cooking at Ezequiel Montes 140, about 380 meters from Plaza Miguel Hidalgo, with tables in a garden under the trees. It serves steaks such as rib eye and arrachera (skirt steak), seafood and aguachile, burgers and seasonal dishes, with wine and beer; on Saturdays and Sundays, 9 AM to noon, there’s a breakfast buffet. It has a kids’ play area, welcomes pets, shows sports games and has live music some weekends; it also hosts holiday parties and private events. Reservations at 414 107 8866. Check the hours before you go.',
   },
   'f0b00918-f14b-54b4-b73b-bfab4434e882': { // Cuatro Barrios Bistró Kitchen
-    shortDescription: 'Home-style bistro for breakfast and lunch, across from Parque La Pila',
-    fullDescription: 'A home-style bistro in Plaza Los Arcos, across from Parque La Pila, about 400 meters from Plaza Miguel Hidalgo. It serves breakfast and lunch, with a terrace and an indoor dining room. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'Breakfast and brunch bistro across from Parque La Pila',
+    fullDescription: 'A Mexican bistro in Plaza Los Arcos, units 3 and 4, across from Parque La Pila and about 400 meters from Plaza Miguel Hidalgo. It serves breakfast and brunch made to order, such as avocado toast with egg, pancakes, salads and tortas like the cochinita one, with coffee, fruit or juice, and chiles en nogada in season. Wednesdays are brunch days. Check the hours before you go.',
   },
   'f7411445-4450-5f35-acd8-98e2e5cd9e79': { // Gorditas Las Crucitas
     shortDescription: 'Griddle-made gorditas with fifteen fillings, on Juárez Poniente',
