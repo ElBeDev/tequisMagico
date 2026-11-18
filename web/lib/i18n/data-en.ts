@@ -760,8 +760,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A pizzeria on Andador Independencia, about 100 meters from Plaza Miguel Hidalgo. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
   },
   '7cc36f3b-e137-54f4-885b-670be2c9749d': { // Lula's Pizza, Pasta & Salad
-    shortDescription: 'Pizza and pasta in Barrio de la Magdalena',
-    fullDescription: 'A pizzeria in Barrio de la Magdalena, a little over a kilometer from Plaza Miguel Hidalgo, serving pizza, pasta and salads. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'Thin, crispy, crustless pizza, pasta and salads in La Magdalena',
+    fullDescription: 'A pizzeria at General Arteaga 36 in Barrio de la Magdalena, a little over a kilometer from Plaza Miguel Hidalgo, open since 2017. Its pizzas are thin and crispy with no crust edge, in medium or large, in fifteen varieties, from margherita to al pastor, arrachera, serrano ham with cranberries or shrimp. It also serves pasta, salads, burgers, wings, boneless wings, fajitas, milanesa and empanadas, and takes delivery orders on WhatsApp. Open Tuesday to Sunday, afternoons and evenings.',
   },
   '5e8db98d-5729-5621-ac04-7d865e959220': { // Idearte Café
     shortDescription: 'Specialty coffee shop and roastery at Madero and Colegio Militar',
