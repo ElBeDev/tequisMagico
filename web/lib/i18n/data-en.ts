@@ -720,8 +720,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A Mexican restaurant and bar, open since 1997, that moved in April 2026 to the upper floor of Hotel Casa Blanca at 5 de Mayo 6, about 150 meters from Plaza Miguel Hidalgo. It has a dining room and a balcony overlooking the street. It serves breakfast and brunch, Mexican food and, in season, chiles en nogada. Check the hours before you go.',
   },
   '6a55e6e8-3157-5406-8be6-966da5449be2': { // El Rincón de Tequis
-    shortDescription: 'Restaurant on Andador Morelos, a block from the square',
-    fullDescription: 'A restaurant at the corner of Andador Morelos and 5 de Mayo, about 130 meters from Plaza Miguel Hidalgo. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'Breakfast and Mexican food on the corner of Morelos and 5 de Mayo',
+    fullDescription: 'A family Mexican restaurant on the corner of Andador Morelos 20 and 5 de Mayo, about 130 meters from Plaza Miguel Hidalgo, with tables inside and outdoors. It serves breakfast as a set or à la carte, such as enchiladas queretanas, omelettes, eggs any style, chilaquiles and machaca with eggs, with fruit, juice, coffee and hot chocolate, and Mexican food from midday, such as tortilla soup. Open every day except Wednesday: breakfast from 9 AM to 1 PM and lunch from 1 PM.',
   },
   '6fc34abf-c13a-52e3-8ff2-adbcaf897ac8': { // Santo Tomate
     shortDescription: 'Restaurant and bar with breakfast, a weekend buffet and pizza',
