@@ -764,8 +764,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A pizzeria in Barrio de la Magdalena, a little over a kilometer from Plaza Miguel Hidalgo, serving pizza, pasta and salads. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
   },
   '5e8db98d-5729-5621-ac04-7d865e959220': { // Idearte Café
-    shortDescription: 'Specialty coffee and roaster, a block from the square',
-    fullDescription: 'A specialty coffee shop that roasts its own beans and sells them to take home, on Guillermo Prieto street about 120 meters from Plaza Miguel Hidalgo. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'Specialty coffee shop and roastery at Madero and Colegio Militar',
+    fullDescription: 'A specialty coffee shop and roastery at Francisco I. Madero 7A, on the corner of Heroico Colegio Militar, about 450 meters from Plaza Miguel Hidalgo. It works with organic coffee bought directly from growers’ organizations, in natural, honey and washed processes, and serves it hot or iced or sells it as whole beans or ground. It hosts guided coffee tastings by reservation. Its coffee is also served at Nuestra Rompopería, on the highway toward Bernal. Check the hours before you go.',
   },
   '8cb4cb03-a520-519a-a8ca-ce88ef17f3a5': { // La Puerta
     shortDescription: 'Restaurant and café on Juárez Poniente, next to the square',
