@@ -732,8 +732,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Italian restaurant at Niños Héroes 4, about 70 meters from Plaza Miguel Hidalgo, with an arched dining room and tablecloths. It makes pasta such as penne all’amatriciana, pizzas, risotto, antipasti and salads, with tiramisu for dessert and a wine list. It’s open Wednesday to Monday, 2 to 8 PM; closed on Tuesdays. It takes reservations and delivers.',
   },
   'c14f7db9-0727-51c2-b58f-89c39f7b571d': { // Mágico Tequis
-    shortDescription: 'Restaurant, café and bar on Juárez Poniente, next to the square',
-    fullDescription: 'A restaurant, café and bar about 100 meters from Plaza Miguel Hidalgo. Its online menu has breakfast, baguettes, pizzas, lunch and dinner dishes, and cocktails. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'Family restaurant and bar with over 100 dishes, on Juárez',
+    fullDescription: 'A family restaurant and bar at Av. Juárez 16, about 100 meters from Plaza Miguel Hidalgo, with tables outside under its awning. Open since 2013, it boasts more than 100 chef-driven dishes: set breakfasts from 7 AM to noon, such as chilaquiles, enfrijoladas and molletes, and more elaborate ones such as eggs Benedict or baked eggs with shrimp; plus mixed grills, steaks, shrimp, pasta and fondue, with micheladas, mojitos and milkshakes. It is pet friendly, delivers, and is open every day from 7 AM to 10 PM.',
   },
   'a523851f-5b74-5f79-bde5-bc11a60d8e58': { // Piadina Beer & Kitchen
     shortDescription: 'Food and beer on Juárez Poniente, next to the square',
