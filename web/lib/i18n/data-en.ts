@@ -699,10 +699,6 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     shortDescription: 'Hidalgo-style pit barbecue and carne asada, 300 meters from the square',
     fullDescription: 'A restaurant, bar and grill about 300 meters from Plaza Miguel Hidalgo. Its specialty is Hidalgo-style barbacoa cooked in an earth pit, and in the afternoons it serves carne asada. It is listed in INEGI’s national business directory (DENUE).',
   },
-  '12f8dd77-d78f-513a-9033-58a14a6d4865': { // El Regocijo
-    shortDescription: 'Mexican cuisine on Andador Independencia, next to the square',
-    fullDescription: 'A restaurant on Andador Independencia, about 60 meters from Plaza Miguel Hidalgo. INEGI’s national business directory lists it as "El Regocijo Alta Cocina Mexicana", and it also appears in the town’s tourism office directory. Check the hours before you go.',
-  },
   '8f1db728-d1ad-518d-9fb7-bdd1af0deb06': { // Sabor a Mí
     shortDescription: 'Mexican food in a family setting, steps from the square',
     fullDescription: 'A Mexican restaurant on Juárez Poniente, about 40 meters from Plaza Miguel Hidalgo. It describes itself as family-friendly. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
