@@ -812,8 +812,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Family restaurant on federal highway 120, at km 21.5, in the Adolfo López Mateos neighborhood, about 770 meters from Plaza Miguel Hidalgo. It has a large dining room and a terrace for watching the sunset, and opens at 8 AM with breakfast; it also serves club sandwiches, melted cheese with chistorra and mixed drinks. It doesn’t publish full hours or prices: check before you go.',
   },
   'f45cea0b-b303-5a75-9090-975e85c3a0b6': { // Estación 31
-    shortDescription: 'Restaurant on Ezequiel Montes, toward Parque La Pila',
-    fullDescription: 'A restaurant on Ezequiel Montes street, about 300 meters from Plaza Miguel Hidalgo. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'Restaurant and terrace with a wood-fired oven, breakfast and pizza, by Parque La Pila',
+    fullDescription: 'A family restaurant and terrace on Ezequiel Montes street, about 300 meters from Plaza Miguel Hidalgo, overlooking Parque La Pila. Since 2021 it has baked pizza and bread in a wood-fired oven; it serves breakfast and brunch, such as chilaquiles and conchas with coffee, plus burgers, pasta and molcajetes. On Wednesdays there is a pizza, pasta and salad buffet; it shows games and welcomes pets on the terrace. It has another branch in Peña de Bernal. Check the hours before you go.',
   },
   '3383db50-565a-51b9-a480-00c4b4a1279c': { // Camino a Bremen
     shortDescription: 'Wood-fired pizza, fresh pasta and artisan bread',
