@@ -755,10 +755,6 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     shortDescription: 'Arabic-dough pizza and craft beer, next to the square',
     fullDescription: 'A pizzeria about 70 meters from Plaza Miguel Hidalgo. It makes pizza on Arabic-style dough and, according to its tourism office listing, pairs it with more than 40 Mexican craft beers. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
   },
-  '61e21d55-a3fa-5d35-befa-01700d635fb4': { // Gerardo's Video Pizza
-    shortDescription: 'Pizzeria on Andador Independencia, next to the square',
-    fullDescription: 'A pizzeria on Andador Independencia, about 100 meters from Plaza Miguel Hidalgo. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
-  },
   '7cc36f3b-e137-54f4-885b-670be2c9749d': { // Lula's Pizza, Pasta & Salad
     shortDescription: 'Thin, crispy, crustless pizza, pasta and salads in La Magdalena',
     fullDescription: 'A pizzeria at General Arteaga 36 in Barrio de la Magdalena, a little over a kilometer from Plaza Miguel Hidalgo, open since 2017. Its pizzas are thin and crispy with no crust edge, in medium or large, in fifteen varieties, from margherita to al pastor, arrachera, serrano ham with cranberries or shrimp. It also serves pasta, salads, burgers, wings, boneless wings, fajitas, milanesa and empanadas, and takes delivery orders on WhatsApp. Open Tuesday to Sunday, afternoons and evenings.',
