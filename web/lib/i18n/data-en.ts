@@ -736,8 +736,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A family restaurant and bar at Av. Juárez 16, about 100 meters from Plaza Miguel Hidalgo, with tables outside under its awning. Open since 2013, it boasts more than 100 chef-driven dishes: set breakfasts from 7 AM to noon, such as chilaquiles, enfrijoladas and molletes, and more elaborate ones such as eggs Benedict or baked eggs with shrimp; plus mixed grills, steaks, shrimp, pasta and fondue, with micheladas, mojitos and milkshakes. It is pet friendly, delivers, and is open every day from 7 AM to 10 PM.',
   },
   'a523851f-5b74-5f79-bde5-bc11a60d8e58': { // Piadina Beer & Kitchen
-    shortDescription: 'Food and beer on Juárez Poniente, next to the square',
-    fullDescription: 'A restaurant on Juárez Poniente, about 80 meters from Plaza Miguel Hidalgo. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'Italian-inspired piadinas, pizza and craft beer next to the square',
+    fullDescription: 'Chef Samantha Aguirre’s Italian-inspired restaurant at Av. Juárez Poniente 8, about 80 meters from Plaza Miguel Hidalgo. Its specialty is the piadina, a flatbread of wheat flour and olive oil cooked to order on the griddle and filled; it also serves starters to share, such as patatas bravas, serrano ham croquettes and boards of regional cheeses and cold cuts, salads, pizzas and sandwiches, with Mexican, craft and imported beer. There are vegetarian options and reservations by phone. Open Wednesday to Sunday from 2 PM.',
   },
   '60c6ebb2-1ff9-5f74-97e8-aa3899815dbf': { // Museo del Queso y el Vino
     shortDescription: 'Quesos VAI restaurant and wine bar, with a patio and wood-fired pizza',

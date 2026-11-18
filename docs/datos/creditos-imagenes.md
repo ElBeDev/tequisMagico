@@ -270,6 +270,15 @@ De su web propia, [sites.google.com/view/temazcaltonatiuiquzayampa](https://site
 | `temazcal-tonatiu-hierbas.jpg` | Hierbas y piedras ("Plantas") |
 | `temazcal-tonatiu-vapor.jpg` | Vapor dentro del temazcal |
 
+## Piadina Beer & Kitchen (18 nov 2026)
+
+Dos fotos de su web propia ([lapiadinakitchen.wixsite.com/piadina](https://lapiadinakitchen.wixsite.com/piadina/galeria)), que da el teléfono 55 1011 8296 y la dirección Av. Juárez Poniente 8 de la base. Se descartaron las de la galería con carteles o con clientes.
+
+| Lugar | Archivo | Página de origen | Archivo original |
+|---|---|---|---|
+| Piadina Beer & Kitchen | `piadina-pizza.jpg` | [Galería](https://lapiadinakitchen.wixsite.com/piadina/galeria) (recortada para quitar la marca "PIADINA") | [original](https://static.wixstatic.com/media/3acc4c_8c5fd3f3651f4130b7f0becb91a1b964~mv2.jpg) |
+| Piadina Beer & Kitchen | `piadina-cerveza.jpg` | [Galería](https://lapiadinakitchen.wixsite.com/piadina/galeria) | [original](https://static.wixstatic.com/media/3acc4c_4a82e7e843d045d0b42c6a2720c3abf0~mv2.png) |
+
 ## Fotos de cuentas oficiales en redes (16 nov 2026)
 
 Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, dirección o web coinciden con los del negocio. Se descartan las imágenes que Facebook o Instagram marcan como "Contenido generado con IA", los carteles, las de banco y aquellas donde el protagonista es un cliente. Sin permiso escrito todavía, igual que las de webs propias.
