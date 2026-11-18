@@ -744,8 +744,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A Quesos VAI restaurant and wine bar on Salvador Michaus street, about 120 meters from Plaza Miguel Hidalgo, with tables on a patio full of bougainvillea. It serves Mexican dishes and wood-fired pizzas made with Quesos VAI cheese, with regional wine, sweets and beer. Check the hours before you go.',
   },
   '518a2985-d59e-58fe-85ef-168bc9bded15': { // La Taberna Alemana
-    shortDescription: 'Tavern on Ezequiel Montes, a block from the square',
-    fullDescription: 'A tavern on Ezequiel Montes street, about 120 meters from Plaza Miguel Hidalgo. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    shortDescription: 'German family tavern and restaurant next to Mercado Guadalupano',
+    fullDescription: 'Seckbach Haus, a German family tavern and restaurant on Ezequiel Montes street, across from Mercado Guadalupano and about 120 meters from Plaza Miguel Hidalgo. Its social media shows German-style sausages and hot dogs, pork knuckle, salads, cheese fondue and cheese and cold-cut boards, with imported and craft beer and Mexican wines. Check the hours before you go.',
   },
   'afd3bca6-5d48-58f7-938a-e25e4629d9f9': { // Tres Cuartos Cocina de Brasa
     shortDescription: 'Wood-fire cooking with an Asian touch, and DJs on weekends',
