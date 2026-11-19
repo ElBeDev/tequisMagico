@@ -359,8 +359,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A family hotel opened in 2011 at Av. Juárez Oriente 113, in the Barrio de la Magdalena, 1.4 km from Plaza Miguel Hidalgo. Its white, tile-roofed villas surround gardens and heated pools with loungers, and it has a hot tub, spa, gym, kids’ play area and parking, plus Las Tejas restaurant for mixed grills. Suites range from the Junior to the Master, with a king bed, hot tub and fireplace. On the same grounds is Las Hadas, an events hall and garden for up to 250 people. It offers free transportation within town and you can book on its website or by WhatsApp.',
   },
   '180cf741-c189-5561-946f-0b05d6792ee2': { // Hotel del Parque
-    shortDescription: 'Hotel in Cerrada de Camelinas, 400 m from the main square',
-    fullDescription: 'Hotel at Cerrada de Camelinas 1, Centro, about 400 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 4-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Hotel open since 1990 with a courtyard, pool and restaurant, 400 m from the main square',
+    fullDescription: 'A hotel open since 1990 at Cerrada de Camelinas 1, downtown, about 400 meters from Plaza Miguel Hidalgo. Its rooms, with wood-beamed ceilings, surround a courtyard with a fountain and plants, and it has a pool, restaurant, WiFi and parking; some rooms have a hot tub. It hosts dinners on the terrace and live music nights. Book by phone or WhatsApp.',
   },
   '2d75097d-6da3-57a5-bb10-13a3e7a179cd': { // Hotel La Rinconada
     shortDescription: 'Hotel in Avenida Juárez Oriente, 500 m from the main square',

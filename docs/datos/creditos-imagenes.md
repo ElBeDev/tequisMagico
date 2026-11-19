@@ -503,6 +503,12 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Posada de Don Juan | `posada-don-juan-sala.jpg` | [Facebook, feb 2022](https://www.facebook.com/photo.php?fbid=365253215443235) (ídem) | Misma cuenta |
 | Posada de Don Juan | `posada-don-juan-recepcion.jpg` | [Instagram, 18 dic 2021](https://www.instagram.com/p/CXo7Coes8_h/) (recortada para quitar el texto) | Misma cuenta |
 | Posada de Don Juan | `posada-don-juan-habitacion-familiar.jpg` | [Facebook, feb 2022](https://www.facebook.com/photo.php?fbid=368787648423125) (ídem) | Misma cuenta |
+| Hotel del Parque | `hotel-del-parque-alberca.jpg` | [Facebook Hotel del Parque.](https://www.facebook.com/photo.php?fbid=1504591448338669) | 414 273 0938, igual a la base y a su web en construcción |
+| Hotel del Parque | `hotel-del-parque-patio.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1392751286189353) | Misma cuenta |
+| Hotel del Parque | `hotel-del-parque-habitacion.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1392751279522687) | Misma cuenta |
+| Hotel del Parque | `hotel-del-parque-habitacion-vigas.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1399034008894414) | Misma cuenta |
+| Hotel del Parque | `hotel-del-parque-sala.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1392751292856019) | Misma cuenta |
+| Hotel del Parque | `hotel-del-parque-jacuzzi.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1240770458054104) | Misma cuenta |
 
 ## Hotel La Querencia (18 nov 2026)
 
