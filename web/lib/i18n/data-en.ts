@@ -547,8 +547,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A pizzeria at Morelos Norte 4, a few steps from the Plaza Miguel Hidalgo, with a dining room and a patio with plants and wooden tables. The pizza is rustic, baked in a stone oven and built to taste with ingredients from the region, from basil, corn or seasonal arugula to cochinita pibil, goat cheese, poblano strips, serrano ham or shrimp; there are also calzones, salads, jocoque, sandwiches on rustic bread baked in house and a sweet hazelnut-cream calzone. It takes reservations and orders by phone, with delivery. Closed on Tuesdays.',
   },
   'f0eafec4-b696-5f8f-a480-a8a8d46b9250': { // Caterin Pizzería Ristorante
-    shortDescription: 'Italian food and pizza, pet friendly, on the way to Ezequiel Montes',
-    fullDescription: 'An Italian restaurant and pizzeria about 10 minutes from downtown, on the road to Ezequiel Montes. Every dish is made to order, pets are welcome and there is parking.',
+    shortDescription: 'Pizza, pasta and Italian food, pet friendly, on the way to Ezequiel Montes',
+    fullDescription: 'An Italian restaurant and pizzeria on the road to Ezequiel Montes, at km 23 in Hacienda Grande, about 10 minutes from downtown, in a glass-fronted building with a large dining room. It serves pizzas such as quattro stagioni, rustic and vegetarian, focaccia, pastas such as four-cheese or frutti di mare, grilled salmon and salads. Pets are welcome and you can order to take away. Open Wednesday to Sunday from 1:30 PM.',
   },
   '056270a8-94c2-529f-ac0d-917cf21cc15b': { // La Chevicheria
     shortDescription: 'Ceviche spot in Fundadores de Hacienda Grande',
