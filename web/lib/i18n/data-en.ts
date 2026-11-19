@@ -877,8 +877,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Hotel on Avenida Juárez Oriente, Barrio de los Tepetates, about 1.3 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 4-star rating in 2025, in the state tourism directory and in INEGI’s national business directory (DENUE). It has no website of its own, so confirm services and rates by phone before booking.',
   },
   '6e68052e-c976-56d0-83aa-268c86ffd514': { // Hotel Casa Jasave
-    shortDescription: 'Hotel on Avenida Juárez Oriente, 130 m from the main square',
-    fullDescription: 'Hotel at Av. Juárez Oriente 5, Centro, about 130 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 4-star rating in 2025, and in INEGI’s national business directory (DENUE). It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'An 11-room hotel on Juárez Oriente, 130 m from the main square',
+    fullDescription: 'A small hotel at Av. Juárez Oriente 5, downtown, about 130 meters from Plaza Miguel Hidalgo. It has 11 rooms with queen and king beds, three of them with a balcony, and a lobby with a sitting area by the front desk. It is listed in the municipal tourism office’s 2025 lodging directory. It has no website and its Facebook is rarely updated, so confirm rates and availability by phone before booking.',
   },
   'df76488d-a5f9-5b52-b25c-eb15d1d279db': { // Hotel Boutique M&F
     shortDescription: 'Boutique hotel on Heroico Colegio Militar, 500 m from the main square',
