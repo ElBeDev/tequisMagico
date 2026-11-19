@@ -251,8 +251,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'The rooftop of K’puchinos, with cocktails and views over the town center; a good spot for the sunset. It has karaoke some nights and brunch on weekends. Its hours change, so check before you go.',
   },
   '6ba8d481-2d1b-51dd-a86e-c3f04cb5191f': { // Pizzas Don Rigo
-    shortDescription: 'Local pizzeria on Juárez Poniente',
-    fullDescription: 'Local Tequisquiapan pizzeria, with its main shop on Juárez Poniente and a second branch. Check hours and phone before you go.',
+    shortDescription: 'The town’s traditional pizzeria, on Juárez Poniente',
+    fullDescription: 'Tequisquiapan’s traditional pizzeria, at Av. Juárez Poniente 102, next to Gorditas Las Crucitas, about 600 meters from the square. It serves house pizzas such as Mexican, American, Hawaiian and pepperoni, which its board offers half and half, and it has outdoor tables; you can also order by phone for pickup. It has a branch on Calle Campesinos de América, with delivery.',
   },
   '4133a23e-60d8-5e22-9d5a-88753a7c5d71': { // Vinícola San Juanito
     shortDescription: 'Boutique winery with tastings and views of the Peña de Bernal',
