@@ -481,6 +481,12 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | La Casa Roja | `la-casa-roja-habitacion.jpg` | [Instagram, 14 may 2024](https://www.instagram.com/p/C69sWj4yy3s/) | Misma cuenta |
 | La Casa Roja | `la-casa-roja-billar.jpg` | [Instagram, 14 may 2024](https://www.instagram.com/p/C69qOhihNdh/) | Misma cuenta |
 | Hotel Casa Frida | `casa-frida-mesa.jpg` | [Facebook Casa Frida Hotel Boutique, 11 feb 2023](https://www.facebook.com/photo.php?fbid=148208948094764) | 442 300 2501, igual a la base. El anuncio de Airbnb "Casa Frida" no se pudo ligar al hotel |
+| Cabañas Quinta Rancho Viejo | `quinta-rancho-viejo-alberca.jpg` | [Instagram @quintaranchoviejo, 11 oct 2025](https://www.instagram.com/p/DPsDZtrD3JV/) | Sus publicaciones de 2018-2023 dan el 414 219 6469 de la base; hoy el 414 122 8246, igual que su Facebook |
+| Cabañas Quinta Rancho Viejo | `quinta-rancho-viejo-cabanas.jpg` | [Instagram, 23 oct 2025](https://www.instagram.com/p/DQKiM6Vj-ms/) | Misma cuenta |
+| Cabañas Quinta Rancho Viejo | `quinta-rancho-viejo-recamara.jpg` | [Instagram, 10 oct 2025](https://www.instagram.com/p/DPothS-jnU5/) | Misma cuenta |
+| Cabañas Quinta Rancho Viejo | `quinta-rancho-viejo-cabana.jpg` | [Instagram, 11 oct 2025](https://www.instagram.com/p/DPsEo8-j_gH/) | Misma cuenta |
+| Cabañas Quinta Rancho Viejo | `quinta-rancho-viejo-recamara2.jpg` | [Instagram, 25 oct 2025](https://www.instagram.com/p/DQPjfq1Dxzl/) | Misma cuenta |
+| Cabañas Quinta Rancho Viejo | `quinta-rancho-viejo-comedor.jpg` | [Instagram, 11 dic 2023](https://www.instagram.com/p/C0tuOiBOo7b/) | Misma cuenta |
 
 ## Hotel La Querencia (18 nov 2026)
 

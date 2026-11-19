@@ -889,8 +889,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Hotel at Olivo 12, Fundadores de Hacienda Grande, 1 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025, and in INEGI’s national business directory (DENUE), which records it as Hotel La Asunción. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   'b94dcf1a-a598-5805-bc8c-2127c5a0ae85': { // Cabañas Quinta Rancho Viejo
-    shortDescription: 'Cabins in the La Magdalena neighborhood, 1.9 km from the main square',
-    fullDescription: 'Cabins on Prof. Francisco Martínez Elías street, Barrio de la Magdalena, 1.9 km from Plaza Miguel Hidalgo as the crow flies. They are listed in the municipal tourism office’s lodging directory, which gave them a 3-star rating in 2025, and INEGI’s national business directory (DENUE) lists their events venue on the same street. They have no website of their own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Five rustic wooden cabins with a heated pool and an events garden',
+    fullDescription: 'A vacation property with five rustic wooden cabins on Prof. Francisco Martínez Elías street, in the Barrio de la Magdalena, 1.9 km from Plaza Miguel Hidalgo. The cabins surround a tree-filled garden and a heated pool, and there is a covered dining area and a garden for social events. Book by phone or WhatsApp.',
   },
   '18962096-51ee-5d88-8f20-e663684b2440': { // Hotel Casa Frida
     shortDescription: 'Boutique hotel with Frida Kahlo murals, 130 m from the main square',
