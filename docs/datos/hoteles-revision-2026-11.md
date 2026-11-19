@@ -45,16 +45,16 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Hotel Villa Campestre | 95f464c1 | hecho (19 nov) | Renombrado a Hospedaje Villa Campestre (redirect). Web propia + FB (administrado desde la cuenta del dueño del sitio). 10 fotos. Verificado |
 | Hotel Villas Tequisquiapan | 52a01acf | hecho (19 nov) | FB activo (jun 2026), dirección y teléfono iguales. 7 fotos (2020). Verificado |
 | Hotel del Pedregal | 1f6a9890 | hecho (19 nov) | Renombrado a Hotel El Pedregal (redirect). FB oficial, última publicación dic 2025; sin verificar. 6 fotos |
-| Los Sauces | 52ebc80f | pendiente | ¿FB profile.php?id=61557638716570 "Hotel Sauces Tequisquiapan" (Sauces 1)? por confirmar |
+| Los Sauces | 52ebc80f | hecho (19 nov) | Renombrado a Hotel Sauces (redirect). FB activo (abr 2026), dirección igual. 7 fotos. Verificado |
 | Posada El Arrullo | dbec32a9 | hecho (19 nov) | Renombrado a Hotel El Arrullo (redirect). FB e IG activos (jun 2026). 5 fotos. Verificado |
-| Posada Mezquites | 5ddf88f6 | pendiente | FB profile.php?id=100063723005708 |
-| Posada San Francisco | 05327264 | pendiente | nodo OSM 6611206348; FB profile.php?id=100067192029755 |
+| Posada Mezquites | 5ddf88f6 | hecho (19 nov) | Renombrado a Hotel Los Mezquites (redirect). FB oficial, sin publicar desde sep 2023; sin verificar. 9 fotos |
+| Posada San Francisco | 05327264 | hecho (19 nov) | FB oficial abandonado desde 2013; sin verificar. 9 fotos |
 | Posada San Javier | a4ab2745 | pendiente | tequisquiapanposadasanjavier.com vencido; el 55 3184 5583 da páginas de rentas de la CDMX (Living Roomie): no es suya |
 | Posada del Virrey | 69d3c36a | pendiente | nodo OSM 6611206347; sin FB por teléfono |
-| Quinta Cobos TX | 8d6de3f5 | pendiente | FB QuintaCobosTX |
+| Quinta Cobos TX | 8d6de3f5 | hecho (19 nov) | Casa completa en renta. FB oficial (teléfono igual) poco activo; sin verificar. 9 fotos |
 | Rancho Los Venados | acc203d5 | hecho (19 nov) | Fotos de su web (11). Ya verificado |
-| Suites Paraíso | c90388df | pendiente | su `.com-hotel.com` es no oficial; FB suitesparaisotequis |
-| Villas Amalu | 9d817ec8 | pendiente | amaluvillas.com.mx vencido; FB villasamalu (y profile.php?id=100063654921273 "Villas Amalur") |
+| Suites Paraíso | c90388df | hecho (19 nov) | FB e IG activos (sep 2026), teléfono igual. 13 fotos. Verificado |
+| Villas Amalu | 9d817ec8 | hecho (19 nov) | Renombrado a Villas Amalur (redirect). FB oficial sin publicar desde 2020; sin verificar. 5 fotos |
 
 ### Tanda 2: repaso (ya con fotos propias, revisar huecos)
 

@@ -27,4 +27,7 @@ export const PLACE_REDIRECTS: Record<string, string> = {
   'hotel-del-pedregal': 'hotel-el-pedregal',
   'posada-el-arrullo': 'hotel-el-arrullo',
   'hotel-villa-campestre': 'hospedaje-villa-campestre',
+  'los-sauces': 'hotel-sauces',
+  'posada-mezquites': 'hotel-los-mezquites',
+  'villas-amalu': 'villas-amalur',
 };

@@ -379,12 +379,12 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Hotel at Av. Centenario Sur 6, Centro, about 200 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   '5ddf88f6-24db-5d70-9020-8a2d4babef19': { // Posada Mezquites
-    shortDescription: 'Guesthouse in Avenida Centenario Sur, 200 m from the main square',
-    fullDescription: 'Guesthouse at Av. Centenario Sur 12, Centro, about 200 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Colonial-style, family-friendly hotel one block from the main square, with a pool and garden',
+    fullDescription: 'A colonial-style, family-friendly hotel at Av. Centenario 12, one block from Plaza Miguel Hidalgo. The rooms, with colorful walls and niches, open onto a garden with a pool, sun loungers and umbrellas. Its Facebook page has not posted since 2023, so confirm rates and availability by phone or WhatsApp.',
   },
   '05327264-455e-5fbb-96e6-9492f7cf0c4b': { // Posada San Francisco
-    shortDescription: 'Guesthouse in Moctezuma street, 200 m from the main square',
-    fullDescription: 'Guesthouse at Moctezuma 2, Centro, about 200 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 2-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Colonial inn with 12 rooms, porticoes and a pool, one block from the main square',
+    fullDescription: 'A twelve-room inn at Moctezuma 2, one block from Plaza Miguel Hidalgo. It is an old house with arched porticoes around a large garden, with a pool and a terrace with traditional leather chairs; the rooms have white and yellow walls and colorful bedspreads. Its Facebook page has not posted in years, so confirm rates and availability by phone.',
   },
   '21ee43b5-b4de-5724-a5f3-e734645751b9': { // Posada de Don Juan
     shortDescription: 'Simple guesthouse a block from downtown, from 400 pesos per person',
@@ -399,20 +399,20 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A guesthouse at Moctezuma 29, in the center, about 300 meters from Plaza Miguel Hidalgo, which presents itself as a place to rest in the heart of Tequisquiapan. Its photos show bedrooms with brick ceilings, a living room with a tiled staircase, a wooden dining table and a sitting room with TV. Its Facebook page has not posted since 2023 and its website no longer exists, so confirm rates and services by phone before booking.',
   },
   '52ebc80f-5e8b-5bab-8846-f70df879d17e': { // Los Sauces
-    shortDescription: 'Hotel in De los Sauces street, 300 m from the main square',
-    fullDescription: 'Hotel at De los Sauces 1, Centro, about 300 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Rustic, family-friendly hotel across from Parque La Pila, with a pool and garden',
+    fullDescription: 'A rustic, family-friendly hotel at Calle de los Sauces 1, across from Parque La Pila and a few steps from the center. The single and double rooms have beamed or brick-vaulted ceilings and large windows onto the garden, where a pool is surrounded by trees and bougainvillea. It has WiFi, parking and its own barbacoa restaurant, Xayú, where breakfast is served with its packages; it also hosts bazaars and events in the garden.',
   },
   'b2cd923b-8be6-5bed-ad5c-1ee6ed0fd3d5': { // Hotel El Mirador
     shortDescription: 'Hotel with a covered pool, garden and gazebo in El Pedregal, seven minutes from the center',
     fullDescription: 'A hotel at Potrero Gavillero 4, in the El Pedregal neighborhood, about seven minutes from the center, meant for a quiet stay with family or friends. The rooms open onto porticoes around a garden with a gazebo and a glass-covered pool, and it has a dining room where it hosts seasonal dinners, such as its Mexican night on September 15. Its Facebook page has not posted since 2024, so confirm rates by WhatsApp before booking.',
   },
   'c90388df-515a-5e1a-afa6-48b6ec6ba05c': { // Suites Paraíso
-    shortDescription: 'Suite hotel in Privada de Camelinas, 500 m from the main square',
-    fullDescription: 'Suite hotel at Privada de Camelinas 12, Centro, about 500 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 4-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: '21 suites next to Parque La Pila, some with a private plunge pool, plus two pools and a hot tub',
+    fullDescription: 'A hotel with 21 suites at Privada de Camelinas 12, next to Parque La Pila and a few steps from the center, in a brick building with balconies around a courtyard. Some are villa-style with a private plunge pool inside. It has two pools and a hot tub, gardens, a restaurant serving breakfast, a bar and massages by appointment. Book by WhatsApp.',
   },
   '8d6de3f5-bb4f-554f-ad09-01e1a4946123': { // Quinta Cobos TX
-    shortDescription: 'Hotel in Mariano Matamoros street, 500 m from the main square',
-    fullDescription: 'Hotel at Mariano Matamoros 10, Centro, about 500 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Private weekend house with a pool, fireplace and five bedrooms',
+    fullDescription: 'A country house rented as a whole, privately, for families or groups of friends. It has five bedrooms and five bathrooms, living and dining areas, an equipped kitchen, a fireplace, a pool table and parking, and outside a pool with a terrace, barbecue grill, porch and a garden with a playground. Its Facebook page rarely posts, so confirm availability and the exact address by phone or WhatsApp.',
   },
   '1f6a9890-b7d6-51c2-a948-a44262d6b891': { // Hotel del Pedregal
     shortDescription: 'Quiet hotel in El Pedregal, with rooms for couples or families and a garden',
@@ -455,8 +455,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A boutique hotel at Calle Hidalgo 122, in the La Magdalena neighborhood, 1.5 km from Plaza Miguel Hidalgo. The rooms, with wooden headboards and handwoven bedspreads, open onto a courtyard with orange walls and brick arches. It puts together lodging packages for the town festivals, such as the grape harvest or the cheese and wine fair, and accepts Visa and Mastercard. Book by phone or WhatsApp.',
   },
   '9d817ec8-598c-5dd2-ae41-a019800efd3f': { // Villas Amalu
-    shortDescription: 'Villas in the La Magdalena neighborhood, 1.8 km from the main square',
-    fullDescription: 'Villas at Vicente Suárez 28, La Magdalena, 1.8 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Villas for families and groups with a pool in the La Magdalena neighborhood',
+    fullDescription: 'Villas at Vicente Suárez 28, in the La Magdalena neighborhood, designed to host and bring together families and groups of friends in a quiet setting. The single-story villas with brick ceilings surround a large pool with a garden. Its Facebook page has not posted since 2020 and its website no longer exists, so confirm rates and availability by phone or WhatsApp.',
   },
   'f9676129-286f-52bf-93a1-86bd1493d54e': { // 7 Soles
     shortDescription: 'Inn with a pool, garden and gazebo in La Tortuga, on the road to Ezequiel Montes',
