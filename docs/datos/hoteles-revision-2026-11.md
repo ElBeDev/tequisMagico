@@ -60,14 +60,14 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 
 | Hotel | id (8) | Estado | Qué revisar |
 |---|---|---|---|
-| Hotel St. George Spa & Temazcal | e73d6ed4 | repaso | `content_verified` en false; la web no respondía el 11 nov |
-| Suites Poza Real | bfddee5f | repaso | pozareal.com.mx ya no existe: buscar redes |
-| Hotel La Plaza de Tequisquiapan | cec87023 | repaso | la web no respondía el 11 nov; sin redes en la base |
-| Hotel Río Tequisquiapan | 66903af1 | repaso | sin redes en la base |
-| Quinta Los Vela | 47a75d2a | repaso | sin redes en la base |
-| Hotel San Carlos | b8af5274 | repaso | `content_verified` false; fotos "dudosas" |
-| La Toscana de Tequisquiapan | 31b8af78 | repaso | `content_verified` false |
-| Hotel Casa de Vino | 3711e4c6 | repaso | sin Instagram |
+| Hotel St. George Spa & Temazcal | e73d6ed4 | hecho (19 nov): IG y WhatsApp de su web; sin actividad 2026 visible, sigue sin verificar | `content_verified` en false; la web no respondía el 11 nov |
+| Suites Poza Real | bfddee5f | hecho (19 nov): web desaparecida → FB PozaReal (activo ago 2026); descripción sin los precios viejos | pozareal.com.mx ya no existe: buscar redes |
+| Hotel La Plaza de Tequisquiapan | cec87023 | hecho (19 nov): FB e IG de su web | la web no respondía el 11 nov; sin redes en la base |
+| Hotel Río Tequisquiapan | 66903af1 | revisado (19 nov): sin cambios (su IG es del restaurante Río 33; "Experiencias Rio" es otra página) | sin redes en la base |
+| Quinta Los Vela | 47a75d2a | hecho (19 nov): FB e IG de su web | sin redes en la base |
+| Hotel San Carlos | b8af5274 | revisado (19 nov): fotos sí son del hotel; FB sin publicar desde 2023, sigue sin verificar | `content_verified` false; fotos "dudosas" |
+| La Toscana de Tequisquiapan | 31b8af78 | hecho (19 nov): FB activo jun 2026 → verificado | `content_verified` false |
+| Hotel Casa de Vino | 3711e4c6 | revisado (19 nov): sin Instagram; sin cambios | sin Instagram |
 | Arantia, Tres Vidas, La Granja, Quinta Tequisquiapan, Villa Antigua, La Casona, San Juanito, Matian, Salterra, Villa Bugambilia | — | repaso | revisados el 16 nov con web propia; solo si sobra tiempo |
 
 ### Ya hechos con este método (18-19 nov 2026)

@@ -523,6 +523,7 @@ SQL en `database/databasefix_seo_2026-11-16.sql` (aplicado, con respaldo). El de
 - **Posada San Javier** (`database/databasefix_posada_san_javier_2026-11-19.sql`): su dominio venció; su Facebook confirma la dirección y da sus teléfonos (el 55 de la base no era suyo). Quince habitaciones, alberca, jardín, eventos, correo y nueve fotos reales. Sin publicar desde ago 2025: sin `content_verified`.
 - **Chalets Media Luna** (`database/databasefix_chalets_media_luna_2026-11-19.sql`): su web no responde; su Facebook confirma dirección y teléfono. Ocho chalets con cocina, alberca, WiFi y nueve fotos reales (sin las de banco). Sin publicar desde jul 2024: sin `content_verified`.
 - **Hotel La Baronesa** (`database/databasefix_hotel_la_baronesa_2026-11-19.sql`): su Facebook confirma la dirección pero no tiene publicaciones ni fotos; se agregan Facebook y correo y se queda con la foto genérica.
+- **Repaso de hoteles con fotos propias** (`database/databasefix_hoteles_repaso_2026-11-19.sql`): redes y WhatsApp de St. George, La Plaza y Quinta Los Vela (sacados de sus webs); Poza Real pierde su web (ya no existe) y gana su Facebook, con descripción sin precios viejos; La Toscana queda verificada (Facebook activo en 2026).
 - Registro de prospectos sin web o con poca presencia en línea: `docs/negocio/prospectos-presencia-digital.md`.
 - Webs que ese día no respondieron: El Atorón, hotelplazatequis.com (Hotel La Plaza, La Cantina, La Valentina y Las Brasas), hotelstgeorge.mx y pozareal.com.mx (el dominio ya no existe). Quedaron en pendientes.
 

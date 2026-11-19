@@ -292,7 +292,7 @@ export const PLACES_EN: Record<string, PlaceEn> = {
   },
   'bfddee5f-f296-5680-a837-8f6513759870': { // Suites Poza Real
     shortDescription: 'Colonial-style suites with private spring-water pools, by the square',
-    fullDescription: 'A hotel with 15 colonial-style suites, 50 steps from the main square according to its website. Some suites have a private poza, a small pool filled with spring water. There is a pool with a wading area for kids and free covered parking, one car per room. In 2026 a night for two cost from 1,434 pesos (standard) to 2,868 (master suite with private pool).',
+    fullDescription: 'A colonial-style hotel with 15 rooms, a few steps from the main square. Some have a private plunge pool, a small pool filled with spring water. There is also a pool with a kiddie pool and covered parking. Its website no longer exists, so confirm rates by phone or by message on its Facebook page.',
   },
   '47a75d2a-c508-58eb-9200-5d34a46b7288': { // Quinta Los Vela
     shortDescription: 'Pet-friendly cabins with a garden and indoor spring-water pools',
