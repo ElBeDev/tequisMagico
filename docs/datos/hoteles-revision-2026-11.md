@@ -33,7 +33,7 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Chalets Media Luna | 561f2a98 | pendiente | chaletsmedialuna.com vencido |
 | Elohim | 88604a35 | pendiente | |
 | Hostal Pahpaqui | 215572ec | hecho (19 nov) | Renombrado a Casa Pahpaqui (redirect). FB oficial sin publicar desde may 2020: ¿sigue abierto? Sin verificar. 8 fotos |
-| Hotel Boutique Bello Atardecer | cb296b5a | pendiente | web Wix sin dominio conectado |
+| Hotel Boutique Bello Atardecer | cb296b5a | hecho (19 nov) | Web propia nueva (hotelbelloatardecer.com) + FB activo. 9 fotos de su web. Verificado |
 | Hotel Boutique Casa Grande | 582272a9 | pendiente | |
 | Hotel Bugambilias Rooms | 875c0753 | pendiente | su `.mxhotel.site` es no oficial |
 | Hotel El Mirador | b2cd923b | pendiente | |

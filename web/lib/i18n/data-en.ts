@@ -371,8 +371,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Guesthouse at Guillermo Prieto 9-N, Centro, about 100 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   'cb296b5a-def1-5475-b6c8-f795d656cea6': { // Hotel Boutique Bello Atardecer
-    shortDescription: 'Boutique hotel in Guillermo Prieto street, 100 m from the main square',
-    fullDescription: 'Boutique hotel at Guillermo Prieto 4, Centro, about 100 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 4-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Four suites in a restored mansion steps from Andador Juárez, with cheese and wine tours',
+    fullDescription: 'A boutique hotel with four suites in a family house restored in modern colonial style, at Guillermo Prieto 4, a few steps from Andador Juárez and Plaza Miguel Hidalgo. The suites have beamed ceilings, air conditioning and heating, WiFi and a smart TV, and the house has a lounge and a courtyard with plants. There is parking, and the hotel arranges tours along the Art, Cheese and Wine Route, transfers, and romantic or hot-air balloon packages. Bookings are made online with a deposit.',
   },
   '5c063219-a2d3-52b7-a33a-3d82ad0009b6': { // Hotel La Baronesa
     shortDescription: 'Hotel in Avenida Centenario Sur, 200 m from the main square',

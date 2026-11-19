@@ -600,6 +600,22 @@ Fotos de su web propia [realdesanjosehotel.com.mx](https://www.realdesanjosehote
 | Viajes y Enoturismo | `viajes-y-enoturismo-4x4.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/i4bda6d6d4a0f5f1f/version/1529349093/image.jpg) |
 | Balneario La Vega | `balneario-la-vega-albercas.jpg` | [Facebook, 20 may 2025](https://www.facebook.com/photo.php?fbid=122125243784819133) (también es su portada) | Teléfono 414 273 4534 y dirección iguales a su web, y enlaza a balneariolavega.mx. Tiene web, pero sin galería: "Galería" da 404 |
 
+## Hotel Boutique Bello Atardecer (19 nov 2026)
+
+Fotos de su web propia [hotelbelloatardecer.com](https://hotelbelloatardecer.com), que da Guillermo Prieto 4 y el 414 112 3349 (iguales a la base) y que enlaza su Facebook.
+
+| Archivo | Qué es | Archivo original |
+|---|---|---|
+| `bello-atardecer-estancia.jpg` | Estancia con mural | [original](https://hotelbelloatardecer.com/wordpress/wp-content/uploads/2026/03/20260307_193815-scaled.jpg) |
+| `bello-atardecer-suite.jpg` | Suite con techo de vigas | [original](https://hotelbelloatardecer.com/wordpress/wp-content/uploads/2026/03/20251201_122646-scaled.jpg) |
+| `bello-atardecer-patio.jpg` | Patio con plantas | [original](https://hotelbelloatardecer.com/wordpress/wp-content/uploads/2026/03/20260307_194430-EDIT-scaled.jpg) |
+| `bello-atardecer-suite-romantica.jpg` | Suite decorada para pareja | [original](https://hotelbelloatardecer.com/wordpress/wp-content/uploads/2026/03/IMG_1687-3-scaled.jpg) |
+| `bello-atardecer-sala-patio.jpg` | Sala con arco hacia el patio | [original](https://hotelbelloatardecer.com/wordpress/wp-content/uploads/2026/03/HBA-entrada-4.jpg) |
+| `bello-atardecer-suite-2.jpg` | Suite | [original](https://hotelbelloatardecer.com/wordpress/wp-content/uploads/2026/03/IMG_0542-scaled.jpg) |
+| `bello-atardecer-suite-sala.jpg` | Suite con sala | [original](https://hotelbelloatardecer.com/wordpress/wp-content/uploads/2026/03/IMG_0619-scaled.jpg) |
+| `bello-atardecer-suite-3.jpg` | Suite | [original](https://hotelbelloatardecer.com/wordpress/wp-content/uploads/2026/03/IMG_0563-scaled.jpg) |
+| `bello-atardecer-suite-4.jpg` | Suite | [original](https://hotelbelloatardecer.com/wordpress/wp-content/uploads/2026/03/IMG_0621-scaled.jpg) |
+
 ## Historial anterior
 
 ### Fotos reales de negocios específicos (hasta oct 2026; ya no aplica a Freixenet ni Globos)
