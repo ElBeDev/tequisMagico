@@ -541,6 +541,19 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Cabañas Gil | `cabanas-gil-recamara-individuales.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=816021593865082) | Misma cuenta |
 | Cabañas Gil | `cabanas-gil-jardin.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=842806284519946) | Misma cuenta |
 | Cabañas Gil | `cabanas-gil-cocineta.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=154252733273183) | Misma cuenta |
+| Casa Geranios | `casa-geranios-recamara.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=551027603535837) | 414 226 4008 y Moctezuma 29, iguales a la base |
+| Casa Geranios | `casa-geranios-sala.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1754645871419993) | Misma cuenta |
+| Casa Geranios | `casa-geranios-comedor.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1754642811420299) | Misma cuenta |
+| Casa Geranios | `casa-geranios-recamara-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1754645971419983) | Misma cuenta |
+| Casa Geranios | `casa-geranios-estancia.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1754642734753640) | Misma cuenta |
+| Casa Pahpaqui | `casa-pahpaqui-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1785745521653932) | 442 704 6537 y Paseo del Tepozán Norte 70, iguales a la base |
+| Casa Pahpaqui | `casa-pahpaqui-jardin.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2622901377938338) | Misma cuenta |
+| Casa Pahpaqui | `casa-pahpaqui-edificio.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2079586028936545) | Misma cuenta |
+| Casa Pahpaqui | `casa-pahpaqui-recamara.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1819860498242434) | Misma cuenta |
+| Casa Pahpaqui | `casa-pahpaqui-fuente.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1819922528236231) | Misma cuenta |
+| Casa Pahpaqui | `casa-pahpaqui-recamara-triple.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1819860321575785) | Misma cuenta |
+| Casa Pahpaqui | `casa-pahpaqui-literas.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1819917584903392) | Misma cuenta |
+| Casa Pahpaqui | `casa-pahpaqui-recamara-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1819860458242438) | Misma cuenta |
 
 ## Hotel La Querencia (18 nov 2026)
 

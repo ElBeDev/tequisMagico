@@ -29,10 +29,10 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | 7 Soles | f9676129 | hecho (19 nov) | Renombrado a Posada Siete Soles (redirect). FB personal sin teléfono/dirección: propiedad solo por nombre + municipio. 7 fotos. Sin publicar desde feb 2025, sin verificar |
 | Bungalows Tequisquiapan | fe244dcb | hecho (19 nov) | FB activo (nov 2026), teléfono igual. 7 fotos sin logo; muchas de sus imágenes son collages o IA. Verificado |
 | Cabañas Gil | 0b38abb1 | hecho (19 nov) | FB oficial (teléfono y dirección iguales); última actividad dic 2023, sin verificar. 9 fotos |
-| Casa Geranios | e5d5a3dc | pendiente | casageranios.com vencido |
+| Casa Geranios | e5d5a3dc | hecho (19 nov) | FB oficial (teléfono y calle iguales), sin publicar desde mar 2023; sin verificar. 5 fotos |
 | Chalets Media Luna | 561f2a98 | pendiente | chaletsmedialuna.com vencido |
 | Elohim | 88604a35 | pendiente | |
-| Hostal Pahpaqui | 215572ec | pendiente | |
+| Hostal Pahpaqui | 215572ec | hecho (19 nov) | Renombrado a Casa Pahpaqui (redirect). FB oficial sin publicar desde may 2020: ¿sigue abierto? Sin verificar. 8 fotos |
 | Hotel Boutique Bello Atardecer | cb296b5a | pendiente | web Wix sin dominio conectado |
 | Hotel Boutique Casa Grande | 582272a9 | pendiente | |
 | Hotel Bugambilias Rooms | 875c0753 | pendiente | su `.mxhotel.site` es no oficial |

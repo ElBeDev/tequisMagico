@@ -395,8 +395,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Guesthouse at Morelos Norte 63, Centro, about 300 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 2-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   'e5d5a3dc-4c48-5973-b949-1aad29b8e01f': { // Casa Geranios
-    shortDescription: 'Hotel in Moctezuma street, 300 m from the main square',
-    fullDescription: 'Hotel at Moctezuma 29, Centro, about 300 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Guesthouse on Calle Moctezuma, a few blocks from the main square',
+    fullDescription: 'A guesthouse at Moctezuma 29, in the center, about 300 meters from Plaza Miguel Hidalgo, which presents itself as a place to rest in the heart of Tequisquiapan. Its photos show bedrooms with brick ceilings, a living room with a tiled staircase, a wooden dining table and a sitting room with TV. Its Facebook page has not posted since 2023 and its website no longer exists, so confirm rates and services by phone before booking.',
   },
   '52ebc80f-5e8b-5bab-8846-f70df879d17e': { // Los Sauces
     shortDescription: 'Hotel in De los Sauces street, 300 m from the main square',
@@ -447,8 +447,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Guesthouse at Av. Venustiano Carranza 130, Adolfo López Mateos, 1.4 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 2-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   '215572ec-3cf7-5235-bab8-9dee7cf81267': { // Hostal Pahpaqui
-    shortDescription: 'Hostel in Barrio de San Juan, 1.5 km from the main square',
-    fullDescription: 'Hostel at Paseo del Tepozán Norte 70, Barrio de San Juan, 1.5 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Hostel with a pool and garden in Barrio de San Juan, with private rooms and a bunk dorm',
+    fullDescription: 'A hostel at Paseo del Tepozán Norte 70, in Barrio de San Juan, 1.5 km from Plaza Miguel Hidalgo. It is a two-story house surrounded by a garden with trees, a stone fountain and a pool, with double and triple rooms and a dorm with bunk beds. Its packages have accepted pets at no extra charge. Its Facebook page has not posted since 2020, so confirm it is still open, along with rates and services, by WhatsApp before booking.',
   },
   '582272a9-fa5a-5e60-a55f-0101a74f9de7': { // Hotel Boutique Casa Grande
     shortDescription: 'Boutique hotel in the La Magdalena neighborhood, 1.5 km from the main square',
