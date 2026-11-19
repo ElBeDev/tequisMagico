@@ -363,8 +363,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A hotel open since 1990 at Cerrada de Camelinas 1, downtown, about 400 meters from Plaza Miguel Hidalgo. Its rooms, with wood-beamed ceilings, surround a courtyard with a fountain and plants, and it has a pool, restaurant, WiFi and parking; some rooms have a hot tub. It hosts dinners on the terrace and live music nights. Book by phone or WhatsApp.',
   },
   '2d75097d-6da3-57a5-bb10-13a3e7a179cd': { // Hotel La Rinconada
-    shortDescription: 'Hotel in Avenida Juárez Oriente, 500 m from the main square',
-    fullDescription: 'Hotel at Av. Juárez Oriente 19, Centro, about 500 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Two-story villas with kitchen and fireplace, a pool and a garden with a playground, 500 m from the main square',
+    fullDescription: 'A hotel complex of two-story villas at Av. Juárez Oriente 19, about 500 meters from Plaza Miguel Hidalgo, with a pool, a palapa, sun loungers and a large garden with a children’s playground; it bills itself as the ideal place to enjoy with the family. According to the rates it published, it has double rooms with a king bed, minibar and full bathroom; villa-style suites for six with two bedrooms, dining room, kitchen and a whirlpool tub; and houses for eight with three bedrooms, three bathrooms with whirlpool tubs, a fully equipped kitchen, a living room with fireplace, a garden table and wireless internet. Its Facebook page has not posted since 2021 and its website is not ready yet, so confirm rates and availability by phone before booking.',
   },
   '69d3c36a-2770-560e-b894-daf5e19999a2': { // Posada del Virrey
     shortDescription: 'Guesthouse in Guillermo Prieto street, 100 m from the main square',

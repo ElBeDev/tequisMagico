@@ -509,6 +509,15 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Hotel del Parque | `hotel-del-parque-habitacion-vigas.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1399034008894414) | Misma cuenta |
 | Hotel del Parque | `hotel-del-parque-sala.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1392751292856019) | Misma cuenta |
 | Hotel del Parque | `hotel-del-parque-jacuzzi.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1240770458054104) | Misma cuenta |
+| Hotel La Rinconada | `hotel-la-rinconada-jardin.jpg` | [Facebook Hotel La Rinconada Tequisquiapan.](https://www.facebook.com/photo.php?fbid=2475934172521865) | Misma dirección que la base (Av. Juárez Oriente 19); fotos de 2019 |
+| Hotel La Rinconada | `hotel-la-rinconada-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2138876876227598) | Misma cuenta |
+| Hotel La Rinconada | `hotel-la-rinconada-palapa.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2516079901840625) | Misma cuenta |
+| Hotel La Rinconada | `hotel-la-rinconada-villas.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2421785674603382) | Misma cuenta |
+| Hotel La Rinconada | `hotel-la-rinconada-camastros.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2117034161745203) | Misma cuenta |
+| Hotel La Rinconada | `hotel-la-rinconada-sala.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2202431903205428) | Misma cuenta |
+| Hotel La Rinconada | `hotel-la-rinconada-recamara.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2274477342667550) | Misma cuenta |
+| Hotel La Rinconada | `hotel-la-rinconada-juegos.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2248065531975398) | Misma cuenta |
+| Hotel La Rinconada | `hotel-la-rinconada-letrero.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2181286925319926) | Misma cuenta |
 
 ## Hotel La Querencia (18 nov 2026)
 
