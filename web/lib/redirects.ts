@@ -15,4 +15,6 @@ export const PLACE_REDIRECTS: Record<string, string> = {
   'wine-bar-freixenet': 'sala-vive-wine-bar',
   // 18 nov 2026: "Wings Bar" con su nombre actual (databasefix_terraza_wings_2026-11-18.sql).
   'wings-bar': 'terraza-wings',
+  // 18 nov 2026: "Hotel Asunción Hacienda del Carmen" con el nombre de su letrero y sus redes (databasefix_hotel_asuncion_2026-11-18.sql).
+  'hotel-asuncion-hacienda-del-carmen': 'hotel-asuncion',
 };

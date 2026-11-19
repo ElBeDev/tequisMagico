@@ -487,6 +487,12 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Cabañas Quinta Rancho Viejo | `quinta-rancho-viejo-cabana.jpg` | [Instagram, 11 oct 2025](https://www.instagram.com/p/DPsEo8-j_gH/) | Misma cuenta |
 | Cabañas Quinta Rancho Viejo | `quinta-rancho-viejo-recamara2.jpg` | [Instagram, 25 oct 2025](https://www.instagram.com/p/DQPjfq1Dxzl/) | Misma cuenta |
 | Cabañas Quinta Rancho Viejo | `quinta-rancho-viejo-comedor.jpg` | [Instagram, 11 dic 2023](https://www.instagram.com/p/C0tuOiBOo7b/) | Misma cuenta |
+| Hotel Asunción | `hotel-asuncion-patio.jpg` | [Instagram @hotelasunciontx, 5 feb 2023](https://www.instagram.com/p/CoSfuPrOIfu/) | Calle Olivo 12 y 414 273 0778, iguales a la base y a su Facebook |
+| Hotel Asunción | `hotel-asuncion-alberca.jpg` | [Instagram, 8 jul 2020](https://www.instagram.com/p/CCZhCFhp9V7/) | Misma cuenta |
+| Hotel Asunción | `hotel-asuncion-habitacion.jpg` | [Instagram, 5 abr 2026](https://www.instagram.com/p/DWvbWGgif5c/) | Misma cuenta |
+| Hotel Asunción | `hotel-asuncion-fachada.jpg` | [Instagram, 28 mar 2021](https://www.instagram.com/p/CM-H5dBpnvT/) | Misma cuenta |
+| Hotel Asunción | `hotel-asuncion-alberca2.jpg` | [Instagram, 26 mar 2021](https://www.instagram.com/p/CM48CvQpw5h/) | Misma cuenta |
+| Hotel Asunción | `hotel-asuncion-sala.jpg` | [Instagram, 16 sep 2020](https://www.instagram.com/p/CFN27GyJwfn/) | Misma cuenta |
 
 ## Hotel La Querencia (18 nov 2026)
 

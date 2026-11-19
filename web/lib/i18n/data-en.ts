@@ -884,9 +884,9 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     shortDescription: 'Boutique hotel on Heroico Colegio Militar, 500 m from the main square',
     fullDescription: 'Boutique hotel on Avenida Heroico Colegio Militar, Centro, about 500 meters from Plaza Miguel Hidalgo. It is listed in INEGI’s national business directory (DENUE) and in the municipal tourism office’s lodging directory, which in 2025 listed it as Hotel Boutique Crown with a 5-star rating. It has no website of its own, so confirm services and rates by phone before booking.',
   },
-  '291f1294-fc5c-5e25-a182-0025db876cfa': { // Hotel Asunción Hacienda del Carmen
-    shortDescription: 'Hotel on Olivo street, 1 km from the main square',
-    fullDescription: 'Hotel at Olivo 12, Fundadores de Hacienda Grande, 1 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025, and in INEGI’s national business directory (DENUE), which records it as Hotel La Asunción. It has no website of its own, so confirm services and rates by phone before booking.',
+  '291f1294-fc5c-5e25-a182-0025db876cfa': { // Hotel Asunción
+    shortDescription: 'Family-run hotel with a courtyard, garden and pool, 1 km from the main square',
+    fullDescription: 'A hotel at Calle Olivo 12, in Hacienda Grande, 1 km from Plaza Miguel Hidalgo. Its colorful buildings surround a courtyard with a garden, brick arches and a pool, and the front desk has a lounge with equipal chairs. It promises personal attention and fair prices. Book by phone or WhatsApp.',
   },
   'b94dcf1a-a598-5805-bc8c-2127c5a0ae85': { // Cabañas Quinta Rancho Viejo
     shortDescription: 'Five rustic wooden cabins with a heated pool and an events garden',
