@@ -355,8 +355,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A hotel with more than 70 years of history at Calle 5 de Mayo 1, a one-minute walk from Plaza Miguel Hidalgo. It began as a hot-spring bathhouse and is one of the few hotels in town that still has pools fed by natural thermal water, surrounded by large gardens and buildings with arcaded corridors. Suites range from the Queen for two (2,500 pesos a night) to the Triple for five (4,000 pesos), and every stay includes an hour in a covered private pool; breakfast costs extra. Its gardens host weddings and events for up to 500 people. Book online on its website.',
   },
   '28336ab8-cfd3-5463-89b3-07bc16c46a14': { // Hotel Real de San José
-    shortDescription: 'Hotel in the La Magdalena neighborhood, 1.4 km from the main square',
-    fullDescription: 'Hotel at Av. Juárez Oriente 113, Barrio de la Magdalena, 1.4 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 5-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Villa-style hotel with heated pools, a spa and an events hall',
+    fullDescription: 'A family hotel opened in 2011 at Av. Juárez Oriente 113, in the Barrio de la Magdalena, 1.4 km from Plaza Miguel Hidalgo. Its white, tile-roofed villas surround gardens and heated pools with loungers, and it has a hot tub, spa, gym, kids’ play area and parking, plus Las Tejas restaurant for mixed grills. Suites range from the Junior to the Master, with a king bed, hot tub and fireplace. On the same grounds is Las Hadas, an events hall and garden for up to 250 people. It offers free transportation within town and you can book on its website or by WhatsApp.',
   },
   '180cf741-c189-5561-946f-0b05d6792ee2': { // Hotel del Parque
     shortDescription: 'Hotel in Cerrada de Camelinas, 400 m from the main square',

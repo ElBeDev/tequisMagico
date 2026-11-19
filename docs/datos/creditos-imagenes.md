@@ -530,6 +530,20 @@ Fotos de su web propia [hotellasdelicias.com.mx](https://hotellasdelicias.com.mx
 | `las-delicias-alberca-privada.jpg` | Alberca privada techada | [original](https://hotellasdelicias.com.mx/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-21-at-5.15.06-PM.jpeg) |
 | `las-delicias-comedor.jpg` | Comedor | [original](https://hotellasdelicias.com.mx/wp-content/uploads/2026/03/DSC0787-scaled.jpg) |
 | `las-delicias-jardin.jpg` | Jardín | [original](https://hotellasdelicias.com.mx/wp-content/uploads/2026/03/DSC0494-scaled.jpg) |
+
+## Hotel Real de San José (18 nov 2026)
+
+Fotos de su web propia [realdesanjosehotel.com.mx](https://www.realdesanjosehotel.com.mx), que da Av. Juárez Ote. 113 (igual a la base) y que enlazan su Facebook e Instagram.
+
+| Archivo | Qué es | Archivo original |
+|---|---|---|
+| `real-de-san-jose-alberca.jpg` | Alberca con camastros | [original](https://www.realdesanjosehotel.com.mx/realsanjose_content/uploads/2020/08/HOTEL-REAL-DE-SAN-JOSE__NOSOTROS.jpg) |
+| `real-de-san-jose-villas.jpg` | Villas con jardín | [original](https://www.realdesanjosehotel.com.mx/realsanjose_content/uploads/2020/08/HOTEL-REAL-DE-SAN-JOSE__habitaciones_tequisquiapan.jpg) |
+| `real-de-san-jose-suite-jacuzzi.jpg` | Suite con jacuzzi | [original](https://www.realdesanjosehotel.com.mx/realsanjose_content/uploads/2020/08/habitaciones_san_jose.jpg) |
+| `real-de-san-jose-suite.jpg` | Suite junior | [original](https://www.realdesanjosehotel.com.mx/realsanjose_content/uploads/2020/08/habitaciones_junior_real-de-san-jose.jpg) |
+| `real-de-san-jose-sala.jpg` | Sala con chimenea | [original](https://www.realdesanjosehotel.com.mx/realsanjose_content/uploads/2020/08/habitaciones_05.jpg) |
+| `real-de-san-jose-juegos.jpg` | Área de juegos | [original](https://www.realdesanjosehotel.com.mx/realsanjose_content/uploads/2020/08/HOTEL-REAL-DE-SAN-JOSE_-TEQUISQUIAPAN_alberca.jpg) |
+| `real-de-san-jose-salon-las-hadas.jpg` | Entrada del salón Las Hadas | [original](https://www.realdesanjosehotel.com.mx/realsanjose_content/uploads/2020/08/salon-de-fiestas-las-hadas.jpg) |
 | Viajes y Enoturismo | `viajes-y-enoturismo-mina-redentor.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/i97923ffae35e1342/version/1529349092/image.jpg) |
 | Viajes y Enoturismo | `viajes-y-enoturismo-mina.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/if2c0f136ec710ab1/version/1529349092/image.jpg) |
 | Viajes y Enoturismo | `viajes-y-enoturismo-4x4.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/i4bda6d6d4a0f5f1f/version/1529349093/image.jpg) |
