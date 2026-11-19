@@ -30,31 +30,31 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Bungalows Tequisquiapan | fe244dcb | hecho (19 nov) | FB activo (nov 2026), teléfono igual. 7 fotos sin logo; muchas de sus imágenes son collages o IA. Verificado |
 | Cabañas Gil | 0b38abb1 | hecho (19 nov) | FB oficial (teléfono y dirección iguales); última actividad dic 2023, sin verificar. 9 fotos |
 | Casa Geranios | e5d5a3dc | hecho (19 nov) | FB oficial (teléfono y calle iguales), sin publicar desde mar 2023; sin verificar. 5 fotos |
-| Chalets Media Luna | 561f2a98 | pendiente | chaletsmedialuna.com vencido |
+| Chalets Media Luna | 561f2a98 | pendiente | chaletsmedialuna.com vencido; sin FB por teléfono ni nombre (19 nov) |
 | Elohim | 88604a35 | hecho (19 nov) | Renombrado a Hotel Elohim (redirect). FB oficial (dirección y 2.º teléfono iguales), sin publicar desde 2022; sin verificar. 9 fotos |
 | Hostal Pahpaqui | 215572ec | hecho (19 nov) | Renombrado a Casa Pahpaqui (redirect). FB oficial sin publicar desde may 2020: ¿sigue abierto? Sin verificar. 8 fotos |
 | Hotel Boutique Bello Atardecer | cb296b5a | hecho (19 nov) | Web propia nueva (hotelbelloatardecer.com) + FB activo. 9 fotos de su web. Verificado |
 | Hotel Boutique Casa Grande | 582272a9 | pendiente | |
-| Hotel Bugambilias Rooms | 875c0753 | pendiente | su `.mxhotel.site` es no oficial |
+| Hotel Bugambilias Rooms | 875c0753 | pendiente | su `.mxhotel.site` es no oficial; FB HoteBugambilias (dirección igual, activo abr 2026) |
 | Hotel El Mirador | b2cd923b | hecho (19 nov) | FB oficial (teléfono y dirección iguales), sin publicar desde sep 2024; sin verificar. 7 fotos (2 recortadas por logo) |
 | Hotel Jardín del Edén | eedad335 | hecho (19 nov) | FB activo (oct 2026), teléfono y dirección iguales. 9 fotos. Verificado |
-| Hotel La Baronesa | 5c063219 | pendiente | hotellabaronesa.com vencido |
+| Hotel La Baronesa | 5c063219 | pendiente | hotellabaronesa.com vencido; sin FB por teléfono ni nombre (19 nov) |
 | Hotel Neptuno | 15274b9f | hecho (19 nov) | FB oficial (dirección y teléfono iguales), sin publicar desde dic 2024; sin verificar. Solo 3 fotos sin fiesta |
-| Hotel Real de TX | 7e47a447 | pendiente | web propia hotelrealdetx.com.mx + FB/IG ya en la base; fotos sin revisar |
-| Hotel Sol y Fiesta | fbfe15e1 | pendiente | web de 2016 (hotelsolyfiesta.com.mx) |
+| Hotel Real de TX | 7e47a447 | pendiente | web propia hotelrealdetx.com.mx + FB/IG ya en la base; fotos sin revisar; FB RealdeTx.Hotel, IG hotelrealdetx, web hotelrealdetx.com.mx |
+| Hotel Sol y Fiesta | fbfe15e1 | pendiente | web de 2016 (hotelsolyfiesta.com.mx); ¿FB profile.php?id=61581007702096 "Hotel Sol y Fiesta Villas" (7 seguidores)? por confirmar; web de 2016 |
 | Hotel Villa Campestre | 95f464c1 | pendiente | |
-| Hotel Villas Tequisquiapan | 52a01acf | pendiente | villastequisquiapan.com.mx vencido |
-| Hotel del Pedregal | 1f6a9890 | pendiente | su `negocio.site` lo cerró Google |
+| Hotel Villas Tequisquiapan | 52a01acf | pendiente | villastequisquiapan.com.mx vencido; FB profile.php?id=100057298906223 |
+| Hotel del Pedregal | 1f6a9890 | pendiente | su `negocio.site` lo cerró Google; FB hotelelpedregaltequisquiapan |
 | Los Sauces | 52ebc80f | pendiente | |
 | Posada El Arrullo | dbec32a9 | pendiente | |
 | Posada Mezquites | 5ddf88f6 | pendiente | |
-| Posada San Francisco | 05327264 | pendiente | nodo OSM 6611206348 |
-| Posada San Javier | a4ab2745 | pendiente | tequisquiapanposadasanjavier.com vencido |
-| Posada del Virrey | 69d3c36a | pendiente | nodo OSM 6611206347 |
+| Posada San Francisco | 05327264 | pendiente | nodo OSM 6611206348; FB profile.php?id=100067192029755 |
+| Posada San Javier | a4ab2745 | pendiente | tequisquiapanposadasanjavier.com vencido; el 55 3184 5583 da páginas de rentas de la CDMX (Living Roomie): no es suya |
+| Posada del Virrey | 69d3c36a | pendiente | nodo OSM 6611206347; sin FB por teléfono |
 | Quinta Cobos TX | 8d6de3f5 | pendiente | |
 | Rancho Los Venados | acc203d5 | pendiente | web rancholosvenados.com + IG ya en la base |
-| Suites Paraíso | c90388df | pendiente | su `.com-hotel.com` es no oficial |
-| Villas Amalu | 9d817ec8 | pendiente | amaluvillas.com.mx vencido |
+| Suites Paraíso | c90388df | pendiente | su `.com-hotel.com` es no oficial; FB suitesparaisotequis |
+| Villas Amalu | 9d817ec8 | pendiente | amaluvillas.com.mx vencido; FB villasamalu (y profile.php?id=100063654921273 "Villas Amalur") |
 
 ### Tanda 2: repaso (ya con fotos propias, revisar huecos)
 
@@ -77,3 +77,5 @@ Cabañas Quinta Rancho Viejo, Hotel Asunción, Hotel Boutique M&F, Regalo del Al
 ## Para decidir (dueño del sitio)
 
 _(bajas sugeridas y hoteles que faltan en la base; se llena conforme avanzo)_
+
+- **Gran Hotel Firenze Tequisquiapan** (Nautha 6, centro): página de Facebook con 13 seguidores, apareció al buscar "hotel elohim". No está en la base; sin revisar.
