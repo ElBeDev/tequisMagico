@@ -459,8 +459,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Villas at Vicente Suárez 28, La Magdalena, 1.8 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   'f9676129-286f-52bf-93a1-86bd1493d54e': { // 7 Soles
-    shortDescription: 'Guesthouse in La Tortuga, 4.1 km from the main square',
-    fullDescription: 'Guesthouse at Carretera 120 Tequisquiapan–Ezequiel Montes, La Tortuga, 4.1 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Inn with a pool, garden and gazebo in La Tortuga, on the road to Ezequiel Montes',
+    fullDescription: 'An inn in La Tortuga, on Highway 120 from Tequisquiapan to Ezequiel Montes, about 4 km from the center and away from the bustle. It has a pool surrounded by a garden with sun loungers, umbrellas and a gazebo, and the rooms open onto an arched corridor; its photos show hot-air balloons drifting over the property. Its Facebook profile has not posted since February 2025, so confirm rates and availability by phone before booking.',
   },
   '95f464c1-9f81-580c-bcfc-e2e88726048c': { // Hotel Villa Campestre
     shortDescription: 'Hotel in Santa María del Camino, 5.6 km from the main square',

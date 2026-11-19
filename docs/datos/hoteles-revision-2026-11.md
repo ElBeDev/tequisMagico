@@ -26,7 +26,7 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 
 | Hotel | id (8) | Estado | Notas |
 |---|---|---|---|
-| 7 Soles | f9676129 | pendiente | posadasietesoles.com vencido |
+| 7 Soles | f9676129 | hecho (19 nov) | Renombrado a Posada Siete Soles (redirect). FB personal sin teléfono/dirección: propiedad solo por nombre + municipio. 7 fotos. Sin publicar desde feb 2025, sin verificar |
 | Bungalows Tequisquiapan | fe244dcb | pendiente | bungalowstequisquiapan.com vencido |
 | Cabañas Gil | 0b38abb1 | pendiente | newalternative.com.mx es de terceros |
 | Casa Geranios | e5d5a3dc | pendiente | casageranios.com vencido |

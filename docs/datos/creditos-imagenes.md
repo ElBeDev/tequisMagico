@@ -518,6 +518,13 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Hotel La Rinconada | `hotel-la-rinconada-recamara.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2274477342667550) | Misma cuenta |
 | Hotel La Rinconada | `hotel-la-rinconada-juegos.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2248065531975398) | Misma cuenta |
 | Hotel La Rinconada | `hotel-la-rinconada-letrero.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2181286925319926) | Misma cuenta |
+| Posada Siete Soles | `7-soles-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=441492704885169) | Perfil «Posada Siete Soles» (Tequisquiapan); sin teléfono ni dirección, propiedad por nombre |
+| Posada Siete Soles | `7-soles-jardin.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=626008313100273) | Misma cuenta |
+| Posada Siete Soles | `7-soles-alberca-habitaciones.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=626000969767674) | Misma cuenta |
+| Posada Siete Soles | `7-soles-camastros.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=661474266220344) | Misma cuenta |
+| Posada Siete Soles | `7-soles-kiosco.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=464496405918132) | Misma cuenta |
+| Posada Siete Soles | `7-soles-pasillo.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=464496445918128) | Misma cuenta |
+| Posada Siete Soles | `7-soles-globos.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=429606032740503) | Misma cuenta |
 
 ## Hotel La Querencia (18 nov 2026)
 

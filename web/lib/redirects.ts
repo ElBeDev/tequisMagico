@@ -17,4 +17,6 @@ export const PLACE_REDIRECTS: Record<string, string> = {
   'wings-bar': 'terraza-wings',
   // 18 nov 2026: "Hotel Asunción Hacienda del Carmen" con el nombre de su letrero y sus redes (databasefix_hotel_asuncion_2026-11-18.sql).
   'hotel-asuncion-hacienda-del-carmen': 'hotel-asuncion',
+  // 19 nov 2026: "7 Soles" con el nombre de su perfil, Posada Siete Soles (databasefix_posada_siete_soles_2026-11-19.sql).
+  '7-soles': 'posada-siete-soles',
 };
