@@ -543,8 +543,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A family grill serving food from northern Mexico on the road to San Juan del Río, in Bordo Blanco, across from Refaccionaria Macías. It serves mixed grills, steaks such as short rib, tomahawk and arrachera, discada, arrachera burgers and guacamole made to order, with a northern-style grill buffet on some dates; to drink there are mezcalitas, carajillo and tequila. It has a dining room and a covered terrace with long tables, and hosts events and Christmas parties. It opened in August 2022.',
   },
   '414caac2-cf00-5165-8417-26cd3e4c8063': { // Madre Selva Pizza
-    shortDescription: 'Artisan stone-oven pizza, next to the square',
-    fullDescription: 'Artisan pizza with a rustic crust, baked in a stone oven and made with fresh ingredients from the region. It is on Morelos Norte, a few steps from the main square.',
+    shortDescription: 'Build-your-own artisan stone-oven pizza, next to the square',
+    fullDescription: 'A pizzeria at Morelos Norte 4, a few steps from the Plaza Miguel Hidalgo, with a dining room and a patio with plants and wooden tables. The pizza is rustic, baked in a stone oven and built to taste with ingredients from the region, from basil, corn or seasonal arugula to cochinita pibil, goat cheese, poblano strips, serrano ham or shrimp; there are also calzones, salads, jocoque, sandwiches on rustic bread baked in house and a sweet hazelnut-cream calzone. It takes reservations and orders by phone, with delivery. Closed on Tuesdays.',
   },
   'f0eafec4-b696-5f8f-a480-a8a8d46b9250': { // Caterin Pizzería Ristorante
     shortDescription: 'Italian food and pizza, pet friendly, on the way to Ezequiel Montes',
