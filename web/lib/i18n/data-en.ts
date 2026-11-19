@@ -539,8 +539,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A grill restaurant on federal highway 120, at km 18, on the way to San Juan del Río and about five minutes from downtown, with a terrace. It serves steaks such as tomahawk, bone marrow, tiraditos, braised oxtail and desserts, with cocktails and wine, and hosts tequila pairing tastings. It takes reservations and opens every day from 1 PM.',
   },
   '05b8540e-e5c6-5b03-83ef-5d7a770fac7d': { // Asadero Ajúa
-    shortDescription: 'Mixed grills, steaks and burgers in Bordo Blanco',
-    fullDescription: 'A grill on the road to San Juan del Río, in Bordo Blanco: charcoal-grilled food, mixed grills, steaks, burgers and cocktails. It describes itself as family-friendly.',
+    shortDescription: 'Northern-style mixed grills and steaks, with a terrace, in Bordo Blanco',
+    fullDescription: 'A family grill serving food from northern Mexico on the road to San Juan del Río, in Bordo Blanco, across from Refaccionaria Macías. It serves mixed grills, steaks such as short rib, tomahawk and arrachera, discada, arrachera burgers and guacamole made to order, with a northern-style grill buffet on some dates; to drink there are mezcalitas, carajillo and tequila. It has a dining room and a covered terrace with long tables, and hosts events and Christmas parties. It opened in August 2022.',
   },
   '414caac2-cf00-5165-8417-26cd3e4c8063': { // Madre Selva Pizza
     shortDescription: 'Artisan stone-oven pizza, next to the square',
