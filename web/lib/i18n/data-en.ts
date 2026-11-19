@@ -519,8 +519,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'It describes itself as the first Italian restaurant in Tequisquiapan, with 25 years of traditional, homestyle Italian cooking. It has a garden and open space, a play area for kids, a large parking lot and access for people with reduced mobility, and it welcomes pets. It serves dine-in and takeout, and hosts private events.',
   },
   '553902ff-88c4-59b7-b1eb-9c0eccfd044e': { // El Cortijo
-    shortDescription: 'Mexican food at Hotel La Querencia, from breakfast on',
-    fullDescription: 'The restaurant of Hotel La Querencia, in the Barrio de San Juan. It calls itself "Tradición mexicana" and serves à la carte breakfast, lunch and dinner every day.',
+    shortDescription: 'Mexican food at Hotel La Querencia, with a barbacoa buffet on Saturdays',
+    fullDescription: 'The restaurant of Hotel La Querencia, on Av. Juárez Oriente in the Barrio de San Juan, with a dining room and a terrace facing the hotel gardens. It calls itself "Tradición mexicana": quesabirrias, octopus, eggs in mole, pork shank in mole or paella, with a cocktail bar. On Saturdays from 8:30 AM there is a barbacoa buffet with handmade tortillas, and on Sundays a buffet from 8:30 to 12:30. It takes reservations by phone.',
   },
   'a9bf8d58-771e-530d-8d08-961f729e0354': { // La Troje
     shortDescription: 'Traditional Mexican food at Hotel Boutique La Granja',
