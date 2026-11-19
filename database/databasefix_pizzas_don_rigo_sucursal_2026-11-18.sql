@@ -18,7 +18,7 @@ VALUES ('32b6afbe-42e5-54b7-bd29-306d23922e0d', $v$Pizzas Don Rigo Sucursal$v$, 
   $v$Calle Campesinos de América, lote 3, manzana 39, Adolfo López Mateos (esquina con Av. Venustiano Carranza)$v$,
   $v$La sucursal de la pizzería del pueblo, con servicio a domicilio$v$,
   $v$La sucursal de Pizzas Don Rigo, la pizzería tradicional de Tequisquiapan, en la calle Campesinos de América, en la colonia Adolfo López Mateos, donde se cambió en 2023. Prepara pizzas con queso natural, entre ellas una de camarón, y también hamburguesas. Se puede comer ahí, pedir para llevar o a domicilio por WhatsApp.$v$,
-  NULL,
+  '',
   ARRAY[
     $v$https://panel.tequismagico.com/uploads/lugares/pizzas-don-rigo-sucursal-horno.jpg$v$,
     $v$https://panel.tequismagico.com/uploads/lugares/pizzas-don-rigo-sucursal-camaron.jpg$v$,
