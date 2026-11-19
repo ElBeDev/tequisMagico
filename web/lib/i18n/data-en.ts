@@ -254,6 +254,10 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     shortDescription: 'The town’s traditional pizzeria, on Juárez Poniente',
     fullDescription: 'Tequisquiapan’s traditional pizzeria, at Av. Juárez Poniente 102, next to Gorditas Las Crucitas, about 600 meters from the square. It serves house pizzas such as Mexican, American, Hawaiian and pepperoni, which its board offers half and half, and it has outdoor tables; you can also order by phone for pickup. It has a branch on Calle Campesinos de América, with delivery.',
   },
+  '32b6afbe-42e5-54b7-bd29-306d23922e0d': { // Pizzas Don Rigo Sucursal
+    shortDescription: 'The branch of the town’s pizzeria, with delivery',
+    fullDescription: 'The branch of Pizzas Don Rigo, Tequisquiapan’s traditional pizzeria, on Calle Campesinos de América in the Adolfo López Mateos neighborhood, where it moved in 2023. It makes pizzas with natural cheese, including a shrimp pizza, and also burgers. You can eat in, take away or order delivery by WhatsApp.',
+  },
   '4133a23e-60d8-5e22-9d5a-88753a7c5d71': { // Vinícola San Juanito
     shortDescription: 'Boutique winery with tastings and views of the Peña de Bernal',
     fullDescription: 'Winery founded in 2007 as a self-sustaining farm in San José de la Laja, within the municipality of Tequisquiapan. The tour goes through the fields, the winery and the cellar; in November 2026 it cost MX$190 (free for children under 12), and tastings of 3 or 6 wines, with or without pizza, cost MX$380 to MX$760. The terrace looks out to the Peña de Bernal; there’s food, a small children’s play area and La Casona, a boutique hotel with just a few rooms. It opens Friday to Sunday, holidays and school vacations, and small groups don’t need to book.',

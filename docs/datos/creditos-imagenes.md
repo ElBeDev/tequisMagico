@@ -93,7 +93,7 @@ Misma regla y mismo destino (`/srv/tequis/uploads/lugares/`), aplicadas con `dat
 
 ⚠️ **Permisos**: igual que las anteriores, sin autorización escrita del negocio.
 
-**Sin foto real, y por qué:** Spa Studio 7 (su única foto es una tira de 1200×301 px), Pizzas Don Rigo (sin web), El Oasis (su portada solo tiene un cartel) y el jacuzzi de Espacio Sense (360 px, se descartó). Usan las genéricas de categoría ya acreditadas.
+**Sin foto real, y por qué:** Spa Studio 7 (su única foto es una tira de 1200×301 px), El Oasis (su portada solo tiene un cartel) y el jacuzzi de Espacio Sense (360 px, se descartó). Usan las genéricas de categoría ya acreditadas.
 
 ## Fotos reales de hospedaje (10 nov 2026)
 
@@ -463,6 +463,10 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Rincón Mexicano | `rincon-mexicano-parrillada.jpg` | [Instagram, 4 may 2026](https://www.instagram.com/p/DX7Yf9Flr8P/) (imagen 3) | Misma cuenta |
 | Rincón Mexicano | `rincon-mexicano-vista.jpg` | [Instagram, 24 ago 2026](https://www.instagram.com/p/Dcb9yAuPlCh/) | Misma cuenta |
 | Rincón Mexicano | `rincon-mexicano-molcajete.jpg` | [Instagram, 6 oct 2023](https://www.instagram.com/p/CyED23TuSCf/) (recortada para quitar su logo) | Misma cuenta |
+| Pizzas Don Rigo Sucursal | `pizzas-don-rigo-sucursal-horno.jpg` | [Facebook Pizzas Don Rigo Sucursal, 1 abr 2023](https://www.facebook.com/photo.php?fbid=788912989378813) | Cuenta de la sucursal: comunicado de su cambio a Campesinos de América L3 M39 (25 feb 2023) con el 414 280 5379; su Instagram @pizzasdonrigo.sucursaltx enlaza este Facebook |
+| Pizzas Don Rigo Sucursal | `pizzas-don-rigo-sucursal-camaron.jpg` | [Facebook, 1 abr 2023](https://www.facebook.com/photo.php?fbid=788913012712144) | Misma cuenta |
+| Pizzas Don Rigo Sucursal | `pizzas-don-rigo-sucursal-rebanada.jpg` | [Facebook, foto de portada del 9 abr 2026](https://www.facebook.com/photo.php?fbid=1650320599904710) | Misma cuenta |
+| Pizzas Don Rigo | `pizzas-don-rigo-interior.jpg` | [Facebook Pizzas Don Rigo, foto de perfil del 1 sep 2022](https://www.facebook.com/photo.php?fbid=396204195963377) (recortada para dejar fuera a clientes de espaldas) | "Juárez # 102" y 414 273 3464, iguales a la base y al DENUE |
 | Viajes y Enoturismo | `viajes-y-enoturismo-mina-redentor.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/i97923ffae35e1342/version/1529349092/image.jpg) |
 | Viajes y Enoturismo | `viajes-y-enoturismo-mina.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/if2c0f136ec710ab1/version/1529349092/image.jpg) |
 | Viajes y Enoturismo | `viajes-y-enoturismo-4x4.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/i4bda6d6d4a0f5f1f/version/1529349093/image.jpg) |
