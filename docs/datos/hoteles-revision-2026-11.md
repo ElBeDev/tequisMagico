@@ -34,8 +34,8 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Elohim | 88604a35 | hecho (19 nov) | Renombrado a Hotel Elohim (redirect). FB oficial (dirección y 2.º teléfono iguales), sin publicar desde 2022; sin verificar. 9 fotos |
 | Hostal Pahpaqui | 215572ec | hecho (19 nov) | Renombrado a Casa Pahpaqui (redirect). FB oficial sin publicar desde may 2020: ¿sigue abierto? Sin verificar. 8 fotos |
 | Hotel Boutique Bello Atardecer | cb296b5a | hecho (19 nov) | Web propia nueva (hotelbelloatardecer.com) + FB activo. 9 fotos de su web. Verificado |
-| Hotel Boutique Casa Grande | 582272a9 | pendiente | FB HotelBoutiqueCasaG (por el 414 690 0787) |
-| Hotel Bugambilias Rooms | 875c0753 | pendiente | su `.mxhotel.site` es no oficial; FB HoteBugambilias (dirección igual, activo abr 2026) |
+| Hotel Boutique Casa Grande | 582272a9 | hecho (19 nov) | FB activo (may 2026), calle y teléfono iguales. 6 fotos de 2018 (las demás con logo). Verificado |
+| Hotel Bugambilias Rooms | 875c0753 | hecho (19 nov) | FB activo (abr 2026), dirección igual. 9 fotos. Verificado |
 | Hotel El Mirador | b2cd923b | hecho (19 nov) | FB oficial (teléfono y dirección iguales), sin publicar desde sep 2024; sin verificar. 7 fotos (2 recortadas por logo) |
 | Hotel Jardín del Edén | eedad335 | hecho (19 nov) | FB activo (oct 2026), teléfono y dirección iguales. 9 fotos. Verificado |
 | Hotel La Baronesa | 5c063219 | pendiente | hotellabaronesa.com vencido; sin FB por teléfono ni nombre (19 nov) |
@@ -43,10 +43,10 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Hotel Real de TX | 7e47a447 | pendiente | web propia hotelrealdetx.com.mx + FB/IG ya en la base; fotos sin revisar; FB RealdeTx.Hotel, IG hotelrealdetx, web hotelrealdetx.com.mx |
 | Hotel Sol y Fiesta | fbfe15e1 | pendiente | web de 2016 (hotelsolyfiesta.com.mx); ¿FB profile.php?id=61581007702096 "Hotel Sol y Fiesta Villas" (7 seguidores)? por confirmar; web de 2016 |
 | Hotel Villa Campestre | 95f464c1 | pendiente | FB HospedajeVillaCampestreTX (por teléfono). Ojo: existe /Volumes/work/hospedajevillacampestre (proyecto propio del dueño del sitio) |
-| Hotel Villas Tequisquiapan | 52a01acf | pendiente | villastequisquiapan.com.mx vencido; FB profile.php?id=100057298906223 |
-| Hotel del Pedregal | 1f6a9890 | pendiente | su `negocio.site` lo cerró Google; FB hotelelpedregaltequisquiapan |
+| Hotel Villas Tequisquiapan | 52a01acf | hecho (19 nov) | FB activo (jun 2026), dirección y teléfono iguales. 7 fotos (2020). Verificado |
+| Hotel del Pedregal | 1f6a9890 | hecho (19 nov) | Renombrado a Hotel El Pedregal (redirect). FB oficial, última publicación dic 2025; sin verificar. 6 fotos |
 | Los Sauces | 52ebc80f | pendiente | ¿FB profile.php?id=61557638716570 "Hotel Sauces Tequisquiapan" (Sauces 1)? por confirmar |
-| Posada El Arrullo | dbec32a9 | pendiente | FB hotel.arrullo |
+| Posada El Arrullo | dbec32a9 | hecho (19 nov) | Renombrado a Hotel El Arrullo (redirect). FB e IG activos (jun 2026). 5 fotos. Verificado |
 | Posada Mezquites | 5ddf88f6 | pendiente | FB profile.php?id=100063723005708 |
 | Posada San Francisco | 05327264 | pendiente | nodo OSM 6611206348; FB profile.php?id=100067192029755 |
 | Posada San Javier | a4ab2745 | pendiente | tequisquiapanposadasanjavier.com vencido; el 55 3184 5583 da páginas de rentas de la CDMX (Living Roomie): no es suya |

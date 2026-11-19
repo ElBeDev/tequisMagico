@@ -415,16 +415,16 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Hotel at Mariano Matamoros 10, Centro, about 500 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   '1f6a9890-b7d6-51c2-a948-a44262d6b891': { // Hotel del Pedregal
-    shortDescription: 'Hotel in the El Pedregal neighborhood, 600 m from the main square',
-    fullDescription: 'Hotel at Hacienda Grande de la Asunción 1, El Pedregal, about 600 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Quiet hotel in El Pedregal, with rooms for couples or families and a garden',
+    fullDescription: 'A hotel on the corner of Hacienda Grande de la Asunción and Potrero del Saladito, in the El Pedregal neighborhood. It has rooms for couples, with a king bed, or for families, with two double beds, along corridors with plants, plus a garden with tables and umbrellas. There is a carport, WiFi and satellite TV. Its Facebook page has not posted since December 2025, so confirm rates by phone or WhatsApp.',
   },
   '0b38abb1-a765-5f4b-9249-5f1a9867702b': { // Cabañas Gil
     shortDescription: 'Six equipped wooden cabins for up to six people, with a heated pool',
     fullDescription: 'Six modern-style wooden cabins at Miguel Hidalgo 19, in La Magdalena, about three minutes by car from the center. They sleep two, four or six people: each has two bedrooms, a living room with a sofa bed, a dining table for six, a kitchen with minibar and coffee maker, a full bathroom, WiFi and cable TV. The shared area has a heated pool with loungers and umbrellas and a garden with barbecue grills and tables, and each cabin has a carport for one car. Pets are not allowed.',
   },
   '52a01acf-4e1e-509a-9f9a-443900dbe952': { // Hotel Villas Tequisquiapan
-    shortDescription: 'Villas in the Hacienda Grande neighborhood, 1.0 km from the main square',
-    fullDescription: 'Villas at Francisco I. Madero 71, Hacienda Grande, 1.0 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 4-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'White two-bedroom villas with a kitchen, set around a heated pool',
+    fullDescription: 'A complex of white colonial-style villas at Prolongación Francisco I. Madero 71, in Hacienda Grande, around a heated pool with a garden. Each villa has two bedrooms, a living room, dining room, kitchen and bathroom, with wooden-beamed ceilings. Pets are welcome and breakfast is served. Book by phone or by message on its Facebook page.',
   },
   '88604a35-6895-5c5d-89df-f2011009d60d': { // Elohim
     shortDescription: 'Simple hotel with a pool, garden and terrace in the Adolfo López Mateos neighborhood',
@@ -435,24 +435,24 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Chalets at Abasolo s/n, La Magdalena, 1.1 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   '875c0753-c911-5e22-800d-236c98b6ad6d': { // Hotel Bugambilias Rooms
-    shortDescription: 'Hotel in the La Magdalena neighborhood, 1.1 km from the main square',
-    fullDescription: 'Hotel at Gral. José María Arteaga 34B, La Magdalena, 1.1 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Small hotel with a pool, a garden with barbecue grills and a coffee station in La Magdalena',
+    fullDescription: 'A small boutique hotel at Gral. José María Arteaga 34B, in the La Magdalena neighborhood, about five minutes by car from the center and ten from the vineyards. It has rooms for couples and families, a pool surrounded by a garden with umbrellas and tables for gatherings, barbecue grills, a coffee station with coffee and pastries, and enclosed parking. Book by WhatsApp or by message on its Facebook page.',
   },
   'eedad335-01c3-52e3-a74d-a333ac42817f': { // Hotel Jardín del Edén
     shortDescription: 'Hotel and restaurant with a pool and hot tub in the Adolfo López Mateos neighborhood',
     fullDescription: 'A hotel and restaurant at Plan de Ayala 72, in the Adolfo López Mateos neighborhood, 1.4 km from Plaza Miguel Hidalgo, which presents itself as a place for families and friends. The rooms (standard, junior, premium and suite) surround an inner courtyard with a fountain and wrought-iron staircases; there is a couples\' room with a balcony and tea and coffee service. It has a pool with a hot tub, parking and a restaurant that serves breakfast.',
   },
   'dbec32a9-3c52-54e9-8a68-dfe25d892219': { // Posada El Arrullo
-    shortDescription: 'Guesthouse in the Adolfo López Mateos neighborhood, 1.4 km from the main square',
-    fullDescription: 'Guesthouse at Av. Venustiano Carranza 130, Adolfo López Mateos, 1.4 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 2-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Two-story hotel with a courtyard full of plants and an electric car charger',
+    fullDescription: 'A two-story hotel at Av. Venustiano Carranza 130, in the Adolfo López Mateos neighborhood, with rooms opening onto a courtyard and corridors full of plants, and a terrace with a cactus mural. It has an electric car charging station that is also open to the public (bring your own cable, with a NEMA 14-50 or standard plug). Book by phone or WhatsApp.',
   },
   '215572ec-3cf7-5235-bab8-9dee7cf81267': { // Hostal Pahpaqui
     shortDescription: 'Hostel with a pool and garden in Barrio de San Juan, with private rooms and a bunk dorm',
     fullDescription: 'A hostel at Paseo del Tepozán Norte 70, in Barrio de San Juan, 1.5 km from Plaza Miguel Hidalgo. It is a two-story house surrounded by a garden with trees, a stone fountain and a pool, with double and triple rooms and a dorm with bunk beds. Its packages have accepted pets at no extra charge. Its Facebook page has not posted since 2020, so confirm it is still open, along with rates and services, by WhatsApp before booking.',
   },
   '582272a9-fa5a-5e60-a55f-0101a74f9de7': { // Hotel Boutique Casa Grande
-    shortDescription: 'Boutique hotel in the La Magdalena neighborhood, 1.5 km from the main square',
-    fullDescription: 'Boutique hotel at Miguel Hidalgo 122, Villas del Sol, La Magdalena, 1.5 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Boutique hotel with orange walls and brick arches in the La Magdalena neighborhood',
+    fullDescription: 'A boutique hotel at Calle Hidalgo 122, in the La Magdalena neighborhood, 1.5 km from Plaza Miguel Hidalgo. The rooms, with wooden headboards and handwoven bedspreads, open onto a courtyard with orange walls and brick arches. It puts together lodging packages for the town festivals, such as the grape harvest or the cheese and wine fair, and accepts Visa and Mastercard. Book by phone or WhatsApp.',
   },
   '9d817ec8-598c-5dd2-ae41-a019800efd3f': { // Villas Amalu
     shortDescription: 'Villas in the La Magdalena neighborhood, 1.8 km from the main square',

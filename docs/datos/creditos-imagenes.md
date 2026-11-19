@@ -582,6 +582,39 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Hotel Neptuno | `neptuno-jardin-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122114300654299476) | Av. Juárez Ote. 5 y 414 273 0224, iguales a la base |
 | Hotel Neptuno | `neptuno-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122103444740299476) | Misma cuenta |
 | Hotel Neptuno | `neptuno-jardin.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122114300612299476) | Misma cuenta |
+| Hotel Bugambilias Rooms | `bugambilias-rooms-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1179629923762638) | José María Arteaga 34B, igual a la base |
+| Hotel Bugambilias Rooms | `bugambilias-rooms-jardin.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=914341350291498) | Misma cuenta |
+| Hotel Bugambilias Rooms | `bugambilias-rooms-fachada-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=784756606583307) | Misma cuenta |
+| Hotel Bugambilias Rooms | `bugambilias-rooms-habitacion.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=784756689916632) | Misma cuenta |
+| Hotel Bugambilias Rooms | `bugambilias-rooms-habitacion-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=866693295056304) | Misma cuenta |
+| Hotel Bugambilias Rooms | `bugambilias-rooms-pasillo.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=784756739916627) | Misma cuenta |
+| Hotel Bugambilias Rooms | `bugambilias-rooms-coffee-station.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=873372291055071) | Misma cuenta |
+| Hotel Bugambilias Rooms | `bugambilias-rooms-asador.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=868384081553892) | Misma cuenta |
+| Hotel Bugambilias Rooms | `bugambilias-rooms-bano.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=877275843998049) | Misma cuenta |
+| Hotel Boutique Casa Grande | `casa-grande-patio.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=183762739053168) | Calle Hidalgo 122 y 414 690 0787, iguales a la base y a Turismo |
+| Hotel Boutique Casa Grande | `casa-grande-arcos.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=183762735719835) | Misma cuenta |
+| Hotel Boutique Casa Grande | `casa-grande-habitacion.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=183761615719947) | Misma cuenta |
+| Hotel Boutique Casa Grande | `casa-grande-habitacion-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=183761649053277) | Misma cuenta |
+| Hotel Boutique Casa Grande | `casa-grande-habitacion-3.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=183761609053281) | Misma cuenta |
+| Hotel Boutique Casa Grande | `casa-grande-habitacion-4.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=183761705719938) | Misma cuenta |
+| Hotel Villas Tequisquiapan | `villas-tequisquiapan-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=183948463110658) | Francisco I. Madero 71 y 414 273 1796, iguales a la base |
+| Hotel Villas Tequisquiapan | `villas-tequisquiapan-villas.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=183948709777300) | Misma cuenta |
+| Hotel Villas Tequisquiapan | `villas-tequisquiapan-estancia.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=183948669777304) | Misma cuenta |
+| Hotel Villas Tequisquiapan | `villas-tequisquiapan-sala.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=183948089777362) | Misma cuenta |
+| Hotel Villas Tequisquiapan | `villas-tequisquiapan-recamara.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=183948326444005) | Misma cuenta |
+| Hotel Villas Tequisquiapan | `villas-tequisquiapan-recamara-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=183948066444031) | Misma cuenta |
+| Hotel Villas Tequisquiapan | `villas-tequisquiapan-cocina.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=183948543110650) | Misma cuenta |
+| Hotel El Pedregal | `hotel-el-pedregal-jardin.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=848471048878816) | 427 130 4343 y la esquina de Hacienda Grande de la Asunción, iguales a la base |
+| Hotel El Pedregal | `hotel-el-pedregal-pasillo.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=153673548358573) | Misma cuenta |
+| Hotel El Pedregal | `hotel-el-pedregal-pasillo-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=119617535097508) | Misma cuenta |
+| Hotel El Pedregal | `hotel-el-pedregal-habitacion.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1056553044737281) | Misma cuenta |
+| Hotel El Pedregal | `hotel-el-pedregal-habitacion-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1056552921403960) | Misma cuenta |
+| Hotel El Pedregal | `hotel-el-pedregal-habitacion-3.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=119616961764232) | Misma cuenta |
+| Hotel El Arrullo | `el-arrullo-fachada.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=415689847352940) | Venustiano Carranza 130 y 414 273 5341, iguales a la base |
+| Hotel El Arrullo | `el-arrullo-patio.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2560173220702126) | Misma cuenta |
+| Hotel El Arrullo | `el-arrullo-terraza.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=828247419430512) | Misma cuenta |
+| Hotel El Arrullo | `el-arrullo-habitacion.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1258569549731628) | Misma cuenta |
+| Hotel El Arrullo | `el-arrullo-calle.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=415689840686274) | Misma cuenta |
 
 ## Hotel La Querencia (18 nov 2026)
 
