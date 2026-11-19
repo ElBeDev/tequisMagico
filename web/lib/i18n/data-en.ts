@@ -507,8 +507,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A charcoal grill and stone-oven restaurant on the road to San Juan del Río, five minutes from the historic center. It describes itself as a family place and offers order-ahead pickup. Open every day from 1 to 9 p.m.',
   },
   '5eab6b57-8046-503b-ac10-35af8d166550': { // La Palapa Sensorial
-    shortDescription: 'Burgers and grilled meat, across from Parque La Pila',
-    fullDescription: 'A grill restaurant across from Parque La Pila. Its specialty is burgers (arrachera, chicken and vegetarian), and it also serves grilled meat with fries and house cheladas. It shows sports games. It opens at 1 p.m.; the hours on its website don’t match each other.',
+    shortDescription: 'Mixed grills, steaks and burgers, across from Parque La Pila',
+    fullDescription: 'A grill restaurant at Ezequiel Montes 3, near the corner of Fray Junípero Serra, across from Parque La Pila. It serves a mixed grill for two, with arrachera, chicken breast, chistorra and Spanish chorizo with fries, grilled nopal with melted cheese, spring onions and chile toreado, as well as steaks with salad and beef burgers. Open every day from 2 PM to 11 PM.',
   },
   '448fb2aa-7d9a-505d-88c6-6b05bf31d9ac': { // La Charamusca
     shortDescription: 'The La Charamusca branch, half a block from the square',
