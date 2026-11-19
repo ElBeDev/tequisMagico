@@ -473,6 +473,7 @@ SQL en `database/databasefix_seo_2026-11-16.sql` (aplicado, con respaldo). El de
 - **El Cortijo** (`database/databasefix_el_cortijo_2026-11-18.sql`): su Instagram confirma que está dentro del Hotel La Querencia; teléfono corregido al de reservaciones (414 106 2170), buffets de barbacoa (sábado) y dominical con precios, terraza, bar, Instagram, cinco fotos reales y `content_verified`. Sin horario publicado.
 - **Jäpi** (`database/databasefix_japi_2026-11-18.sql`): Facebook (vivejapimx) e Instagram confirman Hacienda de la Asunción 205 y el 414 118 2858; horario nuevo de 8 a 21 h (domingo a las 19 h, cierra martes y miércoles), desayunos con precios, patio, reservaciones y WhatsApp, correo, redes, cuatro fotos reales y `content_verified`. En la base no estaba como "Japi" sino como "Jäpi" (se encontró por el teléfono).
 - **La Palapa Sensorial** (`database/databasefix_la_palapa_sensorial_2026-11-18.sql`): Instagram nuevo (oct 2026) con horario de 14 a 23 h todos los días y parrillada para dos; Facebook (sin actividad desde 2019) confirma la dirección. Casi todas sus imágenes son de IA (una con la etiqueta de Instagram) o de stock: solo se usó una foto real. Teléfono sin confirmar, sigue con `content_verified = false`; se quitó "Deportes".
+- **El Atorón** (`database/databasefix_el_atoron_2026-11-18.sql`): su web ya responde por http (no por https) y da horario de 8 a 24 h todos los días; Facebook confirma dirección y teléfono, WhatsApp 414 112 1614, tres fotos reales (comedor, pancita, pozole). Se quitaron "Área de juegos", "Vinos locales" y "Familiar" (solo de tequis.travel). Sin redes activas desde 2020: sigue con `content_verified = false`.
 - Registro de prospectos sin web o con poca presencia en línea: `docs/negocio/prospectos-presencia-digital.md`.
 - Webs que ese día no respondieron: El Atorón, hotelplazatequis.com (Hotel La Plaza, La Cantina, La Valentina y Las Brasas), hotelstgeorge.mx y pozareal.com.mx (el dominio ya no existe). Quedaron en pendientes.
 
@@ -484,7 +485,7 @@ SQL en `database/databasefix_seo_2026-11-16.sql` (aplicado, con respaldo). El de
 |---|---|
 | quesosvai.com (Finca VAI) muestra una página de estacionamiento desde el 14 nov 2026: si vuelve, reponer el `website` en la ficha | Datos |
 | Birria Los Compadres: confirmar si el local de Fernando de Tapia esquina 2 de Abril (post del 7 nov 2026) es una segunda sucursal o un cambio de domicilio | Datos |
-| Revisar las webs que no respondieron el 16 nov 2026: El Atorón, hotelplazatequis.com (4 lugares), hotelstgeorge.mx y pozareal.com.mx (el dominio ya no existe). Si siguen caídas, quitar el `website` o la ficha | Datos |
+| Revisar las webs que no respondieron el 16 nov 2026: ~~El Atorón~~ (responde por http, 18 nov), hotelplazatequis.com (4 lugares), hotelstgeorge.mx y pozareal.com.mx (el dominio ya no existe). Si siguen caídas, quitar el `website` o la ficha | Datos |
 | Búsqueda de marcas antes de registrar el logo en el IMPI | Tú |
 | **Renovar el dominio** antes del 2 nov 2027 (conviene activar la renovación automática en Hostinger) | Tú |
 | Copiar los respaldos fuera del VPS: hoy están en el mismo disco | Tú / proveedor |

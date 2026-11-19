@@ -487,8 +487,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'The bar of Hotel La Plaza de Tequisquiapan, on the main square. It has drinks and bar snacks, you can order from the hotel restaurants’ menu, and it shows live sports. Monday to Thursday it is open until 11 p.m., and Friday and Saturday until 2 a.m.',
   },
   'c7087927-0ce3-5e73-ba3c-11810f87aa05': { // El Atorón
-    shortDescription: 'Lamb barbacoa and Mexican food, with a play area',
-    fullDescription: 'A family Mexican restaurant with more than 20 years, known for its lamb barbacoa and consommé. It also serves chilaquiles, eggs any style, mixiote, tampiqueña, arrachera, pancita and parrillada, as well as steaks, cocktails, wines from the region and house desserts. It has a play area for kids and is five minutes from downtown.',
+    shortDescription: 'Lamb barbacoa and consommé and Mexican food, downtown',
+    fullDescription: 'A Mexican restaurant with more than 20 years at Calle Niños Héroes 49, between Matamoros and Niños Héroes, at the edge of downtown. It is known for its lamb barbacoa and consommé, and also serves chilaquiles, eggs any style, tortas, mixiote, tampiqueña, arrachera, pancita, pozole and parrillada azteca. The dining room is decorated with trees made of plates. It takes reservations and orders by phone, and gives a birthday discount with ID.',
   },
   'aa2d6bd0-5a75-5c87-8bc6-cd0dc2e32843': { // Capricho's
     shortDescription: 'French-Mexican cooking downtown, since 1991',
