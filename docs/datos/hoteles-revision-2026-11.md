@@ -27,7 +27,7 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Hotel | id (8) | Estado | Notas |
 |---|---|---|---|
 | 7 Soles | f9676129 | hecho (19 nov) | Renombrado a Posada Siete Soles (redirect). FB personal sin teléfono/dirección: propiedad solo por nombre + municipio. 7 fotos. Sin publicar desde feb 2025, sin verificar |
-| Bungalows Tequisquiapan | fe244dcb | pendiente | bungalowstequisquiapan.com vencido |
+| Bungalows Tequisquiapan | fe244dcb | hecho (19 nov) | FB activo (nov 2026), teléfono igual. 7 fotos sin logo; muchas de sus imágenes son collages o IA. Verificado |
 | Cabañas Gil | 0b38abb1 | pendiente | newalternative.com.mx es de terceros |
 | Casa Geranios | e5d5a3dc | pendiente | casageranios.com vencido |
 | Chalets Media Luna | 561f2a98 | pendiente | chaletsmedialuna.com vencido |

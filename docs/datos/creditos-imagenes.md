@@ -525,6 +525,13 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Posada Siete Soles | `7-soles-kiosco.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=464496405918132) | Misma cuenta |
 | Posada Siete Soles | `7-soles-pasillo.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=464496445918128) | Misma cuenta |
 | Posada Siete Soles | `7-soles-globos.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=429606032740503) | Misma cuenta |
+| Bungalows Tequisquiapan | `bungalows-tequisquiapan-jardin.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3848594878551950) | 414 231 5836 y Calle Alcatraz 5, iguales a la base |
+| Bungalows Tequisquiapan | `bungalows-tequisquiapan-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3848594711885300) | Misma cuenta |
+| Bungalows Tequisquiapan | `bungalows-tequisquiapan-recamara.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=2564446376966813) | Misma cuenta; recortada para quitar marco y logo |
+| Bungalows Tequisquiapan | `bungalows-tequisquiapan-patio.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=960566944739791) | Misma cuenta |
+| Bungalows Tequisquiapan | `bungalows-tequisquiapan-alberca-asador.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3848595121885259) | Misma cuenta |
+| Bungalows Tequisquiapan | `bungalows-tequisquiapan-eventos.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3848613705216734) | Misma cuenta |
+| Bungalows Tequisquiapan | `bungalows-tequisquiapan-salon.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3848613505216754) | Misma cuenta |
 
 ## Hotel La Querencia (18 nov 2026)
 

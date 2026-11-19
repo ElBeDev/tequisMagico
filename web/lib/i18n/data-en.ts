@@ -467,8 +467,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Hotel at Margarita 20, Santa María del Camino, 5.6 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   'fe244dcb-eb77-5fe8-9c34-e94a72f45a02': { // Bungalows Tequisquiapan
-    shortDescription: 'Bungalows in La Ermita, 5.7 km from the main square',
-    fullDescription: 'Bungalows at Alcatraz 5, La Ermita (carretera 120 km 15), 5.7 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Rustic stone bungalows for 5 to 10 people, with a pool, garden and barbecue grill',
+    fullDescription: 'Rustic-style bungalows with stone walls at Calle Alcatraz 5, in La Ermita, about five minutes from the center along Highway 120. There are bungalows for five and up to ten people around a cobbled courtyard with parking, and a garden with a round pool, umbrellas and a barbecue grill. There are no fixed check-in or check-out times, and the courtyard and a hall can be rented for gatherings and parties. It has WiFi; book by phone or by message on its Facebook page.',
   },
   '15274b9f-5c1a-56ca-965c-d98931953fdc': { // Hotel Neptuno
     shortDescription: 'Hotel in Avenida Juárez Oriente, 300 m from the main square',
