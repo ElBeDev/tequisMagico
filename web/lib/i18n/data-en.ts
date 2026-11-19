@@ -865,8 +865,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Hotel at Nautha 6, Centro, about 500 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 5-star rating in 2025, and in INEGI’s national business directory (DENUE). It has no website of its own, so confirm services and rates by phone before booking.',
   },
   'e88b6910-db50-5185-ac80-f685d7874eca': { // Hotel Boutique Regalo del Alma
-    shortDescription: 'Boutique hotel in Hacienda Grande, 1.4 km from the main square',
-    fullDescription: 'Boutique hotel at Privada Molino de la Paloma 11, Hacienda Grande, 1.4 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 5-star rating in 2025, and in INEGI’s national business directory (DENUE). It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Boutique hotel with 11 rooms, a garden, a pool and a hot tub',
+    fullDescription: 'An 11-room boutique hotel at Privada Molino de la Paloma 11, in Hacienda Grande, about five minutes by car from downtown. According to its listing, it has gardens, a pool, a kids’ pool and a hot tub, a restaurant and café, a chapel, a padel court, a multipurpose room, internet and parking. It has no website of its own: confirm rates and services by phone before booking.',
   },
   '94d1081f-d203-5acc-95b2-828d057a7dcf': { // La Casa Roja
     shortDescription: 'Hotel on Camino al Sauz, 1.6 km from the main square',
