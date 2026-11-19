@@ -881,8 +881,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A small hotel at Av. Juárez Oriente 5, downtown, about 130 meters from Plaza Miguel Hidalgo. It has 11 rooms with queen and king beds, three of them with a balcony, and a lobby with a sitting area by the front desk. It is listed in the municipal tourism office’s 2025 lodging directory. It has no website and its Facebook is rarely updated, so confirm rates and availability by phone before booking.',
   },
   'df76488d-a5f9-5b52-b25c-eb15d1d279db': { // Hotel Boutique M&F
-    shortDescription: 'Boutique hotel on Heroico Colegio Militar, 500 m from the main square',
-    fullDescription: 'Boutique hotel on Avenida Heroico Colegio Militar, Centro, about 500 meters from Plaza Miguel Hidalgo. It is listed in INEGI’s national business directory (DENUE) and in the municipal tourism office’s lodging directory, which in 2025 listed it as Hotel Boutique Crown with a 5-star rating. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Boutique hotel with a terrace bar, 500 m from the main square',
+    fullDescription: 'A boutique hotel at Av. Heroico Colegio Militar 24, downtown, about 500 meters from Plaza Miguel Hidalgo. It has a pool and a terrace bar, Crown, with cocktails and live music. The municipal tourism office’s 2025 directory lists it as Hotel Boutique Crown. Its social media has not been updated since 2023, so call to confirm it is still operating before booking.',
   },
   '291f1294-fc5c-5e25-a182-0025db876cfa': { // Hotel Asunción
     shortDescription: 'Family-run hotel with a courtyard, garden and pool, 1 km from the main square',

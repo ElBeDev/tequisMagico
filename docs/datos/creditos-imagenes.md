@@ -493,6 +493,7 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Hotel Asunción | `hotel-asuncion-fachada.jpg` | [Instagram, 28 mar 2021](https://www.instagram.com/p/CM-H5dBpnvT/) | Misma cuenta |
 | Hotel Asunción | `hotel-asuncion-alberca2.jpg` | [Instagram, 26 mar 2021](https://www.instagram.com/p/CM48CvQpw5h/) | Misma cuenta |
 | Hotel Asunción | `hotel-asuncion-sala.jpg` | [Instagram, 16 sep 2020](https://www.instagram.com/p/CFN27GyJwfn/) | Misma cuenta |
+| Hotel Boutique M&F | `hotel-boutique-myf-habitacion.jpg` | [Facebook Hotel boutique M&F, 14 nov 2023](https://www.facebook.com/photo.php?fbid=317884217661431) (recortada para quitar su logo) | Av. Heroico Colegio Militar 24; su Instagram da el 414 273 5801 de la base |
 
 ## Hotel La Querencia (18 nov 2026)
 
