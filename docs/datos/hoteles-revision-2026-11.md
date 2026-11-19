@@ -38,7 +38,7 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Hotel Bugambilias Rooms | 875c0753 | hecho (19 nov) | FB activo (abr 2026), dirección igual. 9 fotos. Verificado |
 | Hotel El Mirador | b2cd923b | hecho (19 nov) | FB oficial (teléfono y dirección iguales), sin publicar desde sep 2024; sin verificar. 7 fotos (2 recortadas por logo) |
 | Hotel Jardín del Edén | eedad335 | hecho (19 nov) | FB activo (oct 2026), teléfono y dirección iguales. 9 fotos. Verificado |
-| Hotel La Baronesa | 5c063219 | pendiente | hotellabaronesa.com vencido; sin FB por teléfono ni nombre (19 nov) |
+| Hotel La Baronesa | 5c063219 | sin fotos | FB oficial vacío (sin publicaciones ni fotos), web vencida. Solo se agregó FB y correo; foto genérica. Ver Para decidir (TripAdvisor) |
 | Hotel Neptuno | 15274b9f | hecho (19 nov) | FB oficial (dirección y teléfono iguales), sin publicar desde dic 2024; sin verificar. Solo 3 fotos sin fiesta |
 | Hotel Real de TX | 7e47a447 | hecho (19 nov) | Web propia + FB activo (oct 2026). 10 fotos de su web. Verificado |
 | Hotel Sol y Fiesta | fbfe15e1 | hecho (19 nov) | Web nueva solyfiestavillas.com + FB/IG activos. 11 fotos de su web. Verificado |
@@ -78,4 +78,6 @@ Cabañas Quinta Rancho Viejo, Hotel Asunción, Hotel Boutique M&F, Regalo del Al
 
 _(bajas sugeridas y hoteles que faltan en la base; se llena conforme avanzo)_
 
+- **Hotel La Baronesa**: tiene una página de Facebook propia pero vacía (sin fotos). En [TripAdvisor](https://www.tripadvisor.com/Hotel_Review-g1101793-d12705899-Reviews-Hotel_La_Baronesa-Tequisquiapan_Central_Mexico_and_Gulf_Coast.html) hay fotos de clientes. ¿Se usan con crédito (como La Puerta), aunque técnicamente sí tiene una cuenta propia?
+- **Posada Siete Soles**: la propiedad del perfil de Facebook se confirmó solo por el nombre y el municipio (no da teléfono ni dirección). Si no te convence, se quitan sus fotos.
 - **Gran Hotel Firenze Tequisquiapan** (Nautha 6, centro): página de Facebook con 13 seguidores, apareció al buscar "hotel elohim". No está en la base; sin revisar.
