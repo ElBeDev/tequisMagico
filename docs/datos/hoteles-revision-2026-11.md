@@ -1,0 +1,79 @@
+# Revisión de todos los hoteles (nov 2026)
+
+Pedido del dueño del sitio (19 nov 2026): revisar **todos** los hospedajes de la base, uno por uno, con información y fotos reales, igual que los que mandaba a mano (Hotel del Parque, La Rinconada…), pero buscando yo las cuentas. Este archivo es la bitácora de trabajo: **antes de seguir, lee "Método" y busca el primer hotel `pendiente` de la tabla**. Al terminar cada hotel, actualiza su fila.
+
+## Método por hotel
+
+1. **Ficha actual:** `ssh root@72.60.173.175 "sudo -u tequis psql -d tequis -x -c \"select * from places where id='<id>'\""`. Revisa también su sección en `investigacion-hospedaje-2026-11.md` (webs muertas, pines, conflictos ya vistos).
+2. **Buscar cuentas:** web propia → Facebook → Instagram (buscador de Facebook e Instagram en Chrome, y búsqueda web "<nombre> Tequisquiapan"). Una cuenta es **oficial** solo si su teléfono, dirección o web coinciden con los de la base, el DENUE o Turismo. Ojo con homónimos de otras ciudades, dominios secuestrados y portales "no oficial" (`*.com-website.com`, `*.com-hotel.com`, `*.mxhotel.site`, hotelratedirect).
+3. **Datos:** dirección, teléfono/WhatsApp (de la cuenta; `display_number` en el HTML de Facebook), correo, tipos de habitación, amenidades **del vocabulario** (`base-de-datos.md`), rango de precio (`budget/moderate/expensive/luxury`, `''` si no se sabe), fecha de la última publicación. Nada que no esté en una fuente.
+4. **Fotos:** solo de su web; sin web, de su Facebook/Instagram oficial (revisa la portada y la galería completa, no la primera fila). Del lugar: fachada, alberca, jardín, habitaciones, restaurante. Fuera: gente como tema principal, carteles, fotos del pueblo, banco de imágenes, IA. Sin **ninguna** presencia propia: fotos de clientes en TripAdvisor con crédito (excepción autorizada el 17 nov 2026). Técnica: mapear la cuadrícula de Facebook por fbid, bajar miniaturas en un ZIP, hoja de contacto, luego tamaño completo en otro ZIP (pestaña nueva; Chrome bloquea la segunda descarga).
+5. **`content_verified = true`** solo con cuenta oficial confirmada **y** actividad en 2026. Si no, `false` (y sin web queda `noindex`).
+6. **SQL** `database/databasefix_<slug>_2026-11-DD.sql` con encabezado (`-- APLICADA…`, fuentes, conflictos, fbids de fotos). Respaldo antes: `pg_dump -t places > /root/respaldos/places-2026MMDD-<x>.sql`. Fotos con `scp` a `/srv/tequis/uploads/lugares/` + `chown tequis:tequis`.
+7. **Documentos:** `web/lib/i18n/data-en.ts` (descripciones en inglés), `docs/datos/creditos-imagenes.md` (una fila por foto), `docs/web/bitacora.md` (una línea), `docs/negocio/prospectos-presencia-digital.md` (si no tiene web o la tiene mal) y la fila de este archivo.
+8. **Commit** por hotel (`feat(datos): …`). Los cambios de la base salen en la web en ≤5 min sin desplegar; `data-en.ts` necesita `./deploy/deploy.sh web`: despliega cada 3-4 hoteles y siempre al final de la tanda. Verifica con `curl` la ficha en español y en inglés. Sin push a GitHub.
+
+### Lo que NO decido solo
+- **Bajas** (`is_active = false`): si un hotel parece cerrado o no existe, anótalo en "Para decidir" y sigue; el dueño decide.
+- **Hoteles nuevos** que no están en la base: anótalos en "Para decidir", no los des de alta.
+- Renombrar sí (con redirect en `web/lib/redirects.ts`), si su letrero/cuenta usa otro nombre.
+
+## Estado
+
+Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada propio; queda como está) · `repaso` (ya tiene datos y fotos propias de antes; revisar solo si falta algo).
+
+### Tanda 1: con foto genérica (prioridad)
+
+| Hotel | id (8) | Estado | Notas |
+|---|---|---|---|
+| 7 Soles | f9676129 | pendiente | posadasietesoles.com vencido |
+| Bungalows Tequisquiapan | fe244dcb | pendiente | bungalowstequisquiapan.com vencido |
+| Cabañas Gil | 0b38abb1 | pendiente | newalternative.com.mx es de terceros |
+| Casa Geranios | e5d5a3dc | pendiente | casageranios.com vencido |
+| Chalets Media Luna | 561f2a98 | pendiente | chaletsmedialuna.com vencido |
+| Elohim | 88604a35 | pendiente | |
+| Hostal Pahpaqui | 215572ec | pendiente | |
+| Hotel Boutique Bello Atardecer | cb296b5a | pendiente | web Wix sin dominio conectado |
+| Hotel Boutique Casa Grande | 582272a9 | pendiente | |
+| Hotel Bugambilias Rooms | 875c0753 | pendiente | su `.mxhotel.site` es no oficial |
+| Hotel El Mirador | b2cd923b | pendiente | |
+| Hotel Jardín del Edén | eedad335 | pendiente | jardindeledentx.com vencido |
+| Hotel La Baronesa | 5c063219 | pendiente | hotellabaronesa.com vencido |
+| Hotel Neptuno | 15274b9f | pendiente | |
+| Hotel Real de TX | 7e47a447 | pendiente | web propia hotelrealdetx.com.mx + FB/IG ya en la base; fotos sin revisar |
+| Hotel Sol y Fiesta | fbfe15e1 | pendiente | web de 2016 (hotelsolyfiesta.com.mx) |
+| Hotel Villa Campestre | 95f464c1 | pendiente | |
+| Hotel Villas Tequisquiapan | 52a01acf | pendiente | villastequisquiapan.com.mx vencido |
+| Hotel del Pedregal | 1f6a9890 | pendiente | su `negocio.site` lo cerró Google |
+| Los Sauces | 52ebc80f | pendiente | |
+| Posada El Arrullo | dbec32a9 | pendiente | |
+| Posada Mezquites | 5ddf88f6 | pendiente | |
+| Posada San Francisco | 05327264 | pendiente | nodo OSM 6611206348 |
+| Posada San Javier | a4ab2745 | pendiente | tequisquiapanposadasanjavier.com vencido |
+| Posada del Virrey | 69d3c36a | pendiente | nodo OSM 6611206347 |
+| Quinta Cobos TX | 8d6de3f5 | pendiente | |
+| Rancho Los Venados | acc203d5 | pendiente | web rancholosvenados.com + IG ya en la base |
+| Suites Paraíso | c90388df | pendiente | su `.com-hotel.com` es no oficial |
+| Villas Amalu | 9d817ec8 | pendiente | amaluvillas.com.mx vencido |
+
+### Tanda 2: repaso (ya con fotos propias, revisar huecos)
+
+| Hotel | id (8) | Estado | Qué revisar |
+|---|---|---|---|
+| Hotel St. George Spa & Temazcal | e73d6ed4 | repaso | `content_verified` en false; la web no respondía el 11 nov |
+| Suites Poza Real | bfddee5f | repaso | pozareal.com.mx ya no existe: buscar redes |
+| Hotel La Plaza de Tequisquiapan | cec87023 | repaso | la web no respondía el 11 nov; sin redes en la base |
+| Hotel Río Tequisquiapan | 66903af1 | repaso | sin redes en la base |
+| Quinta Los Vela | 47a75d2a | repaso | sin redes en la base |
+| Hotel San Carlos | b8af5274 | repaso | `content_verified` false; fotos "dudosas" |
+| La Toscana de Tequisquiapan | 31b8af78 | repaso | `content_verified` false |
+| Hotel Casa de Vino | 3711e4c6 | repaso | sin Instagram |
+| Arantia, Tres Vidas, La Granja, Quinta Tequisquiapan, Villa Antigua, La Casona, San Juanito, Matian, Salterra, Villa Bugambilia | — | repaso | revisados el 16 nov con web propia; solo si sobra tiempo |
+
+### Ya hechos con este método (18-19 nov 2026)
+
+Cabañas Quinta Rancho Viejo, Hotel Asunción, Hotel Boutique M&F, Regalo del Alma, Hotel Casa Frida, Hotel Casa Jasave, Hotel La Querencia, Hotel La Rinconada, Hotel Las Delicias, Hotel Real de San José, Hotel Villa 12, Hotel Villa Florencia, Hotel del Parque, La Casa Roja, Posada de Don Juan. Dada de baja: Posada Tequisquiapan.
+
+## Para decidir (dueño del sitio)
+
+_(bajas sugeridas y hoteles que faltan en la base; se llena conforme avanzo)_
