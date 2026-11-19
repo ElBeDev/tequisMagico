@@ -26,4 +26,5 @@ export const PLACE_REDIRECTS: Record<string, string> = {
   // 19 nov 2026: hoteles con el nombre de sus cuentas (databasefix_hotel_el_pedregal / _hotel_el_arrullo_2026-11-19.sql).
   'hotel-del-pedregal': 'hotel-el-pedregal',
   'posada-el-arrullo': 'hotel-el-arrullo',
+  'hotel-villa-campestre': 'hospedaje-villa-campestre',
 };

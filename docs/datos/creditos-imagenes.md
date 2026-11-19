@@ -677,6 +677,76 @@ Fotos de su web propia [hotelbelloatardecer.com](https://hotelbelloatardecer.com
 | `bello-atardecer-suite-3.jpg` | Suite | [original](https://hotelbelloatardecer.com/wordpress/wp-content/uploads/2026/03/IMG_0563-scaled.jpg) |
 | `bello-atardecer-suite-4.jpg` | Suite | [original](https://hotelbelloatardecer.com/wordpress/wp-content/uploads/2026/03/IMG_0621-scaled.jpg) |
 
+## Hotel Real de TX (19 nov 2026)
+
+Fotos de su web propia [hotelrealdetx.com.mx](https://www.hotelrealdetx.com.mx), que da el WhatsApp 442 391 8820 (igual a la base) y enlaza su Facebook (Potrero Salitrillo 89, igual a la base).
+
+| Archivo | Qué es | Archivo original |
+|---|---|---|
+| `hotel-real-de-tx-alberca.jpg` | Alberca con palapa | [original](https://www.hotelrealdetx.com.mx/images/slider3.jpg) |
+| `hotel-real-de-tx-alberca-2.jpg` | Alberca y edificio | [original](https://www.hotelrealdetx.com.mx/images/gallery/portfolio8.jpg) |
+| `hotel-real-de-tx-fachada.jpg` | Fachada | [original](https://www.hotelrealdetx.com.mx/images/slider2.jpg) |
+| `hotel-real-de-tx-palapa.jpg` | Palapa y jardín de noche | [original](https://www.hotelrealdetx.com.mx/images/gallery/portfolio2.jpg) |
+| `hotel-real-de-tx-alberca-noche.jpg` | Alberca al atardecer | [original](https://www.hotelrealdetx.com.mx/images/gallery/portfolio7.jpg) |
+| `hotel-real-de-tx-habitacion.jpg` | Habitación | [original](https://www.hotelrealdetx.com.mx/images/gallery/portfolio10.jpg) |
+| `hotel-real-de-tx-habitacion-doble.jpg` | Habitación doble | [original](https://www.hotelrealdetx.com.mx/images/gallery/portfolio11.jpg) |
+| `hotel-real-de-tx-habitacion-terraza.jpg` | Habitación con terraza | [original](https://www.hotelrealdetx.com.mx/images/gallery/portfolio12.jpg) |
+| `hotel-real-de-tx-billar.jpg` | Pasillo con mesa de billar | [original](https://www.hotelrealdetx.com.mx/images/gallery/portfolio9.jpg) |
+| `hotel-real-de-tx-juegos.jpg` | Jardín con juegos infantiles | [original](https://www.hotelrealdetx.com.mx/images/gallery/portfolio15.jpg) |
+
+## Hospedaje Villa Campestre (19 nov 2026)
+
+Fotos de su web propia [hospedajevillacampestre.com](https://hospedajevillacampestre.com), que da Santa María del Camino, enlaza su Facebook (al que lleva el 427 108 3421 de la base) y da el WhatsApp 414 245 9950.
+
+| Archivo | Qué es | Archivo original |
+|---|---|---|
+| `villa-campestre-patio.jpg` | Patio con fuente | [original](https://hospedajevillacampestre.com/images/hero/patio.avif) |
+| `villa-campestre-jardin.jpg` | Jardín y habitaciones | [original](https://hospedajevillacampestre.com/images/home/main.avif) |
+| `villa-campestre-bugambilias.jpg` | Andador con bugambilias y rosales | [original](https://hospedajevillacampestre.com/images/nosotros/nosotros.avif) |
+| `villa-campestre-habitacion.jpg` | Habitación King | [original](https://hospedajevillacampestre.com/images/habitaciones/20/principal.jpg) |
+| `villa-campestre-loft.jpg` | Loft | [original](https://hospedajevillacampestre.com/images/habitaciones/loft1/principal.avif) |
+| `villa-campestre-habitacion-2.jpg` | Habitación con muros de piedra | [original](https://hospedajevillacampestre.com/images/habitaciones/15/principal.jpg) |
+| `villa-campestre-habitaciones-matrimoniales.jpg` | Habitación con dos camas | [original](https://hospedajevillacampestre.com/images/habitaciones/40/principal.avif) |
+| `villa-campestre-habitacion-3.jpg` | Habitación | [original](https://hospedajevillacampestre.com/images/habitaciones/32/principal.jpg) |
+| `villa-campestre-loft-2.jpg` | Loft tipo apartamento | [original](https://hospedajevillacampestre.com/images/habitaciones/loft2/principal.avif) |
+| `villa-campestre-cocina.jpg` | Cocina compartida | [original](https://hospedajevillacampestre.com/images/habitaciones/34/cocina.jpg) |
+
+## Hotel Sol y Fiesta (19 nov 2026)
+
+Fotos de su web propia [solyfiestavillas.com](https://solyfiestavillas.com), que enlaza su perfil de Facebook e Instagram; su correo de 2016 ya era de ese dominio.
+
+| Archivo | Qué es | Archivo original |
+|---|---|---|
+| `sol-y-fiesta-alberca.jpg` | Alberca con sombrillas | [original](https://solyfiestavillas.com/wp-content/uploads/2024/10/hero_solfiesta.jpg) |
+| `sol-y-fiesta-villas.jpg` | Villas y jardín | [original](https://solyfiestavillas.com/wp-content/uploads/2024/03/Header.jpg) |
+| `sol-y-fiesta-villas-2.jpg` | Villas de dos pisos | [original](https://solyfiestavillas.com/wp-content/uploads/2024/08/contact-header.jpg) |
+| `sol-y-fiesta-alberca-jardin.jpg` | Alberca entre árboles | [original](https://solyfiestavillas.com/wp-content/uploads/2024/08/07090709_144-2-1-14-copia-15-scaled.jpg) |
+| `sol-y-fiesta-alberca-2.jpg` | Alberca | [original](https://solyfiestavillas.com/wp-content/uploads/2024/06/amenidades.png) |
+| `sol-y-fiesta-restaurante.jpg` | Restaurante | [original](https://solyfiestavillas.com/wp-content/uploads/2024/08/AboutUs-2.png) |
+| `sol-y-fiesta-habitacion.jpg` | Habitación | [original](https://solyfiestavillas.com/wp-content/uploads/2024/06/1.jpg) |
+| `sol-y-fiesta-habitacion-2.jpg` | Habitación con muros de piedra | [original](https://solyfiestavillas.com/wp-content/uploads/2024/06/home3.jpg) |
+| `sol-y-fiesta-estancia.jpg` | Estancia de villa | [original](https://solyfiestavillas.com/wp-content/uploads/2024/06/3.jpg) |
+| `sol-y-fiesta-recepcion.jpg` | Recepción | [original](https://solyfiestavillas.com/wp-content/uploads/2024/06/home4.jpg) |
+| `sol-y-fiesta-villa.jpg` | Entrada de villa | [original](https://solyfiestavillas.com/wp-content/uploads/2024/08/AboutUs-1.png) |
+
+## Rancho Los Venados (19 nov 2026)
+
+Fotos de su web propia [rancholosvenados.com](http://rancholosvenados.com), la misma de la base, que enlaza su Instagram.
+
+| Archivo | Qué es | Archivo original |
+|---|---|---|
+| `rancho-los-venados-cabanas.jpg` | Cabañas de piedra | [original](http://rancholosvenados.com/assets/images/cabanas-piedra-1.jpg) |
+| `rancho-los-venados-terraza.jpg` | Terraza de cabaña | [original](http://rancholosvenados.com/assets/images/cabana-terraza.jpg) |
+| `rancho-los-venados-recamara.jpg` | Recámara | [original](http://rancholosvenados.com/assets/images/interior-recamara-2.jpg) |
+| `rancho-los-venados-salon.jpg` | Salón con chimenea | [original](http://rancholosvenados.com/assets/images/salon-chimenea.jpg) |
+| `rancho-los-venados-comedor.jpg` | Comedor | [original](http://rancholosvenados.com/assets/images/gastro-restaurante-1.jpg) |
+| `rancho-los-venados-jardin.jpg` | Jardín con cactus | [original](http://rancholosvenados.com/assets/images/jardin-cactus.jpg) |
+| `rancho-los-venados-cabanas-2.jpg` | Cabañas | [original](http://rancholosvenados.com/assets/images/cabanas-piedra-2.jpg) |
+| `rancho-los-venados-recamara-2.jpg` | Recámara | [original](http://rancholosvenados.com/assets/images/interior-recamara-1.jpg) |
+| `rancho-los-venados-estancia.jpg` | Estancia | [original](http://rancholosvenados.com/assets/images/salon-estar.jpg) |
+| `rancho-los-venados-juegos.jpg` | Sala de juegos | [original](http://rancholosvenados.com/assets/images/salon-juegos.jpg) |
+| `rancho-los-venados-jardin-2.jpg` | Jardín | [original](http://rancholosvenados.com/assets/images/jardin-cipreses.jpg) |
+
 ## Historial anterior
 
 ### Fotos reales de negocios específicos (hasta oct 2026; ya no aplica a Freixenet ni Globos)

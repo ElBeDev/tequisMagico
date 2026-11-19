@@ -40,9 +40,9 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Hotel Jardín del Edén | eedad335 | hecho (19 nov) | FB activo (oct 2026), teléfono y dirección iguales. 9 fotos. Verificado |
 | Hotel La Baronesa | 5c063219 | pendiente | hotellabaronesa.com vencido; sin FB por teléfono ni nombre (19 nov) |
 | Hotel Neptuno | 15274b9f | hecho (19 nov) | FB oficial (dirección y teléfono iguales), sin publicar desde dic 2024; sin verificar. Solo 3 fotos sin fiesta |
-| Hotel Real de TX | 7e47a447 | pendiente | web propia hotelrealdetx.com.mx + FB/IG ya en la base; fotos sin revisar; FB RealdeTx.Hotel, IG hotelrealdetx, web hotelrealdetx.com.mx |
-| Hotel Sol y Fiesta | fbfe15e1 | pendiente | web de 2016 (hotelsolyfiesta.com.mx); ¿FB profile.php?id=61581007702096 "Hotel Sol y Fiesta Villas" (7 seguidores)? por confirmar; web de 2016 |
-| Hotel Villa Campestre | 95f464c1 | pendiente | FB HospedajeVillaCampestreTX (por teléfono). Ojo: existe /Volumes/work/hospedajevillacampestre (proyecto propio del dueño del sitio) |
+| Hotel Real de TX | 7e47a447 | hecho (19 nov) | Web propia + FB activo (oct 2026). 10 fotos de su web. Verificado |
+| Hotel Sol y Fiesta | fbfe15e1 | hecho (19 nov) | Web nueva solyfiestavillas.com + FB/IG activos. 11 fotos de su web. Verificado |
+| Hotel Villa Campestre | 95f464c1 | hecho (19 nov) | Renombrado a Hospedaje Villa Campestre (redirect). Web propia + FB (administrado desde la cuenta del dueño del sitio). 10 fotos. Verificado |
 | Hotel Villas Tequisquiapan | 52a01acf | hecho (19 nov) | FB activo (jun 2026), dirección y teléfono iguales. 7 fotos (2020). Verificado |
 | Hotel del Pedregal | 1f6a9890 | hecho (19 nov) | Renombrado a Hotel El Pedregal (redirect). FB oficial, última publicación dic 2025; sin verificar. 6 fotos |
 | Los Sauces | 52ebc80f | pendiente | ¿FB profile.php?id=61557638716570 "Hotel Sauces Tequisquiapan" (Sauces 1)? por confirmar |
@@ -52,7 +52,7 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Posada San Javier | a4ab2745 | pendiente | tequisquiapanposadasanjavier.com vencido; el 55 3184 5583 da páginas de rentas de la CDMX (Living Roomie): no es suya |
 | Posada del Virrey | 69d3c36a | pendiente | nodo OSM 6611206347; sin FB por teléfono |
 | Quinta Cobos TX | 8d6de3f5 | pendiente | FB QuintaCobosTX |
-| Rancho Los Venados | acc203d5 | pendiente | web rancholosvenados.com + IG ya en la base |
+| Rancho Los Venados | acc203d5 | hecho (19 nov) | Fotos de su web (11). Ya verificado |
 | Suites Paraíso | c90388df | pendiente | su `.com-hotel.com` es no oficial; FB suitesparaisotequis |
 | Villas Amalu | 9d817ec8 | pendiente | amaluvillas.com.mx vencido; FB villasamalu (y profile.php?id=100063654921273 "Villas Amalur") |
 

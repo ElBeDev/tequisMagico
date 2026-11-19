@@ -307,8 +307,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Boutique hotel and event garden in the La Magdalena neighborhood, one kilometer from Plaza Miguel Hidalgo. It has a pool with a waterfall, a tennis court, 2,500 m² of green areas, three terraces and parking for 150 cars. Its website lists a spa and a restaurant-bar as upcoming facilities.',
   },
   'fbfe15e1-7c2e-5d2b-a5b0-0b17c476c36b': { // Hotel Sol y Fiesta
-    shortDescription: '23-room hotel with a temazcal, steam room and massages',
-    fullDescription: 'A 23-room hotel on Avenida Heroico Colegio Militar, a five-minute walk from the town center according to its website. It has a restaurant, a bar and a pool bar, a temazcal, a steam room and massages, and offers group packages. Its website dates from 2016, so confirm services when you book.',
+    shortDescription: 'Boutique hotel of rustic brick villas, with a heated pool and restaurant',
+    fullDescription: 'A boutique hotel of rustic brick-and-stone villas at Av. Heroico Colegio Militar 4, about a five-minute walk from the center. The one- and two-story villas surround a garden with large trees and a heated pool with loungers and umbrellas; the rooms have beamed ceilings and some have a sitting area. It has a restaurant with room service, WiFi and spaces for weddings, anniversaries and business meetings.',
   },
   'dd13ffbd-dd3e-5e11-964a-229b43f59c34': { // La Casona Tequisquiapan Hotel & Spa
     shortDescription: '30-room hotel with a heated pool, spa and temazcal',
@@ -319,8 +319,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A suite hotel in Barrio de San Juan, 1.3 km from the main square, with a pool and a terrace overlooking it. Its spa offers massages, body wraps, manicures and a massage with a hot tub, and there is a temazcal by prior reservation. Suites come in standard, superior and Master Family types, and the hotel restaurant is called Mimbre.',
   },
   '7e47a447-116f-54f4-b1e2-f94a7ecbff92': { // Hotel Real de TX
-    shortDescription: 'Hotel with rooms for 2 to 7 people and two family villas',
-    fullDescription: 'A hotel in the Fundadores de Hacienda Grande neighborhood, about 700 meters from Plaza Miguel Hidalgo. Its website offers rooms for 2, 4, 5 or 7 people and two family villas. Confirm services and rates on WhatsApp before booking.',
+    shortDescription: 'Country-style hotel with a pool, palapa and playground, with rooms for 2 to 7 people',
+    fullDescription: 'A country-style hotel at Potrero Salitrillo 89, in El Pedregal, about 700 meters from Plaza Miguel Hidalgo. It has rooms for 2, 4, 5 and up to 7 people and two family villas: singles with a queen bed, doubles with two queen beds and a master suite with a king bed and whirlpool tub, all with air conditioning and a terrace overlooking the pool. The garden has a pool, a palapa and a playground, and there is a covered pool table. Book by WhatsApp.',
   },
   '31b8af78-e2fa-5924-9a55-2f6db72ae7f7': { // La Toscana de Tequisquiapan
     shortDescription: '8-room hotel across from Vinícola Tequisquiapan',
@@ -463,8 +463,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'An inn in La Tortuga, on Highway 120 from Tequisquiapan to Ezequiel Montes, about 4 km from the center and away from the bustle. It has a pool surrounded by a garden with sun loungers, umbrellas and a gazebo, and the rooms open onto an arched corridor; its photos show hot-air balloons drifting over the property. Its Facebook profile has not posted since February 2025, so confirm rates and availability by phone before booking.',
   },
   '95f464c1-9f81-580c-bcfc-e2e88726048c': { // Hotel Villa Campestre
-    shortDescription: 'Hotel in Santa María del Camino, 5.6 km from the main square',
-    fullDescription: 'Hotel at Margarita 20, Santa María del Camino, 5.6 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Rustic estate with nine stone-walled rooms and lofts, 5 km from the center',
+    fullDescription: 'Lodging on a rustic estate in Santa María del Camino, 5 km from downtown Tequisquiapan, with nine stone-walled rooms: some with a king bed, one with two double beds and two lofts, one double-height and one apartment-style for four people. All have a private bathroom, Wi-Fi and a smart TV, and share an equipped kitchen by the courtyard, which has a fountain, rose bushes and bougainvillea. Each room has its own parking space inside the estate and check-in is self-service with a keypad. A wing or the whole estate can be rented for groups of up to 16 people. They answer on WhatsApp from 9 a.m. to 8 p.m.',
   },
   'fe244dcb-eb77-5fe8-9c34-e94a72f45a02': { // Bungalows Tequisquiapan
     shortDescription: 'Rustic stone bungalows for 5 to 10 people, with a pool, garden and barbecue grill',
