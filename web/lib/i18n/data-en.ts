@@ -511,8 +511,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A grill restaurant at Ezequiel Montes 3, near the corner of Fray Junípero Serra, across from Parque La Pila. It serves a mixed grill for two, with arrachera, chicken breast, chistorra and Spanish chorizo with fries, grilled nopal with melted cheese, spring onions and chile toreado, as well as steaks with salad and beef burgers. Open every day from 2 PM to 11 PM.',
   },
   '448fb2aa-7d9a-505d-88c6-6b05bf31d9ac': { // La Charamusca
-    shortDescription: 'The La Charamusca branch, half a block from the square',
-    fullDescription: 'The Tequisquiapan branch of La Charamusca, which also has four locations in the city of Querétaro. It is on Ezequiel Montes, half a block from the main square. Check the hours before you go.',
+    shortDescription: 'Café with artisan bread, breakfast and home-style food, half a block from the square',
+    fullDescription: 'The downtown Tequisquiapan branch of La Charamusca, a café and bakery from Querétaro with several branches, on Ezequiel Montes, half a block from the main square (there is another one in El Pedregal). It opens at 8 AM with breakfasts such as pancakes and enchiladas, home-style lunch, coffee, artisan bread and cakes; in season it serves chiles en nogada. It takes reservations and orders for bread and cakes.',
   },
   '1f7952e7-9184-5a67-a98c-a564150a6a53': { // Il Sapore Italiano
     shortDescription: 'Homestyle Italian cooking, with a garden and play area',
