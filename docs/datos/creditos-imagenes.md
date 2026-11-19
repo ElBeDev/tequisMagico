@@ -480,6 +480,7 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | La Casa Roja | `la-casa-roja-terraza.jpg` | [Instagram, 14 may 2024](https://www.instagram.com/p/C69o9VsSmjf/) | Misma cuenta |
 | La Casa Roja | `la-casa-roja-habitacion.jpg` | [Instagram, 14 may 2024](https://www.instagram.com/p/C69sWj4yy3s/) | Misma cuenta |
 | La Casa Roja | `la-casa-roja-billar.jpg` | [Instagram, 14 may 2024](https://www.instagram.com/p/C69qOhihNdh/) | Misma cuenta |
+| Hotel Casa Frida | `casa-frida-mesa.jpg` | [Facebook Casa Frida Hotel Boutique, 11 feb 2023](https://www.facebook.com/photo.php?fbid=148208948094764) | 442 300 2501, igual a la base. El anuncio de Airbnb "Casa Frida" no se pudo ligar al hotel |
 
 ## Hotel La Querencia (18 nov 2026)
 

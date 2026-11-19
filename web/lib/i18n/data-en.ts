@@ -893,8 +893,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Cabins on Prof. Francisco Martínez Elías street, Barrio de la Magdalena, 1.9 km from Plaza Miguel Hidalgo as the crow flies. They are listed in the municipal tourism office’s lodging directory, which gave them a 3-star rating in 2025, and INEGI’s national business directory (DENUE) lists their events venue on the same street. They have no website of their own, so confirm services and rates by phone before booking.',
   },
   '18962096-51ee-5d88-8f20-e663684b2440': { // Hotel Casa Frida
-    shortDescription: 'Hotel on Morelos Norte street, 130 m from the main square',
-    fullDescription: 'Hotel at Morelos Norte 4, Centro, about 130 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025, and in INEGI’s national business directory (DENUE). It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Boutique hotel with Frida Kahlo murals, 130 m from the main square',
+    fullDescription: 'A boutique hotel at Morelos Norte 4, downtown, about 130 meters from Plaza Miguel Hidalgo. Its rooms are decorated with large, colorful murals inspired by Frida Kahlo and other figures. It is listed in the municipal tourism office’s 2025 lodging directory. It has no website and its Facebook is rarely updated, so confirm rates and availability by phone before booking.',
   },
   '5b02edf5-2c4c-5220-80ae-9da4ad103d45': { // Hotel Villa 12
     shortDescription: 'Hotel on Avenida Niños Héroes, 750 m from the main square',
