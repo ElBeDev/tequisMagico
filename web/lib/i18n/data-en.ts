@@ -873,8 +873,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A guesthouse at Camino al Sauz 65, in Hacienda Grande, 1.6 km from Plaza Miguel Hidalgo. Its red-walled buildings surround a courtyard with a pool and a garden with a mesquite tree, and next to the pool there is a covered terrace with a lounge; it also has a billiards room. In 2026 it opened its restaurant, open Thursday to Saturday from 1 PM to 10 PM and on Sundays from 9 AM to 3 PM for breakfast, with live music on Saturdays. Book by WhatsApp or online from its Instagram.',
   },
   'ecf921b6-b379-5d72-8364-9837f4d95648': { // Hotel La Querencia
-    shortDescription: 'Hotel on Avenida Juárez Oriente, 1.3 km from the main square',
-    fullDescription: 'Hotel on Avenida Juárez Oriente, Barrio de los Tepetates, about 1.3 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 4-star rating in 2025, in the state tourism directory and in INEGI’s national business directory (DENUE). It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Boutique hotel with gardens, two pools and the El Cortijo restaurant',
+    fullDescription: 'A boutique hotel on Avenida Juárez Oriente, in the Barrio de los Tepetates, about 1.3 km from Plaza Miguel Hidalgo. Its buildings surround large gardens with an outdoor pool and a heated indoor pool, and it has a small bullring-style arena, a terrace bar and an events hall. Rooms range from singles with a king bed to doubles. El Cortijo, its Mexican restaurant, is on site. 24-hour front desk, free WiFi and parking; you can book online on its website.',
   },
   '6e68052e-c976-56d0-83aa-268c86ffd514': { // Hotel Casa Jasave
     shortDescription: 'An 11-room hotel on Juárez Oriente, 130 m from the main square',

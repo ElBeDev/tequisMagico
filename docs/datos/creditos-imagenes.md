@@ -480,6 +480,19 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | La Casa Roja | `la-casa-roja-terraza.jpg` | [Instagram, 14 may 2024](https://www.instagram.com/p/C69o9VsSmjf/) | Misma cuenta |
 | La Casa Roja | `la-casa-roja-habitacion.jpg` | [Instagram, 14 may 2024](https://www.instagram.com/p/C69sWj4yy3s/) | Misma cuenta |
 | La Casa Roja | `la-casa-roja-billar.jpg` | [Instagram, 14 may 2024](https://www.instagram.com/p/C69qOhihNdh/) | Misma cuenta |
+
+## Hotel La Querencia (18 nov 2026)
+
+Fotos de su web propia [laquerenciatx.com](https://www.laquerenciatx.com), que da el 414 106 2170 de la base y enlaza su Instagram @hotellaquerenciatx.
+
+| Archivo | Qué es | Archivo original |
+|---|---|---|
+| `la-querencia-alberca.jpg` | Alberca frente al edificio | [original](https://static.wixstatic.com/media/beb44e_2fb44998b5144aa18ad819519d3b30ea~mv2.png) |
+| `la-querencia-jardin.jpg` | Jardín | [original](https://static.wixstatic.com/media/beb44e_ad04236918dc4de4a401bbaff035064b~mv2.png) |
+| `la-querencia-alberca-jardin.jpg` | Alberca entre jardines | [original](https://static.wixstatic.com/media/beb44e_d4557383948d49cea608e97d291116ea~mv2.png) |
+| `la-querencia-ruedo.jpg` | El ruedo | [original](https://static.wixstatic.com/media/beb44e_19c12cf31cfd4e5b82b6dd49ecd8eca9~mv2.png) |
+| `la-querencia-habitacion.jpg` | Habitación con techo de bóveda | [original](https://static.wixstatic.com/media/beb44e_03175ba864dc460c935c618b84f54b0a~mv2.png) |
+| `la-querencia-habitacion-doble.jpg` | Habitación doble | [original](https://static.wixstatic.com/media/beb44e_4762e0a80a264427aa8d3dd3edbdaa43~mv2.png) |
 | Viajes y Enoturismo | `viajes-y-enoturismo-mina-redentor.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/i97923ffae35e1342/version/1529349092/image.jpg) |
 | Viajes y Enoturismo | `viajes-y-enoturismo-mina.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/if2c0f136ec710ab1/version/1529349092/image.jpg) |
 | Viajes y Enoturismo | `viajes-y-enoturismo-4x4.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/i4bda6d6d4a0f5f1f/version/1529349093/image.jpg) |
