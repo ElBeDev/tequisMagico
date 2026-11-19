@@ -861,8 +861,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A wine-themed hotel on Moctezuma street, about 250 meters from Plaza Miguel Hidalgo, with 11 rooms each named after a grape variety: single, double, superior and superior king rooms for 2 to 4 guests, with WiFi and cable TV. It has a wine-therapy spa with a sauna, a jacuzzi area that can be booked privately for evenings with a cheese board and wine, and a pool table. It puts together packages for couples and groups with wine therapy, vineyard tours, tastings and hot air balloon flights. In an August 2026 promotion, with a 10% discount, a night cost 1,485 to 1,935 pesos depending on the room and whether breakfast was included.',
   },
   '70c6ecf0-77ee-52ee-af28-8be3d00b2fea': { // Hotel Villa Florencia
-    shortDescription: 'Hotel on Nautha street, 500 m from the main square',
-    fullDescription: 'Hotel at Nautha 6, Centro, about 500 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 5-star rating in 2025, and in INEGI’s national business directory (DENUE). It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Hotel with arcades, a pool and wedding gardens, 500 m from the main square',
+    fullDescription: 'A hotel at Calle Nautha 6, downtown, about 500 meters from Plaza Miguel Hidalgo. Its arcaded building faces a pool surrounded by palm trees and gardens where weddings and events are held, and it has its own restaurant, Le Marché. It is listed in the municipal tourism office’s 2025 lodging directory. It has no website and its Facebook is rarely updated, so confirm rates and services by phone before booking.',
   },
   'e88b6910-db50-5185-ac80-f685d7874eca': { // Hotel Boutique Regalo del Alma
     shortDescription: 'Boutique hotel with 11 rooms, a garden, a pool and a hot tub',
