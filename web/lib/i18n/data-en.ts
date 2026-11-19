@@ -515,8 +515,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'The downtown Tequisquiapan branch of La Charamusca, a café and bakery from Querétaro with several branches, on Ezequiel Montes, half a block from the main square (there is another one in El Pedregal). It opens at 8 AM with breakfasts such as pancakes and enchiladas, home-style lunch, coffee, artisan bread and cakes; in season it serves chiles en nogada. It takes reservations and orders for bread and cakes.',
   },
   '1f7952e7-9184-5a67-a98c-a564150a6a53': { // Il Sapore Italiano
-    shortDescription: 'Homestyle Italian cooking, with a garden and play area',
-    fullDescription: 'It describes itself as the first Italian restaurant in Tequisquiapan, with 25 years of traditional, homestyle Italian cooking. It has a garden and open space, a play area for kids, a large parking lot and access for people with reduced mobility, and it welcomes pets. It serves dine-in and takeout, and hosts private events.',
+    shortDescription: 'Homestyle Italian food since 2000, with live music on weekends',
+    fullDescription: 'The first Italian restaurant in Tequisquiapan, open since 2000, at Calle Fuentesillas 63, downtown, with tables in a garden. It serves homestyle Italian food: pizzas, pastas, caprese salad and cheese and charcuterie boards, with wine and cocktails. Almost every weekend there is live music with no cover, from classic rock and trova to boleros and jazz. It takes reservations by phone and WhatsApp.',
   },
   '553902ff-88c4-59b7-b1eb-9c0eccfd044e': { // El Cortijo
     shortDescription: 'Mexican food at Hotel La Querencia, with a barbacoa buffet on Saturdays',
