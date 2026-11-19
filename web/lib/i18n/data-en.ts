@@ -897,8 +897,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A boutique hotel at Morelos Norte 4, downtown, about 130 meters from Plaza Miguel Hidalgo. Its rooms are decorated with large, colorful murals inspired by Frida Kahlo and other figures. It is listed in the municipal tourism office’s 2025 lodging directory. It has no website and its Facebook is rarely updated, so confirm rates and availability by phone before booking.',
   },
   '5b02edf5-2c4c-5220-80ae-9da4ad103d45': { // Hotel Villa 12
-    shortDescription: 'Hotel on Avenida Niños Héroes, 750 m from the main square',
-    fullDescription: 'Hotel at Niños Héroes 63, Vergel del Acueducto, about 750 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s directory and in INEGI’s national business directory (DENUE). It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Hotel with simple rooms and a lookout terrace, 750 m from the main square',
+    fullDescription: 'A hotel at Niños Héroes 63, about 750 meters from Plaza Miguel Hidalgo, in a multi-story building that calls itself the tallest in the area. It has simple rooms with cable TV and a terrace overlooking Tequisquiapan, where smoking is allowed. Its social media has not been updated since 2019 and its booking link no longer works, so call to confirm it is still operating before you go.',
   },
 };
 
