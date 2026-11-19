@@ -403,8 +403,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Hotel at De los Sauces 1, Centro, about 300 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   'b2cd923b-8be6-5bed-ad5c-1ee6ed0fd3d5': { // Hotel El Mirador
-    shortDescription: 'Hotel in the El Pedregal neighborhood, 500 m from the main square',
-    fullDescription: 'Hotel at Potrero Gavillero 4, El Pedregal, about 500 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Hotel with a covered pool, garden and gazebo in El Pedregal, seven minutes from the center',
+    fullDescription: 'A hotel at Potrero Gavillero 4, in the El Pedregal neighborhood, about seven minutes from the center, meant for a quiet stay with family or friends. The rooms open onto porticoes around a garden with a gazebo and a glass-covered pool, and it has a dining room where it hosts seasonal dinners, such as its Mexican night on September 15. Its Facebook page has not posted since 2024, so confirm rates by WhatsApp before booking.',
   },
   'c90388df-515a-5e1a-afa6-48b6ec6ba05c': { // Suites Paraíso
     shortDescription: 'Suite hotel in Privada de Camelinas, 500 m from the main square',
@@ -427,8 +427,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Villas at Francisco I. Madero 71, Hacienda Grande, 1.0 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 4-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   '88604a35-6895-5c5d-89df-f2011009d60d': { // Elohim
-    shortDescription: 'Hotel in the Adolfo López Mateos neighborhood, 1.1 km from the main square',
-    fullDescription: 'Hotel at Lucio Blanco 49, Adolfo López Mateos, 1.1 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Simple hotel with a pool, garden and terrace in the Adolfo López Mateos neighborhood',
+    fullDescription: 'A hotel at General Lucio Blanco 49, on the corner of Constitución, in the Adolfo López Mateos neighborhood, 1.1 km from Plaza Miguel Hidalgo. It has double rooms for two and quadruple rooms with two beds, some with a dining table, plus a shared living room and dining room, a terrace with a balcony, a garden and a pool. Its Facebook page has not posted since 2022, so confirm rates and availability by phone or WhatsApp before booking.',
   },
   '561f2a98-aadc-5154-a3f8-f884246be40a': { // Chalets Media Luna
     shortDescription: 'Chalets in the La Magdalena neighborhood, 1.1 km from the main square',
@@ -439,8 +439,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Hotel at Gral. José María Arteaga 34B, La Magdalena, 1.1 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   'eedad335-01c3-52e3-a74d-a333ac42817f': { // Hotel Jardín del Edén
-    shortDescription: 'Hotel in the Adolfo López Mateos neighborhood, 1.4 km from the main square',
-    fullDescription: 'Hotel at Plan de Ayala 72, Adolfo López Mateos, 1.4 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Hotel and restaurant with a pool and hot tub in the Adolfo López Mateos neighborhood',
+    fullDescription: 'A hotel and restaurant at Plan de Ayala 72, in the Adolfo López Mateos neighborhood, 1.4 km from Plaza Miguel Hidalgo, which presents itself as a place for families and friends. The rooms (standard, junior, premium and suite) surround an inner courtyard with a fountain and wrought-iron staircases; there is a couples\' room with a balcony and tea and coffee service. It has a pool with a hot tub, parking and a restaurant that serves breakfast.',
   },
   'dbec32a9-3c52-54e9-8a68-dfe25d892219': { // Posada El Arrullo
     shortDescription: 'Guesthouse in the Adolfo López Mateos neighborhood, 1.4 km from the main square',
@@ -471,8 +471,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Rustic-style bungalows with stone walls at Calle Alcatraz 5, in La Ermita, about five minutes from the center along Highway 120. There are bungalows for five and up to ten people around a cobbled courtyard with parking, and a garden with a round pool, umbrellas and a barbecue grill. There are no fixed check-in or check-out times, and the courtyard and a hall can be rented for gatherings and parties. It has WiFi; book by phone or by message on its Facebook page.',
   },
   '15274b9f-5c1a-56ca-965c-d98931953fdc': { // Hotel Neptuno
-    shortDescription: 'Hotel in Avenida Juárez Oriente, 300 m from the main square',
-    fullDescription: 'Hotel at Av. Juárez Oriente 5, Centro, about 300 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Hotel on Avenida Juárez with a tree-filled garden, pool and pergola for events',
+    fullDescription: 'A hotel at Av. Juárez Oriente 5, in the center, about 300 meters from Plaza Miguel Hidalgo. At the back it has a large garden with trees and palms, a pool and pergolas where it hosts parties and gatherings. Its Facebook page has not posted since December 2024, so confirm rates and availability by phone before booking.',
   },
   '5039f5f3-5040-549f-834e-9293413bbf6d': { // Rincón Mexicano
     shortDescription: 'Mexican food and strawberries and cream, with a terrace over the arcade by the square',

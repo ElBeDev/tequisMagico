@@ -554,6 +554,34 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Casa Pahpaqui | `casa-pahpaqui-recamara-triple.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1819860321575785) | Misma cuenta |
 | Casa Pahpaqui | `casa-pahpaqui-literas.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1819917584903392) | Misma cuenta |
 | Casa Pahpaqui | `casa-pahpaqui-recamara-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1819860458242438) | Misma cuenta |
+| Hotel Elohim | `elohim-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=496607985802334) | Lucio Blanco 49 y 414 273 0403, iguales a la base y a Turismo |
+| Hotel Elohim | `elohim-recamara.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=131655788563474) | Misma cuenta |
+| Hotel Elohim | `elohim-terraza.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=131656731896713) | Misma cuenta |
+| Hotel Elohim | `elohim-jardin.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=131656611896725) | Misma cuenta |
+| Hotel Elohim | `elohim-recamara-doble.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=131652228563830) | Misma cuenta |
+| Hotel Elohim | `elohim-sala.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=131651385230581) | Misma cuenta |
+| Hotel Elohim | `elohim-balcon.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=131662841896102) | Misma cuenta |
+| Hotel Elohim | `elohim-recamara-comedor.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=131655655230154) | Misma cuenta |
+| Hotel Elohim | `elohim-comedor.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=131651348563918) | Misma cuenta |
+| Hotel El Mirador | `el-mirador-kiosco-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3595971313825718) | Potrero Gavillero 4 y 414 226 9996, iguales a la base |
+| Hotel El Mirador | `el-mirador-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3600749503347899) | Misma cuenta |
+| Hotel El Mirador | `el-mirador-jardin-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3460741527348698) | Misma cuenta |
+| Hotel El Mirador | `el-mirador-portal.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=4378709882218520) | Misma cuenta |
+| Hotel El Mirador | `el-mirador-alberca-techada.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=4255755801180596) | Misma cuenta |
+| Hotel El Mirador | `el-mirador-jardin.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3595971310492385) | Misma cuenta |
+| Hotel El Mirador | `el-mirador-comedor.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=4372037652885743) | Misma cuenta |
+| Hotel Jardín del Edén | `jardin-del-eden-fachada.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122167125788020577) | Plan de Ayala 72 y 414 114 8318, iguales a la base |
+| Hotel Jardín del Edén | `jardin-del-eden-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122167125716020577) | Misma cuenta |
+| Hotel Jardín del Edén | `jardin-del-eden-patio.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122167125524020577) | Misma cuenta |
+| Hotel Jardín del Edén | `jardin-del-eden-habitacion.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122212156424020577) | Misma cuenta |
+| Hotel Jardín del Edén | `jardin-del-eden-restaurante.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122212156334020577) | Misma cuenta |
+| Hotel Jardín del Edén | `jardin-del-eden-habitacion-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122167126124020577) | Misma cuenta |
+| Hotel Jardín del Edén | `jardin-del-eden-habitacion-3.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122167126046020577) | Misma cuenta |
+| Hotel Jardín del Edén | `jardin-del-eden-comedor.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122212156292020577) | Misma cuenta |
+| Hotel Jardín del Edén | `jardin-del-eden-habitacion-4.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122167125992020577) | Misma cuenta |
+| Hotel Neptuno | `neptuno-jardin-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122114300654299476) | Av. Juárez Ote. 5 y 414 273 0224, iguales a la base |
+| Hotel Neptuno | `neptuno-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122103444740299476) | Misma cuenta |
+| Hotel Neptuno | `neptuno-jardin.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122114300612299476) | Misma cuenta |
 
 ## Hotel La Querencia (18 nov 2026)
 

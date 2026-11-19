@@ -31,15 +31,15 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Cabañas Gil | 0b38abb1 | hecho (19 nov) | FB oficial (teléfono y dirección iguales); última actividad dic 2023, sin verificar. 9 fotos |
 | Casa Geranios | e5d5a3dc | hecho (19 nov) | FB oficial (teléfono y calle iguales), sin publicar desde mar 2023; sin verificar. 5 fotos |
 | Chalets Media Luna | 561f2a98 | pendiente | chaletsmedialuna.com vencido |
-| Elohim | 88604a35 | pendiente | |
+| Elohim | 88604a35 | hecho (19 nov) | Renombrado a Hotel Elohim (redirect). FB oficial (dirección y 2.º teléfono iguales), sin publicar desde 2022; sin verificar. 9 fotos |
 | Hostal Pahpaqui | 215572ec | hecho (19 nov) | Renombrado a Casa Pahpaqui (redirect). FB oficial sin publicar desde may 2020: ¿sigue abierto? Sin verificar. 8 fotos |
 | Hotel Boutique Bello Atardecer | cb296b5a | hecho (19 nov) | Web propia nueva (hotelbelloatardecer.com) + FB activo. 9 fotos de su web. Verificado |
 | Hotel Boutique Casa Grande | 582272a9 | pendiente | |
 | Hotel Bugambilias Rooms | 875c0753 | pendiente | su `.mxhotel.site` es no oficial |
-| Hotel El Mirador | b2cd923b | pendiente | |
-| Hotel Jardín del Edén | eedad335 | pendiente | jardindeledentx.com vencido |
+| Hotel El Mirador | b2cd923b | hecho (19 nov) | FB oficial (teléfono y dirección iguales), sin publicar desde sep 2024; sin verificar. 7 fotos (2 recortadas por logo) |
+| Hotel Jardín del Edén | eedad335 | hecho (19 nov) | FB activo (oct 2026), teléfono y dirección iguales. 9 fotos. Verificado |
 | Hotel La Baronesa | 5c063219 | pendiente | hotellabaronesa.com vencido |
-| Hotel Neptuno | 15274b9f | pendiente | |
+| Hotel Neptuno | 15274b9f | hecho (19 nov) | FB oficial (dirección y teléfono iguales), sin publicar desde dic 2024; sin verificar. Solo 3 fotos sin fiesta |
 | Hotel Real de TX | 7e47a447 | pendiente | web propia hotelrealdetx.com.mx + FB/IG ya en la base; fotos sin revisar |
 | Hotel Sol y Fiesta | fbfe15e1 | pendiente | web de 2016 (hotelsolyfiesta.com.mx) |
 | Hotel Villa Campestre | 95f464c1 | pendiente | |

@@ -21,4 +21,6 @@ export const PLACE_REDIRECTS: Record<string, string> = {
   '7-soles': 'posada-siete-soles',
   // 19 nov 2026: "Hostal Pahpaqui" con el nombre de su página, Casa Pahpaqui (databasefix_casa_pahpaqui_2026-11-19.sql).
   'hostal-pahpaqui': 'casa-pahpaqui',
+  // 19 nov 2026: "Elohim" con el nombre de su página, Hotel Elohim (databasefix_elohim_2026-11-19.sql).
+  'elohim': 'hotel-elohim',
 };
