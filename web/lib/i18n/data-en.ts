@@ -419,8 +419,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Hotel at Hacienda Grande de la Asunción 1, El Pedregal, about 600 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   '0b38abb1-a765-5f4b-9249-5f1a9867702b': { // Cabañas Gil
-    shortDescription: 'Cabins in the La Magdalena neighborhood, 800 m from the main square',
-    fullDescription: 'Cabins at Miguel Hidalgo 19, Los Sabinos, La Magdalena, about 800 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Six equipped wooden cabins for up to six people, with a heated pool',
+    fullDescription: 'Six modern-style wooden cabins at Miguel Hidalgo 19, in La Magdalena, about three minutes by car from the center. They sleep two, four or six people: each has two bedrooms, a living room with a sofa bed, a dining table for six, a kitchen with minibar and coffee maker, a full bathroom, WiFi and cable TV. The shared area has a heated pool with loungers and umbrellas and a garden with barbecue grills and tables, and each cabin has a carport for one car. Pets are not allowed.',
   },
   '52a01acf-4e1e-509a-9f9a-443900dbe952': { // Hotel Villas Tequisquiapan
     shortDescription: 'Villas in the Hacienda Grande neighborhood, 1.0 km from the main square',

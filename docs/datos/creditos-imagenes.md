@@ -532,6 +532,15 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Bungalows Tequisquiapan | `bungalows-tequisquiapan-alberca-asador.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3848595121885259) | Misma cuenta |
 | Bungalows Tequisquiapan | `bungalows-tequisquiapan-eventos.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3848613705216734) | Misma cuenta |
 | Bungalows Tequisquiapan | `bungalows-tequisquiapan-salon.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3848613505216754) | Misma cuenta |
+| Cabañas Gil | `cabanas-gil-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=265276848837437) | 55 2955 9421 y Miguel Hidalgo 19, iguales a la base |
+| Cabañas Gil | `cabanas-gil-cabanas-noche.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=842806251186616) | Misma cuenta |
+| Cabañas Gil | `cabanas-gil-comedor.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=842806511186590) | Misma cuenta |
+| Cabañas Gil | `cabanas-gil-recamara.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=842806571186584) | Misma cuenta |
+| Cabañas Gil | `cabanas-gil-sala-cocina.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=842806484519926) | Misma cuenta |
+| Cabañas Gil | `cabanas-gil-alberca-noche.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=816021123865129) | Misma cuenta |
+| Cabañas Gil | `cabanas-gil-recamara-individuales.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=816021593865082) | Misma cuenta |
+| Cabañas Gil | `cabanas-gil-jardin.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=842806284519946) | Misma cuenta |
+| Cabañas Gil | `cabanas-gil-cocineta.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=154252733273183) | Misma cuenta |
 
 ## Hotel La Querencia (18 nov 2026)
 
