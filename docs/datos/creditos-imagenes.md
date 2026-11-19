@@ -667,6 +667,33 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Villas Amalur | `villas-amalur-recamara-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=113367716903710) | Misma cuenta |
 | Villas Amalur | `villas-amalur-recamara-3.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=113367656903716) | Misma cuenta |
 | Villas Amalur | `villas-amalur-recamara-4.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=113366673570481) | Misma cuenta |
+| Posada del Virrey | `posada-del-virrey-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1750572093745476) | Guillermo Prieto Norte 9 y 414 273 0239, iguales a la base |
+| Posada del Virrey | `posada-del-virrey-vestibulo.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1455536596582362) | Misma cuenta |
+| Posada del Virrey | `posada-del-virrey-patio-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1357742693028420) | Misma cuenta |
+| Posada del Virrey | `posada-del-virrey-fuente.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=802206071915421) | Misma cuenta |
+| Posada del Virrey | `posada-del-virrey-pasillo.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1455536633249025) | Misma cuenta |
+| Posada del Virrey | `posada-del-virrey-patio.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1455536306582391) | Misma cuenta |
+| Posada del Virrey | `posada-del-virrey-sala.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1357742973028392) | Misma cuenta |
+| Posada del Virrey | `posada-del-virrey-habitacion.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=1357742649695091) | Misma cuenta |
+| Posada del Virrey | `posada-del-virrey-alberca-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=876578884478139) | Misma cuenta |
+| Posada San Javier | `posada-san-javier-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=699892932151704) | Morelos 63, igual a la base |
+| Posada San Javier | `posada-san-javier-alberca-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=699890858818578) | Misma cuenta |
+| Posada San Javier | `posada-san-javier-fachada.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=699890328818631) | Misma cuenta |
+| Posada San Javier | `posada-san-javier-edificio.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=699891188818545) | Misma cuenta |
+| Posada San Javier | `posada-san-javier-patio.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=699891068818557) | Misma cuenta |
+| Posada San Javier | `posada-san-javier-habitacion.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=699892915485039) | Misma cuenta |
+| Posada San Javier | `posada-san-javier-habitacion-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=699891452151852) | Misma cuenta |
+| Posada San Javier | `posada-san-javier-habitacion-3.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=699891335485197) | Misma cuenta |
+| Posada San Javier | `posada-san-javier-sala.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=699891238818540) | Misma cuenta |
+| Chalets Media Luna | `chalets-media-luna-alberca.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=4947085845391183) | Abasolo esq. Arteaga y 414 119 0468, iguales a la base |
+| Chalets Media Luna | `chalets-media-luna-chalets.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=691992136259222) | Misma cuenta |
+| Chalets Media Luna | `chalets-media-luna-terraza.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=4815684311864671) | Misma cuenta |
+| Chalets Media Luna | `chalets-media-luna-noche.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=4765657993533970) | Misma cuenta |
+| Chalets Media Luna | `chalets-media-luna-recamara.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=585243726934064) | Misma cuenta |
+| Chalets Media Luna | `chalets-media-luna-loft.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=4570222329744205) | Misma cuenta |
+| Chalets Media Luna | `chalets-media-luna-recamara-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=4578807402219031) | Misma cuenta |
+| Chalets Media Luna | `chalets-media-luna-entrada.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=585243763600727) | Misma cuenta |
+| Chalets Media Luna | `chalets-media-luna-alberca-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=561290022662768) | Misma cuenta |
 
 ## Hotel La Querencia (18 nov 2026)
 

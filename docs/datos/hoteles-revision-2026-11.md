@@ -30,7 +30,7 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Bungalows Tequisquiapan | fe244dcb | hecho (19 nov) | FB activo (nov 2026), teléfono igual. 7 fotos sin logo; muchas de sus imágenes son collages o IA. Verificado |
 | Cabañas Gil | 0b38abb1 | hecho (19 nov) | FB oficial (teléfono y dirección iguales); última actividad dic 2023, sin verificar. 9 fotos |
 | Casa Geranios | e5d5a3dc | hecho (19 nov) | FB oficial (teléfono y calle iguales), sin publicar desde mar 2023; sin verificar. 5 fotos |
-| Chalets Media Luna | 561f2a98 | pendiente | chaletsmedialuna.com vencido; sin FB por teléfono ni nombre (19 nov) |
+| Chalets Media Luna | 561f2a98 | hecho (19 nov) | FB oficial (dirección y teléfono iguales); web caída; sin publicar desde jul 2024. 9 fotos. Sin verificar |
 | Elohim | 88604a35 | hecho (19 nov) | Renombrado a Hotel Elohim (redirect). FB oficial (dirección y 2.º teléfono iguales), sin publicar desde 2022; sin verificar. 9 fotos |
 | Hostal Pahpaqui | 215572ec | hecho (19 nov) | Renombrado a Casa Pahpaqui (redirect). FB oficial sin publicar desde may 2020: ¿sigue abierto? Sin verificar. 8 fotos |
 | Hotel Boutique Bello Atardecer | cb296b5a | hecho (19 nov) | Web propia nueva (hotelbelloatardecer.com) + FB activo. 9 fotos de su web. Verificado |
@@ -49,8 +49,8 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Posada El Arrullo | dbec32a9 | hecho (19 nov) | Renombrado a Hotel El Arrullo (redirect). FB e IG activos (jun 2026). 5 fotos. Verificado |
 | Posada Mezquites | 5ddf88f6 | hecho (19 nov) | Renombrado a Hotel Los Mezquites (redirect). FB oficial, sin publicar desde sep 2023; sin verificar. 9 fotos |
 | Posada San Francisco | 05327264 | hecho (19 nov) | FB oficial abandonado desde 2013; sin verificar. 9 fotos |
-| Posada San Javier | a4ab2745 | pendiente | tequisquiapanposadasanjavier.com vencido; el 55 3184 5583 da páginas de rentas de la CDMX (Living Roomie): no es suya |
-| Posada del Virrey | 69d3c36a | pendiente | nodo OSM 6611206347; sin FB por teléfono |
+| Posada San Javier | a4ab2745 | hecho (19 nov) | FB oficial (dirección igual), sin publicar desde ago 2025; teléfono de la base corregido. 9 fotos. Sin verificar |
+| Posada del Virrey | 69d3c36a | hecho (19 nov) | FB activo (nov 2026), dirección y teléfono iguales; web caída. 9 fotos. Verificado |
 | Quinta Cobos TX | 8d6de3f5 | hecho (19 nov) | Casa completa en renta. FB oficial (teléfono igual) poco activo; sin verificar. 9 fotos |
 | Rancho Los Venados | acc203d5 | hecho (19 nov) | Fotos de su web (11). Ya verificado |
 | Suites Paraíso | c90388df | hecho (19 nov) | FB e IG activos (sep 2026), teléfono igual. 13 fotos. Verificado |

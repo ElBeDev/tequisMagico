@@ -367,8 +367,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A hotel complex of two-story villas at Av. Juárez Oriente 19, about 500 meters from Plaza Miguel Hidalgo, with a pool, a palapa, sun loungers and a large garden with a children’s playground; it bills itself as the ideal place to enjoy with the family. According to the rates it published, it has double rooms with a king bed, minibar and full bathroom; villa-style suites for six with two bedrooms, dining room, kitchen and a whirlpool tub; and houses for eight with three bedrooms, three bathrooms with whirlpool tubs, a fully equipped kitchen, a living room with fireplace, a garden table and wireless internet. Its Facebook page has not posted since 2021 and its website is not ready yet, so confirm rates and availability by phone before booking.',
   },
   '69d3c36a-2770-560e-b894-daf5e19999a2': { // Posada del Virrey
-    shortDescription: 'Guesthouse in Guillermo Prieto street, 100 m from the main square',
-    fullDescription: 'Guesthouse at Guillermo Prieto 9-N, Centro, about 100 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Colonial inn downtown with arched courtyards, a pool and breakfast included',
+    fullDescription: 'A colonial-style inn at Guillermo Prieto Norte 9, downtown, a few steps from the crafts market and the main square. The rooms, each with its own name, surround a lobby with a fountain and arched courtyards with bougainvillea, and at the back there is a garden with a pool, sun loungers and umbrellas. American breakfast is included in the breakfast room and there is private parking. Book directly with the hotel by WhatsApp.',
   },
   'cb296b5a-def1-5475-b6c8-f795d656cea6': { // Hotel Boutique Bello Atardecer
     shortDescription: 'Four suites in a restored mansion steps from Andador Juárez, with cheese and wine tours',
@@ -391,8 +391,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A guesthouse at Av. Centenario Norte 20, a block from downtown and about 300 meters from Plaza Miguel Hidalgo. It has simple, double and family rooms, and a front desk with a lounge and plants. Its social media advertised rooms from 400 pesos per person. Its social media has not been updated since 2022, so confirm rates and availability by phone or WhatsApp.',
   },
   'a4ab2745-6bca-5f97-8a7d-65a12beba213': { // Posada San Javier
-    shortDescription: 'Guesthouse in Morelos Norte street, 300 m from the main square',
-    fullDescription: 'Guesthouse at Morelos Norte 63, Centro, about 300 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 2-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Downtown inn with 15 rooms, a pool, garden and parking',
+    fullDescription: 'A fifteen-room inn at Morelos 63, downtown, about 400 meters from the main square. It has a two-story white building around a courtyard with parking, and at the back a garden with a pool and kiddie pool in front of a hall with an arched glass façade, where it hosts dinners and parties. Its Facebook page has not posted since August 2025, so confirm rates by phone or WhatsApp.',
   },
   'e5d5a3dc-4c48-5973-b949-1aad29b8e01f': { // Casa Geranios
     shortDescription: 'Guesthouse on Calle Moctezuma, a few blocks from the main square',
@@ -431,8 +431,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A hotel at General Lucio Blanco 49, on the corner of Constitución, in the Adolfo López Mateos neighborhood, 1.1 km from Plaza Miguel Hidalgo. It has double rooms for two and quadruple rooms with two beds, some with a dining table, plus a shared living room and dining room, a terrace with a balcony, a garden and a pool. Its Facebook page has not posted since 2022, so confirm rates and availability by phone or WhatsApp before booking.',
   },
   '561f2a98-aadc-5154-a3f8-f884246be40a': { // Chalets Media Luna
-    shortDescription: 'Chalets in the La Magdalena neighborhood, 1.1 km from the main square',
-    fullDescription: 'Chalets at Abasolo s/n, La Magdalena, 1.1 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Eight chalets with kitchens and terraces around a pool, in La Magdalena',
+    fullDescription: 'Eight white chalets with tiled roofs on the corner of Abasolo and Arteaga, in the La Magdalena neighborhood, about five minutes from the center. Each chalet has an equipped kitchen with a dining area, TV and a terrace with armchairs facing the garden and a free-form pool; some are on two levels. There is WiFi and security. Its Facebook page has not posted since 2024 and its website is down, so confirm rates by phone or WhatsApp.',
   },
   '875c0753-c911-5e22-800d-236c98b6ad6d': { // Hotel Bugambilias Rooms
     shortDescription: 'Small hotel with a pool, a garden with barbecue grills and a coffee station in La Magdalena',
