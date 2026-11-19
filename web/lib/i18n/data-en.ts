@@ -387,8 +387,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Guesthouse at Moctezuma 2, Centro, about 200 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 2-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   '21ee43b5-b4de-5724-a5f3-e734645751b9': { // Posada de Don Juan
-    shortDescription: 'Guesthouse in Avenida Centenario Norte, 300 m from the main square',
-    fullDescription: 'Guesthouse at Av. Centenario Norte 20, Centro, about 300 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 2-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Simple guesthouse a block from downtown, from 400 pesos per person',
+    fullDescription: 'A guesthouse at Av. Centenario Norte 20, a block from downtown and about 300 meters from Plaza Miguel Hidalgo. It has simple, double and family rooms, and a front desk with a lounge and plants. Its social media advertised rooms from 400 pesos per person. Its social media has not been updated since 2022, so confirm rates and availability by phone or WhatsApp.',
   },
   'a4ab2745-6bca-5f97-8a7d-65a12beba213': { // Posada San Javier
     shortDescription: 'Guesthouse in Morelos Norte street, 300 m from the main square',

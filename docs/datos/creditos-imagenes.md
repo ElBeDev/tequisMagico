@@ -499,6 +499,10 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Hotel Villa 12 | `hotel-villa-12-vista.jpg` | [Facebook, 2019](https://www.facebook.com/photo.php?fbid=2292092697564728) (recortada para quitar su logo) | Misma cuenta |
 | Hotel Villa 12 | `hotel-villa-12-terraza.jpg` | [Facebook, 2019](https://www.facebook.com/photo.php?fbid=2265563803550951) (recortada) | Misma cuenta |
 | Hotel Villa 12 | `hotel-villa-12-habitacion2.jpg` | [Facebook, 2019](https://www.facebook.com/photo.php?fbid=2265562686884396) (recortada) | Misma cuenta |
+| Posada de Don Juan | `posada-don-juan-habitacion.jpg` | [Facebook Posada Don Juan Tequis, feb 2022](https://www.facebook.com/photo.php?fbid=367615485207008) (enderezada y recortada al interior de su marco, sin texto) | "Av centenario #20", igual a la base; su Instagram @posadadonjuantx da la misma dirección |
+| Posada de Don Juan | `posada-don-juan-sala.jpg` | [Facebook, feb 2022](https://www.facebook.com/photo.php?fbid=365253215443235) (ídem) | Misma cuenta |
+| Posada de Don Juan | `posada-don-juan-recepcion.jpg` | [Instagram, 18 dic 2021](https://www.instagram.com/p/CXo7Coes8_h/) (recortada para quitar el texto) | Misma cuenta |
+| Posada de Don Juan | `posada-don-juan-habitacion-familiar.jpg` | [Facebook, feb 2022](https://www.facebook.com/photo.php?fbid=368787648423125) (ídem) | Misma cuenta |
 
 ## Hotel La Querencia (18 nov 2026)
 
