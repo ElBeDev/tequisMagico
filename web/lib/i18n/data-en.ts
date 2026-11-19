@@ -563,8 +563,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'A sports bar and restaurant at the junction of the roads to Querétaro and Ezequiel Montes, a little over a kilometer from the square. It serves chicken wings, boneless wings and snacks, plus burgers, arrachera and seafood such as shrimp tostadas, seafood stew and a surf-and-turf molcajete, with micheladas, cantaritos and beer buckets. It shows games and has live music on weekends; on Wednesdays there is an all-you-can-eat wings, boneless and fries buffet. Open every day from 1 PM to 12:30 AM.',
   },
   'e2b736b6-d82c-5de9-b825-4a12bf787bf6': { // Jäpi
-    shortDescription: 'Café and restaurant, from breakfast to lunch',
-    fullDescription: 'A café and restaurant in the Hacienda Grande neighborhood, open from breakfast to lunch, with specialty coffee drinks. Check the hours before you go.',
+    shortDescription: 'Restaurant and café with a tree-shaded patio, from breakfast to dinner',
+    fullDescription: 'A restaurant and café at Calle Hacienda de la Asunción 205, in Hacienda Grande, with a gravel patio under the trees, umbrellas and outdoor tables. It is known for its breakfasts, which come with coffee, juice or fruit: eggs any style, omelettes, chilaquiles, molletes, pancakes, waffles and baguettes, plus seasonal specials such as pumpkin spice. It now also opens for lunch and dinner. It takes reservations by phone and WhatsApp. Closed on Tuesdays and Wednesdays.',
   },
   '1d7fc20f-6fe1-55a2-b9d9-2acb315dcfef': { // Norte B
     shortDescription: 'Winery and brewery with wine and beer tastings paired with cheese',

@@ -445,6 +445,10 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | El Cortijo | `el-cortijo-pulpo.jpg` | [Instagram, 16 mar 2025](https://www.instagram.com/p/DHR6kytOJ6a/) | Misma cuenta |
 | El Cortijo | `el-cortijo-huevos.jpg` | [Instagram, 17 feb 2025](https://www.instagram.com/p/DGLpdP-O8wS/) | Misma cuenta |
 | El Cortijo | `el-cortijo-mole.jpg` | [Instagram](https://www.instagram.com/p/DA-AFYgO_nq/) | Misma cuenta |
+| Jäpi | `japi-patio.jpg` | [Facebook Jäpi Restaurante & Cafetería, foto de portada del 30 may 2025](https://www.facebook.com/photo.php?fbid=1083867117121895) | 414 118 2858, igual a la base; su Instagram @japi.restaurante da el mismo teléfono y Hacienda de la Asunción 205, la dirección de la base |
+| Jäpi | `japi-terraza.jpg` | [Facebook, 30 may 2025](https://www.facebook.com/photo.php?fbid=1083865153788758) | Misma cuenta |
+| Jäpi | `japi-mesa.jpg` | [Facebook, 1 feb 2025](https://www.facebook.com/photo.php?fbid=998307889011152) | Misma cuenta |
+| Jäpi | `japi-desayuno.jpg` | [Facebook, 18 ago 2024](https://www.facebook.com/photo.php?fbid=883947930447149) | Misma cuenta |
 | Viajes y Enoturismo | `viajes-y-enoturismo-mina-redentor.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/i97923ffae35e1342/version/1529349092/image.jpg) |
 | Viajes y Enoturismo | `viajes-y-enoturismo-mina.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/if2c0f136ec710ab1/version/1529349092/image.jpg) |
 | Viajes y Enoturismo | `viajes-y-enoturismo-4x4.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/i4bda6d6d4a0f5f1f/version/1529349093/image.jpg) |
