@@ -516,6 +516,20 @@ Fotos de su web propia [laquerenciatx.com](https://www.laquerenciatx.com), que d
 | `la-querencia-ruedo.jpg` | El ruedo | [original](https://static.wixstatic.com/media/beb44e_19c12cf31cfd4e5b82b6dd49ecd8eca9~mv2.png) |
 | `la-querencia-habitacion.jpg` | Habitación con techo de bóveda | [original](https://static.wixstatic.com/media/beb44e_03175ba864dc460c935c618b84f54b0a~mv2.png) |
 | `la-querencia-habitacion-doble.jpg` | Habitación doble | [original](https://static.wixstatic.com/media/beb44e_4762e0a80a264427aa8d3dd3edbdaa43~mv2.png) |
+
+## Hotel Las Delicias (18 nov 2026)
+
+Fotos de su web propia [hotellasdelicias.com.mx](https://hotellasdelicias.com.mx), que da 5 de Mayo 1 (igual a la base) y enlaza su Instagram @hotellasdelicias.
+
+| Archivo | Qué es | Archivo original |
+|---|---|---|
+| `las-delicias-jardin-alberca.jpg` | Alberca y jardín frente a los edificios | [original](https://hotellasdelicias.com.mx/wp-content/uploads/2026/03/DSC07716-HDR.jpg) |
+| `las-delicias-alberca.jpg` | Alberca | [original](https://hotellasdelicias.com.mx/wp-content/uploads/2026/03/DSC0690-scaled.jpg) |
+| `las-delicias-corredor.jpg` | Corredor de arcos | [original](https://hotellasdelicias.com.mx/wp-content/uploads/2026/03/DSC07740-HDR.jpg) |
+| `las-delicias-habitacion.jpg` | Habitación | [original](https://hotellasdelicias.com.mx/wp-content/uploads/2026/03/DSC07755-HDR.jpg) |
+| `las-delicias-alberca-privada.jpg` | Alberca privada techada | [original](https://hotellasdelicias.com.mx/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-21-at-5.15.06-PM.jpeg) |
+| `las-delicias-comedor.jpg` | Comedor | [original](https://hotellasdelicias.com.mx/wp-content/uploads/2026/03/DSC0787-scaled.jpg) |
+| `las-delicias-jardin.jpg` | Jardín | [original](https://hotellasdelicias.com.mx/wp-content/uploads/2026/03/DSC0494-scaled.jpg) |
 | Viajes y Enoturismo | `viajes-y-enoturismo-mina-redentor.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/i97923ffae35e1342/version/1529349092/image.jpg) |
 | Viajes y Enoturismo | `viajes-y-enoturismo-mina.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/if2c0f136ec710ab1/version/1529349092/image.jpg) |
 | Viajes y Enoturismo | `viajes-y-enoturismo-4x4.jpg` | [viajesyenoturismo.com.mx, Tour a minas de ópalo](https://www.viajesyenoturismo.com.mx/tour-a-minas-de-%C3%B3palo/) | [original](https://image.jimcdn.com/app/cms/image/transf/dimension=1280x10000:format=jpg/path/sd7acf230e466b2e5/image/i4bda6d6d4a0f5f1f/version/1529349093/image.jpg) |

@@ -351,8 +351,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Cabins inside a game reserve with bison, deer, antelope and zebras, on state highway 200 between Querétaro and Tequisquiapan, about 13 km from the town center. The cabins look out to the Peña de Bernal and have a gas fireplace and a private terrace, and buffet meals (breakfast, lunch and dinner) are included. Spa services are available; the safari, horseback rides and hikes are booked separately.',
   },
   '54175091-a7cc-575c-984f-d2051dcdb41d': { // Hotel Las Delicias
-    shortDescription: 'Hotel in 5 de Mayo street, 200 m from the main square',
-    fullDescription: 'Hotel at 5 de Mayo 1, Centro, about 200 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 4-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Hotel with natural hot-spring pools and gardens, a minute from downtown',
+    fullDescription: 'A hotel with more than 70 years of history at Calle 5 de Mayo 1, a one-minute walk from Plaza Miguel Hidalgo. It began as a hot-spring bathhouse and is one of the few hotels in town that still has pools fed by natural thermal water, surrounded by large gardens and buildings with arcaded corridors. Suites range from the Queen for two (2,500 pesos a night) to the Triple for five (4,000 pesos), and every stay includes an hour in a covered private pool; breakfast costs extra. Its gardens host weddings and events for up to 500 people. Book online on its website.',
   },
   '28336ab8-cfd3-5463-89b3-07bc16c46a14': { // Hotel Real de San José
     shortDescription: 'Hotel in the La Magdalena neighborhood, 1.4 km from the main square',
