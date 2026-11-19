@@ -471,8 +471,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Hotel at Av. Juárez Oriente 5, Centro, about 300 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory, which gave it a 3-star rating in 2025. It has no website of its own, so confirm services and rates by phone before booking.',
   },
   '5039f5f3-5040-549f-834e-9293413bbf6d': { // Rincón Mexicano
-    shortDescription: 'Mexican food and strawberries and cream, next to the square',
-    fullDescription: 'A Mexican restaurant and bar that has been in downtown Tequis for more than 30 years. The menu has antojitos, soups, meat, poultry and pasta, a kids’ menu, and its best-known dessert is strawberries and cream. It has a terrace and welcomes dogs.',
+    shortDescription: 'Mexican food and strawberries and cream, with a terrace over the arcade by the square',
+    fullDescription: 'A Mexican restaurant and bar that has been in downtown Tequis for more than 30 years, upstairs at Portal Independencia 5, by the square; you go up the stairs next to the bank. It has a dining room with arches and a terrace bar with papel picado overlooking the arcade. The menu goes from antojitos, soups and salads to steaks such as tampiqueña, rib eye or arrachera, poultry, fish, pasta, mixed grills and molcajete, with a kids’ menu; its best-known dessert is strawberries and cream. It takes reservations and orders by WhatsApp.',
   },
   '3a038b28-8401-5fc4-85db-e99b3936b7e9': { // La Valentina
     shortDescription: 'Mexican food with tables under the arcade facing the square',
