@@ -869,8 +869,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'An 11-room boutique hotel at Privada Molino de la Paloma 11, in Hacienda Grande, about five minutes by car from downtown. According to its listing, it has gardens, a pool, a kids’ pool and a hot tub, a restaurant and café, a chapel, a padel court, a multipurpose room, internet and parking. It has no website of its own: confirm rates and services by phone before booking.',
   },
   '94d1081f-d203-5acc-95b2-828d057a7dcf': { // La Casa Roja
-    shortDescription: 'Hotel on Camino al Sauz, 1.6 km from the main square',
-    fullDescription: 'Hotel at Camino al Sauz 65, Hacienda Grande, 1.6 km from Plaza Miguel Hidalgo as the crow flies. It is listed in the municipal tourism office’s lodging directory, which gave it a 4.3-star rating in 2025, and in INEGI’s national business directory (DENUE). It has no website of its own, so confirm services and rates by phone before booking.',
+    shortDescription: 'Red-walled guesthouse with a pool, a garden and a restaurant',
+    fullDescription: 'A guesthouse at Camino al Sauz 65, in Hacienda Grande, 1.6 km from Plaza Miguel Hidalgo. Its red-walled buildings surround a courtyard with a pool and a garden with a mesquite tree, and next to the pool there is a covered terrace with a lounge; it also has a billiards room. In 2026 it opened its restaurant, open Thursday to Saturday from 1 PM to 10 PM and on Sundays from 9 AM to 3 PM for breakfast, with live music on Saturdays. Book by WhatsApp or online from its Instagram.',
   },
   'ecf921b6-b379-5d72-8364-9837f4d95648': { // Hotel La Querencia
     shortDescription: 'Hotel on Avenida Juárez Oriente, 1.3 km from the main square',
