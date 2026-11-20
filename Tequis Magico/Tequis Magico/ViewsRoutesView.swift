@@ -22,9 +22,9 @@ struct ThematicRoute: Identifiable {
 
 let curatedRoutes: [ThematicRoute] = [
     ThematicRoute(title: "Ruta del Vino y Queso", subtitle: "Viñedos y queserías", icon: "wineglass", color: .purple, subcategories: ["Viñedo", "Quesería"]),
-    ThematicRoute(title: "Ruta Artesanal", subtitle: "Artesanías, mercado y dulces", icon: "bag.fill", color: .pink, subcategories: ["Artesanías", "Mercado", "Dulcería"]),
+    ThematicRoute(title: "Ruta Artesanal", subtitle: "Artesanías, mercados y talleres", icon: "bag.fill", color: .pink, subcategories: ["Artesanías", "Mercado", "Taller", "Dulcería"]),
     ThematicRoute(title: "Ruta Histórica", subtitle: "Plazas, templos y monumentos", icon: "building.columns.fill", color: .blue, subcategories: ["Plaza", "Templo", "Monumento", "Museo"]),
-    ThematicRoute(title: "Ruta de Aventura", subtitle: "Globo, balnearios y naturaleza", icon: "figure.hiking", color: .green, subcategories: ["Globo Aerostático", "Balneario", "Spa", "Naturaleza", "Grutas"]),
+    ThematicRoute(title: "Ruta de Aventura", subtitle: "Globo, balnearios y spas", icon: "figure.hiking", color: .green, subcategories: ["Globo Aerostático", "Balneario", "Spa", "Naturaleza", "Grutas"]),
 ]
 
 struct ThematicRoutesSection: View {

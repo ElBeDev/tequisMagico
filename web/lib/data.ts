@@ -478,21 +478,22 @@ export function formatDateRange(start: string, end: string, lang: Lang = 'es'): 
 
 // --- Rutas temáticas -----------------------------------------------------------------
 
-// Mismas rutas que `curatedRoutes` en ViewsRoutesView.swift: agrupan lugares por subcategoría.
+// Mismas rutas que `curatedRoutes` en ViewsRoutesView.swift: agrupan lugares por subcategoría. El subtítulo solo
+// nombra lo que la ruta tiene de verdad (no hay dulcerías ni lugares de naturaleza en la base).
 export const THEMATIC_ROUTES = [
   { slug: 'vino-y-queso', title: 'Ruta del Vino y Queso', subtitle: 'Viñedos y queserías', color: '#7c3aed', subcategories: ['Viñedo', 'Quesería'] },
-  { slug: 'artesanal', title: 'Ruta Artesanal', subtitle: 'Artesanías, mercado y dulces', color: '#db2777', subcategories: ['Artesanías', 'Mercado', 'Dulcería'] },
+  { slug: 'artesanal', title: 'Ruta Artesanal', subtitle: 'Artesanías, mercados y talleres', color: '#db2777', subcategories: ['Artesanías', 'Mercado', 'Taller', 'Dulcería'] },
   { slug: 'historica', title: 'Ruta Histórica', subtitle: 'Plazas, templos y monumentos', color: '#2563eb', subcategories: ['Plaza', 'Templo', 'Monumento', 'Museo'] },
-  { slug: 'aventura', title: 'Ruta de Aventura', subtitle: 'Globo, balnearios y naturaleza', color: '#16a34a', subcategories: ['Globo Aerostático', 'Balneario', 'Spa', 'Naturaleza', 'Grutas'] },
+  { slug: 'aventura', title: 'Ruta de Aventura', subtitle: 'Globo, balnearios y spas', color: '#16a34a', subcategories: ['Globo Aerostático', 'Balneario', 'Spa', 'Naturaleza', 'Grutas'] },
 ] as const;
 
 export type ThematicRoute = (typeof THEMATIC_ROUTES)[number];
 
 const ROUTES_EN: Record<string, { title: string; subtitle: string }> = {
   'vino-y-queso': { title: 'Wine and Cheese Route', subtitle: 'Wineries and cheese makers' },
-  artesanal: { title: 'Crafts Route', subtitle: 'Crafts, market and sweets' },
+  artesanal: { title: 'Crafts Route', subtitle: 'Crafts, markets and workshops' },
   historica: { title: 'Historic Route', subtitle: 'Plazas, churches and monuments' },
-  aventura: { title: 'Adventure Route', subtitle: 'Balloons, hot springs and nature' },
+  aventura: { title: 'Adventure Route', subtitle: 'Balloons, hot springs and spas' },
 };
 
 /** Título y subtítulo de una ruta temática en el idioma pedido. */
@@ -500,9 +501,24 @@ export function routeText(lang: Lang, route: ThematicRoute): { title: string; su
   return lang === 'en' ? ROUTES_EN[route.slug] : route;
 }
 
-/** Los lugares de una ruta, en el mismo orden que la app (el API ya los trae por rating). */
-export function placesForRoute<T extends Pick<Place, 'subcategoryKey'>>(route: ThematicRoute, places: T[]): T[] {
-  return places.filter((p) => (route.subcategories as readonly string[]).includes(p.subcategoryKey));
+// Plaza Miguel Hidalgo: de aquí sale cada ruta.
+const ROUTE_START = { latitude: 20.5225, longitude: -99.8916 };
+
+/** Los lugares de una ruta, como recorrido: empieza en la plaza y va siempre al más cercano que falte. Antes iban
+ *  por rating, que es de la carga inicial y no es real, y el orden saltaba del centro a Ezequiel Montes y de vuelta. */
+export function placesForRoute<T extends Pick<Place, 'subcategoryKey' | 'latitude' | 'longitude'>>(route: ThematicRoute, places: T[]): T[] {
+  const left = places.filter((p) => (route.subcategories as readonly string[]).includes(p.subcategoryKey));
+  const dist = (a: { latitude: number; longitude: number }, b: { latitude: number; longitude: number }) =>
+    (a.latitude - b.latitude) ** 2 + ((a.longitude - b.longitude) * Math.cos((a.latitude * Math.PI) / 180)) ** 2;
+  const ordered: T[] = [];
+  let at: { latitude: number; longitude: number } = ROUTE_START;
+  while (left.length > 0) {
+    let best = 0;
+    for (let i = 1; i < left.length; i++) if (dist(at, left[i]) < dist(at, left[best])) best = i;
+    at = left.splice(best, 1)[0];
+    ordered.push(at as T);
+  }
+  return ordered;
 }
 
 export function mapsDirectionsUrl(lat: number, lng: number): string {

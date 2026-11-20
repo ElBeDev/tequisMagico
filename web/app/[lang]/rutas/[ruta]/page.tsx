@@ -67,8 +67,8 @@ export default async function RutaPage({ params }: PageProps<'/[lang]/rutas/[rut
           </ol>
           <p className="meta mt-4 text-muted">
             {en
-              ? 'The order is only a suggestion. Use “Directions” on each place for navigation.'
-              : 'El orden es solo una sugerencia. Usa “Cómo llegar” en cada lugar para la navegación.'}
+              ? 'The order starts at Plaza Miguel Hidalgo and goes to the nearest stop each time; it is only a suggestion. Use “Directions” on each place for navigation.'
+              : 'El orden sale de la Plaza Miguel Hidalgo y va cada vez a la parada más cercana; es solo una sugerencia. Usa “Cómo llegar” en cada lugar para la navegación.'}
           </p>
           <MoreLink href={href(lang, '/rutas')} className="mt-8">{en ? 'Other routes' : 'Otras rutas'}</MoreLink>
         </div>

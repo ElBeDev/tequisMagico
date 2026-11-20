@@ -930,6 +930,29 @@ Casi todos los eventos los organiza el Municipio, así que sus fotos salen de su
 | Fiesta de Santa María de la Asunción | `evento-asuncion-procesion.jpg` | [tequis.travel](https://tequis.travel/wp-json/wp/v2/media/2220) (procesión de la fiesta patronal) | nov 2023 |
 | Año Nuevo en la Plaza | `evento-ano-nuevo-plaza.jpg` | [tequis.travel](https://tequis.travel/wp-json/wp/v2/media/2116) (plaza con el árbol en Año Nuevo) | nov 2023 |
 
+## Ruta Histórica (19 nov 2026)
+
+Lugares públicos, no negocios: fotos de Wikimedia Commons del propio lugar, acreditadas también en `web/lib/photos.ts` (alimenta /creditos).
+
+| Lugar | Foto | Autor | Licencia |
+|---|---|---|---|
+| Templo de Santa María Magdalena | [Frente de la iglesia María Magdalena…](https://commons.wikimedia.org/wiki/File:Frente_de_la_iglesia_Mar%C3%ADa_Magdalena_Tequisquiapan_Quer%C3%A9taro.jpg) | Pabliotecario | CC BY-SA 4.0 |
+| Templo de Santa María Magdalena | [Fachada de la iglesia del Barrio de la Magdalena…](https://commons.wikimedia.org/wiki/File:Fachada_de_la_iglesia_del_Barrio_de_la_Magdalena,_Tequisquiapan_Qro.jpg) | MariaETX | CC BY-SA 4.0 |
+| Templo de Santa María Magdalena | [Iglesia barrio de la Magdalena…](https://commons.wikimedia.org/wiki/File:Iglesia_barrio_de_la_Magdalena,_Tequisquiapan,_Quer%C3%A9taro.jpg) | Erazolo | CC BY-SA 4.0 |
+| Templo de Santa María Magdalena | [Interior de la iglesia de la Magdalena…](https://commons.wikimedia.org/wiki/File:%C3%89_Interior_de_la_iglesia_de_la_Magdalena_Tequisquiapan,_Queretaro.jpg) | ItzelTX | CC BY-SA 4.0 |
+| Templo de Santa María Magdalena | [Fuente de la fundación](https://commons.wikimedia.org/wiki/File:Fuente_de_la_fundaci%C3%B3n.jpg) | SusanViajes | CC BY-SA 4.0 |
+| Centro Geográfico | [Centro geográfico… 01](https://commons.wikimedia.org/wiki/File:Centro_geogr%C3%A1fico_de_M%C3%A9xico_en_Tequisquiapan,_Quer%C3%A9taro_01.jpg), 07 y 03 | Isaacvp | CC BY-SA 4.0 |
+| Centro Geográfico | [Péndulo de Tequisquiapan](https://commons.wikimedia.org/wiki/File:P%C3%A9ndulo_de_Tequisquiapan.jpg) | Abril7j99 | CC BY-SA 4.0 |
+| Parroquia | [Parroquia Santa María de la Asunción en Tequisquiapan](https://commons.wikimedia.org/wiki/File:Parroquia_Santa_Mar%C3%ADa_de_la_Asunci%C3%B3n_en_Tequisquiapan.jpg) | A01651034 MaferGonzález | CC BY-SA 4.0 |
+| Parroquia | [Templo Parroquial Santa María de la Asunción de Tequisquiapan](https://commons.wikimedia.org/wiki/File:Templo_Parroquial_Santa_Mar%C3%ADa_de_la_Asunci%C3%B3n_de_Tequisquiapan.jpg) | Salazar Lira Hanna Elizabeth | CC BY-SA 4.0 |
+| Parroquia | [Parroquia de Santa María de la Asunción iluminado](https://commons.wikimedia.org/wiki/File:Parroquia_de_Santa_Mar%C3%ADa_de_la_Asunci%C3%B3n_iluminado.jpg) | Mariana Lara | CC BY-SA 3.0 |
+| Parroquia | [Presbiterio, Parroquia Santa María de la Asunción](https://commons.wikimedia.org/wiki/File:Presbiterio,_Parroquia_Santa_Mar%C3%ADa_de_la_Asunci%C3%B3n.JPG) | Laura Marcela Tejada López | CC BY-SA 4.0 |
+| Parroquia | [Parroquia Santa María de la Asunción (Tequisquiapan)](https://commons.wikimedia.org/wiki/File:Parroquia_Santa_Mar%C3%ADa_de_la_Asunci%C3%B3n_(Tequisquiapan).jpg) | WikiMZC | CC BY-SA 4.0 |
+| Plaza Miguel Hidalgo | [Vista del jardín principal de Tequis](https://commons.wikimedia.org/wiki/File:Vista_del_jardin_principal_de_Tequis.jpg) | A00826385 Daniela | CC BY-SA 4.0 |
+| Plaza Miguel Hidalgo | [Tequis Plaza I](https://commons.wikimedia.org/wiki/File:Tequis_Plaza_I_(31540630618).jpg) | Carl Campbell | CC BY-SA 2.0 |
+| Plaza Miguel Hidalgo | [Tequisquiapan kiosco](https://commons.wikimedia.org/wiki/File:Tequisquiapan_kiosco.jpg) | Lunita28mx | CC BY 4.0 |
+| Plaza Miguel Hidalgo | [TequisquiapanCentro](https://commons.wikimedia.org/wiki/File:TequisquiapanCentro.jpg) | Susan Mendoza | CC BY-SA 4.0 |
+
 ## Historial anterior
 
 ### Fotos reales de negocios específicos (hasta oct 2026; ya no aplica a Freixenet ni Globos)

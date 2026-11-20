@@ -9,7 +9,7 @@ export type Photo = {
   page: string;
   title: string;
   author: string;
-  license: 'CC BY-SA 4.0' | 'CC BY-SA 3.0' | 'CC BY-SA 2.0' | 'CC BY 3.0' | 'CC BY 2.0';
+  license: 'CC BY-SA 4.0' | 'CC BY-SA 3.0' | 'CC BY-SA 2.0' | 'CC BY 4.0' | 'CC BY 3.0' | 'CC BY 2.0';
 };
 
 /**
@@ -61,6 +61,23 @@ export const PHOTOS = {
   mercadoTelesforoTrejo: commons('Mercado_de_artesanías_de_Tequisquapan._-_panoramio.jpg', 'Interior del Mercado Artesanal Telésforo Trejo', 'ArCaRa', 'CC BY 3.0'),
   mercadoMunicipal: commons('InsideMarketTequis.jpg', 'Interior del Mercado Guadalupano Municipal', 'Thelmadatter', 'CC BY-SA 3.0'),
   mercadoMunicipalPuestos: commons('MunicipalMarketTequis.jpg', 'Puestos del Mercado Guadalupano Municipal', 'Thelmadatter', 'CC BY-SA 3.0'),
+  // Ruta Histórica (19 nov 2026): fotos de la plaza, la parroquia, la Magdalena y el Centro Geográfico.
+  plazaJardin: commons('Vista_del_jardin_principal_de_Tequis.jpg', 'Jardín principal de Tequis', 'A00826385 Daniela', 'CC BY-SA 4.0'),
+  plazaKiosco: commons('Tequisquiapan_kiosco.jpg', 'Quiosco de la Plaza Miguel Hidalgo', 'Lunita28mx', 'CC BY 4.0'),
+  plazaPortales: commons('TequisquiapanCentro.jpg', 'Arcos de la plaza principal', 'Susan Mendoza', 'CC BY-SA 4.0'),
+  parroquiaFachada: commons('Parroquia_Santa_María_de_la_Asunción_en_Tequisquiapan.jpg', 'Parroquia de Santa María de la Asunción', 'A01651034 MaferGonzález', 'CC BY-SA 4.0'),
+  parroquiaDia: commons('Templo_Parroquial_Santa_María_de_la_Asunción_de_Tequisquiapan.jpg', 'Templo Parroquial Santa María de la Asunción', 'Salazar Lira Hanna Elizabeth', 'CC BY-SA 4.0'),
+  parroquiaIluminada: commons('Parroquia_de_Santa_María_de_la_Asunción_iluminado.jpg', 'Parroquia de Santa María de la Asunción iluminada', 'Mariana Lara', 'CC BY-SA 3.0'),
+  parroquiaPresbiterio: commons('Presbiterio,_Parroquia_Santa_María_de_la_Asunción.JPG', 'Presbiterio de la parroquia', 'Laura Marcela Tejada López', 'CC BY-SA 4.0'),
+  parroquiaTorre: commons('Parroquia_Santa_María_de_la_Asunción_(Tequisquiapan).jpg', 'Parroquia de Santa María de la Asunción', 'WikiMZC', 'CC BY-SA 4.0'),
+  magdalenaFrente: commons('Frente_de_la_iglesia_María_Magdalena_Tequisquiapan_Querétaro.jpg', 'Templo de Santa María Magdalena', 'Pabliotecario', 'CC BY-SA 4.0'),
+  magdalenaFachada: commons('Fachada_de_la_iglesia_del_Barrio_de_la_Magdalena,_Tequisquiapan_Qro.jpg', 'Fachada del templo de la Magdalena', 'MariaETX', 'CC BY-SA 4.0'),
+  magdalenaNave: commons('Iglesia_barrio_de_la_Magdalena,_Tequisquiapan,_Querétaro.jpg', 'Nave del templo de la Magdalena', 'Erazolo', 'CC BY-SA 4.0'),
+  magdalenaInterior: commons('É_Interior_de_la_iglesia_de_la_Magdalena_Tequisquiapan,_Queretaro.jpg', 'Interior del templo de la Magdalena', 'ItzelTX', 'CC BY-SA 4.0'),
+  magdalenaFuente: commons('Fuente_de_la_fundación.jpg', 'Fuente de la capilla del Barrio de la Magdalena', 'SusanViajes', 'CC BY-SA 4.0'),
+  centroGeografico01: commons('Centro_geográfico_de_México_en_Tequisquiapan,_Querétaro_01.jpg', 'Monumento al Centro Geográfico de México', 'Isaacvp', 'CC BY-SA 4.0'),
+  centroGeografico07: commons('Centro_geográfico_de_México_en_Tequisquiapan,_Querétaro_07.jpg', 'Base del monumento al Centro Geográfico', 'Isaacvp', 'CC BY-SA 4.0'),
+  centroGeografico03: commons('Centro_geográfico_de_México_en_Tequisquiapan,_Querétaro_03.jpg', 'Placa del monumento al Centro Geográfico', 'Isaacvp', 'CC BY-SA 4.0'),
   pendulo: commons('Péndulo_de_Tequisquiapan.jpg', 'Péndulo del Centro Geográfico', 'Abril7j99', 'CC BY-SA 4.0', 1280),
   feriaQuesoVino: commons('FeriaQuesoVino01.jpg', 'Feria del Queso y el Vino', 'AlejandroLinaresGarcia', 'CC BY-SA 3.0'),
   vinedosDeCote: commons('De_Cote_-_Casa_Vitivinícola_-_Olivos_y_Viñedos.jpg', 'De Cote, Casa Vitivinícola: olivos y viñedos', 'Ruydiez', 'CC BY-SA 4.0'),
@@ -78,6 +95,7 @@ export const LICENSE_URLS: Record<Photo['license'], string> = {
   'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/deed.es',
   'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/deed.es',
   'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/deed.es',
+  'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/deed.es',
   'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/deed.es',
   'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/deed.es',
 };

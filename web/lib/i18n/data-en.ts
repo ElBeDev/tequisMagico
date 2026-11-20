@@ -70,8 +70,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Freixenet’s Finca Sala Vivé, in Ezequiel Montes, describes itself as Mexico’s largest sparkling wine house, since 1979. The Sala Vivé tour lasts 45 minutes, goes down to a cellar 25 m underground (14 to 18 °C, so bring a sweater) and ends with a tasting; in November 2026 it cost MX$310 for adults, MX$250 for seniors and people with disabilities, and MX$210 for children. On weekdays tours leave at noon, 2 PM and 5 PM, and on weekends every hour from 11 AM to 5 PM, when they tend to sell out: buy online. No ticket is needed to get in, eat at the Food Garden or have wine, and pets are allowed in the open areas but not in the cellar.',
   },
   '81c5c200-1fcb-4943-a4df-8cb6395f3e50': { // Templo de Santa María de la Asunción
-    shortDescription: '18th-century neoclassical church',
-    fullDescription: 'Neoclassical church with a pink cantera stone façade. Inside are gilded altarpieces and colonial religious paintings. An architectural gem of the historic center.',
+    shortDescription: 'The neoclassical parish church on the main plaza',
+    fullDescription: 'Tequis’s parish church, facing Plaza Miguel Hidalgo: a neoclassical church of cantera stone built in several stages (the second was finished in 1874), with a clock from 1897. The patron saint’s feast is on August 15, with dances, fairground rides and a fireworks castillo. It is a working church and entry is free.',
     schedule: {
       'lunes': '7:00 a.m. and 7:00 p.m. (Mass)',
       'martes': '7:00 a.m. and 7:00 p.m. (Mass)',
@@ -81,6 +81,14 @@ export const PLACES_EN: Record<string, PlaceEn> = {
       'sábado': '7:00 a.m. and 7:30 p.m. (Mass)',
       'domingo': '9:00 a.m., 10:30 a.m., 12:00 p.m. and 5:30 p.m. (Mass)',
     },
+  },
+  'b36b8597-e86a-50d4-a653-738b5a9a5ba8': { // Templo de Santa María Magdalena
+    shortDescription: 'The church of the neighborhood where the town was founded',
+    fullDescription: 'Church of the Barrio de la Magdalena, on General José María Arteaga street. According to the municipal tourism office, the founding Mass of Tequisquiapan was held here in 1551; its restoration was finished in 2022. Its feast day is June 24, the town’s anniversary. It is a working church and entry is free.',
+  },
+  'd7da441b-a41b-5e93-b26a-edc89f3df917': { // Monumento al Centro Geográfico de México
+    shortDescription: 'The pendulum that recalls the 1916 decree',
+    fullDescription: 'A pendulum-shaped monument on Niños Héroes street, downtown. In 1916, Venustiano Carranza declared Tequisquiapan the geographic center of the country by decree, and the monument recalls it with a plaque from 1978. It is outdoors, open 24 hours, and free.',
   },
   '4bf399e1-a275-4884-a986-230de32c4909': { // Antojitos Doña Mary
     shortDescription: 'Traditional Mexican antojitos',
