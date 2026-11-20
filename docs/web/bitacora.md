@@ -532,6 +532,7 @@ SQL en `database/databasefix_seo_2026-11-16.sql` (aplicado, con respaldo). El de
 - **Mercados** (`database/databasefix_mercados_2026-11-19.sql`): Tequesquicalli, Telésforo Trejo y Guadalupano con fotos de Commons del propio mercado (acreditadas en `web/lib/photos.ts`) y, el Telésforo Trejo, de su página; el Parador Colosio gana su Facebook pero sigue con la genérica.
 - **Parador Artesanal Luis Donaldo Colosio** dado de baja (`database/databasefix_baja_parador_colosio_2026-11-19.sql`): sin ninguna foto real; sigue en prospectos. La página de mercados ya no lo menciona (`web/lib/tipos.ts`).
 - **Hecho en Babu** (`database/databasefix_hecho_en_babu_2026-11-19.sql`): tiene web propia (con restos de plantilla) y Facebook activo; arte en vidrio reciclado, cursos y "catas de vidrio", nueve fotos de su web y `content_verified`.
+- **Turísticos sin foto propia dados de baja** (`database/databasefix_baja_turisticos_sin_foto_2026-11-19.sql`): Parque La Pila, Presa Centenario, Museo ¡México me encanta! y Centro Cultural Gloria Michaus Fernández, a petición del dueño del sitio. Se quitan de las listas `places` de las guías (los textos los siguen mencionando) y el redirect `la-pila`.
 - Registro de prospectos sin web o con poca presencia en línea: `docs/negocio/prospectos-presencia-digital.md`.
 - Webs que ese día no respondieron: El Atorón, hotelplazatequis.com (Hotel La Plaza, La Cantina, La Valentina y Las Brasas), hotelstgeorge.mx y pozareal.com.mx (el dominio ya no existe). Quedaron en pendientes.
 
