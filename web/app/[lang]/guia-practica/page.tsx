@@ -33,24 +33,55 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/guia-pract
 // No se publica: el nivel de EE. UU. para Querétaro (el texto oficial no abrió), que DiDi opere en
 // Tequis, la ubicación de la estación de San Juan del Río ni la fecha de 2027 del tren (todo
 // eso viene de fuentes que no se pudieron revisar).
+// Normal 1971-2000 de la estación 22025 Presa Centenario (SMN), de docs/datos/investigacion-destino-2026-11.md.
+const CLIMATE = [
+  { max: 22.3, min: 4.7, rain: 11.8 },
+  { max: 24.2, min: 5.9, rain: 5.6 },
+  { max: 27.1, min: 8.5, rain: 7.5 },
+  { max: 28.9, min: 11.3, rain: 16.6 },
+  { max: 29.8, min: 13.7, rain: 39.0 },
+  { max: 27.7, min: 14.5, rain: 83.1 },
+  { max: 26.4, min: 13.9, rain: 100.0 },
+  { max: 26.2, min: 13.7, rain: 82.3 },
+  { max: 25.2, min: 13.1, rain: 75.4 },
+  { max: 24.1, min: 10.2, rain: 34.3 },
+  { max: 23.7, min: 7.5, rain: 8.5 },
+  { max: 22.4, min: 5.6, rain: 7.2 },
+];
+const SECTIONS = [
+  { id: 'como-llegar', k: 'gettingThere' },
+  { id: 'cuando-ir', k: 'when' },
+  { id: 'info-util', k: 'info' },
+  { id: 'preguntas', k: 'faq' },
+] as const;
+
 const COPY = {
   es: {
     heroAlt: 'Calle Niños Héroes en Tequisquiapan',
     title: 'Guía práctica',
     lead: 'Cómo llegar, cuándo ir y lo que conviene saber antes de salir.',
+    glance: [
+      { k: '175 km', v: 'de la Ciudad de México' },
+      { k: '3 h', v: 'en autobús directo desde la CDMX' },
+      { k: '1,870 m', v: 'de altitud: noches frescas todo el año' },
+      { k: '18 °C', v: 'de temperatura media al año' },
+    ],
+    jump: 'En esta guía',
     gettingThere: 'Cómo llegar',
     gettingThereLead: 'En el sureste de Querétaro, a unos 175 km de la Ciudad de México.',
     routes: [
       {
         from: 'Desde la CDMX en autobús',
+        key: '3 h · desde $420',
         lines: [
           'La única línea directa es ETN Turistar: sale de la Central de Autobuses del Norte, hace unas 3 horas y tiene varias salidas al día.',
           'En 2026 el boleto costaba desde unos 420 pesos comprado con anticipación, en etn.com.mx o en taquilla.',
-          'Llega a la terminal de Tequis, junto al Parador Artesanal. El regreso a la CDMX sale de la misma terminal.',
+          'Llega a la terminal de autobuses de Tequis, a 1.3 km de la parroquia. El regreso a la CDMX sale de la misma terminal.',
         ],
       },
       {
         from: 'Desde la CDMX en auto',
+        key: '2 h 30 min',
         lines: [
           'Unos 175 km, de 2 h 30 min a 3 horas según el tráfico.',
           'Autopista México–Querétaro (57D) hasta San Juan del Río y de ahí la carretera federal 120 hacia Tequisquiapan (20 km).',
@@ -59,6 +90,7 @@ const COPY = {
       },
       {
         from: 'Desde el aeropuerto',
+        key: 'AIQ a 40 min',
         lines: [
           'Ningún aeropuerto tiene autobús directo a Tequis.',
           'Del aeropuerto de la CDMX (AICM), Primera Plus va a Querétaro y a San Juan del Río; de ahí sigues en ETN o en taxi.',
@@ -67,6 +99,7 @@ const COPY = {
       },
       {
         from: 'Traslado privado',
+        key: 'desde US$270',
         lines: [
           'Algunas empresas de la CDMX hacen el viaje puerta a puerta, sencillo o redondo, en sedán o camioneta, y cobran por vehículo: en 2026, desde unos 270 dólares el sencillo.',
           'Pide el precio total, con casetas y tiempo de espera.',
@@ -74,6 +107,7 @@ const COPY = {
       },
       {
         from: 'Desde Querétaro',
+        key: '60 km · 50 min',
         lines: [
           'Unos 60 km, alrededor de 50 minutos, por la carretera estatal 200, la misma de los viñedos.',
           'En autobús: Flecha Amarilla y Flecha Azul salen de la Terminal de Autobuses (TAQ).',
@@ -81,6 +115,7 @@ const COPY = {
       },
       {
         from: 'A la Peña de Bernal',
+        key: '40 min en auto',
         lines: ['Unos 40 minutos en auto o Uber.', 'En transporte público no hay ruta directa: camioneta a Ezequiel Montes y ahí otra a Bernal.'],
       },
     ],
@@ -90,13 +125,24 @@ const COPY = {
     whenP1:
       'El clima es semiseco templado, con unos 18 °C de promedio anual. Llueve sobre todo de junio a septiembre; diciembre y enero son los meses más fríos y casi no llueve, así que lleva abrigo para las noches.',
     whenP2:
-      'Entre semana el pueblo está tranquilo. Los fines de semana, los puentes y estas temporadas se llenan, así que conviene reservar hospedaje con tiempo:',
-    seasons: [
-      { when: 'Marzo y abril', what: 'Feria del Toro de Lidia, Festival del Artesano y Semana Santa, con Vía Crucis y quema de Judas.' },
-      { when: 'Mayo', what: 'Festival Internacional del Arte, Queso y Vino en el Parque La Pila y el centro, con entrada libre.' },
-      { when: '15 de agosto', what: 'Fiesta patronal de Santa María de la Asunción, con danzas y castillo.' },
-      { when: 'Fin de octubre', what: 'Tejedores de Luz: Día de Muertos con figuras de mimbre.' },
-      { when: 'Diciembre y enero', what: 'Posadas y la Villa Navideña, con figuras de mimbre. La ocupación hotelera llega al 100%.' },
+      'Entre semana el pueblo está tranquilo. Los fines de semana, los puentes y las fiestas se llenan, y en diciembre y enero la ocupación hotelera llega al 100%: reserva con tiempo.',
+    year: 'El año en Tequis',
+    yearLead: 'Lluvia, temperatura y fiestas de cada mes.',
+    yearNote: 'Barras: lluvia media del mes. Temperaturas: máxima y mínima medias. Normal 1971-2000 del Servicio Meteorológico Nacional, estación Presa Centenario, en el municipio. Las fechas de las fiestas cambian cada año.',
+    months: ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'],
+    fests: [
+      'Villa Navideña, hasta el 6',
+      'Enamórate en Tequisquiapan',
+      'Festival del Artesano',
+      'Semana Santa (o en marzo)',
+      'Festival del Arte, Queso y Vino',
+      'Empiezan las vendimias',
+      'Vendimias en los viñedos',
+      'Fiesta del Pueblo y Asunción, el 15',
+      'Fiestas Patrias',
+      'Tejedores de Luz, al final del mes',
+      'Tejedores de Luz, hasta el 2',
+      'Villa Navideña, desde mediados',
     ],
     calendar: 'Ver el calendario',
     infoAlt: 'Callejón del Piojo',
@@ -104,7 +150,6 @@ const COPY = {
     tips: [
       'El centro se recorre a pie: calles empedradas y callejones como el del Piojo. Lleva calzado cómodo.',
       'Sol fuerte y aire seco: protector solar, sombrero y agua.',
-      'El Parador Artesanal, el mercado de artesanías más grande, abre solo fines de semana y días festivos.',
       'Los horarios pueden cambiar en temporada. En cada ficha te decimos si ya confirmamos el horario con el negocio; si no, llama antes de ir.',
       'La Presa Centenario cambia mucho de nivel de un año a otro: hay temporadas en que está casi vacía.',
     ],
@@ -184,19 +229,28 @@ const COPY = {
     heroAlt: 'Calle Niños Héroes in Tequisquiapan',
     title: 'Travel tips',
     lead: 'How to get there, when to go and what to know before you leave.',
+    glance: [
+      { k: '175 km', v: 'from Mexico City (110 miles)' },
+      { k: '3 h', v: 'by direct bus from Mexico City' },
+      { k: '1,870 m', v: 'above sea level: cool nights all year' },
+      { k: '18 °C', v: 'average temperature (64 °F)' },
+    ],
+    jump: 'In this guide',
     gettingThere: 'Getting there',
     gettingThereLead: 'In southeastern Querétaro, about 175 km from Mexico City.',
     routes: [
       {
         from: 'Mexico City by bus',
+        key: '3 h · from MX$420',
         lines: [
           "The only direct line is ETN Turistar: it leaves from Mexico City's Central del Norte bus station, takes about 3 hours and runs several times a day.",
           'In 2026 tickets started at around 420 pesos when booked early, on etn.com.mx or at the counter.',
-          'Buses arrive at the Tequis terminal, next to the Parador Artesanal crafts market. Buses back to Mexico City leave from the same terminal.',
+          'Buses arrive at the Tequis bus terminal, 1.3 km from the parish church. Buses back to Mexico City leave from the same terminal.',
         ],
       },
       {
         from: 'Mexico City by car',
+        key: '2.5 hours',
         lines: [
           'About 175 km, 2.5 to 3 hours depending on traffic.',
           'Take the Mexico–Querétaro highway (57D) to San Juan del Río, then federal highway 120 to Tequisquiapan (20 km).',
@@ -205,6 +259,7 @@ const COPY = {
       },
       {
         from: 'From the airport',
+        key: 'QRO is 40 min away',
         lines: [
           'No airport has a direct bus to Tequis.',
           'From Mexico City airport (AICM), Primera Plus buses go to Querétaro and San Juan del Río; continue from there by ETN or taxi.',
@@ -213,6 +268,7 @@ const COPY = {
       },
       {
         from: 'Private transfer',
+        key: 'from US$270',
         lines: [
           'Some Mexico City companies offer door-to-door transfers, one way or round trip, by sedan or van, priced per vehicle: in 2026, from about US$270 one way.',
           'Ask for the total price, including tolls and waiting time.',
@@ -220,10 +276,12 @@ const COPY = {
       },
       {
         from: 'From Querétaro',
+        key: '60 km · 50 min',
         lines: ['About 60 km, roughly 50 minutes, on state highway 200, the same road as the wineries.', 'By bus: Flecha Amarilla and Flecha Azul leave from the bus terminal (TAQ).'],
       },
       {
         from: 'To the Peña de Bernal',
+        key: '40 min by car',
         lines: ['About 40 minutes by car or Uber.', 'There is no direct public transport: take a van to Ezequiel Montes and change there for Bernal.'],
       },
     ],
@@ -232,13 +290,24 @@ const COPY = {
     when: 'When to go',
     whenP1:
       'The climate is mild and semi-dry, averaging about 18 °C (64 °F) a year. Most rain falls from June to September; December and January are the coldest months and barely see any rain, so bring a jacket for the evenings.',
-    whenP2: 'Weekdays are quiet. Weekends, long weekends and these seasons fill up, so book your stay early:',
-    seasons: [
-      { when: 'March and April', what: 'Fighting Bull Fair, Artisan Festival and Holy Week, with the Stations of the Cross and the burning of Judas.' },
-      { when: 'May', what: 'International Art, Cheese and Wine Festival in Parque La Pila and downtown, with free admission.' },
-      { when: 'August 15', what: 'Patron saint feast of Santa María de la Asunción, with dances and fireworks.' },
-      { when: 'Late October', what: 'Tejedores de Luz: Day of the Dead with wicker figures.' },
-      { when: 'December and January', what: 'Posadas and the Christmas village, with wicker figures. Hotels fill up completely.' },
+    whenP2: 'Weekdays are quiet. Weekends, long weekends and festivals fill up, and in December and January hotels are fully booked: book early.',
+    year: 'The year in Tequis',
+    yearLead: 'Rain, temperature and festivals, month by month.',
+    yearNote: 'Bars: average monthly rainfall. Temperatures: average high and low. 1971–2000 normals from Mexico’s National Weather Service, Presa Centenario station, in the municipality. Festival dates change every year.',
+    months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+    fests: [
+      'Christmas Village, to the 6th',
+      'Enamórate festival',
+      'Artisan Festival',
+      'Holy Week (or in March)',
+      'Art, Cheese and Wine Festival',
+      'Grape harvests begin',
+      'Harvest festivals at the vineyards',
+      'Town fair and Assumption, on the 15th',
+      'Independence festivities',
+      'Tejedores de Luz, late in the month',
+      'Tejedores de Luz, to the 2nd',
+      'Christmas Village, from mid-month',
     ],
     calendar: 'See the calendar',
     infoAlt: 'Callejón del Piojo',
@@ -246,7 +315,6 @@ const COPY = {
     tips: [
       'The center is best on foot: cobblestone streets and alleys like the Callejón del Piojo. Wear comfortable shoes.',
       'Strong sun and dry air: sunscreen, a hat and water.',
-      'The Parador Artesanal, the largest crafts market, opens only on weekends and holidays.',
       'Hours may change in high season. Each listing says whether we’ve confirmed the hours with the business; if not, call before you go.',
       'The water level of the Presa Centenario reservoir varies a lot from year to year: some seasons it is almost empty.',
     ],
@@ -331,13 +399,32 @@ export default async function GuiaPracticaPage({ params }: PageProps<'/[lang]/gu
     <>
       <PageHero photo={PHOTOS.calleNinosHeroes} alt={c.heroAlt} title={c.title} lead={c.lead} />
 
+      <section data-cursor-dark className="on-dark bg-green py-20 text-white" aria-label={c.jump}>
+        <div className="frame">
+          <dl data-reveal="stagger" className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-4">
+            {c.glance.map((g) => (
+              <div key={g.k}>
+                <dt className="font-display text-head leading-none tracking-[-0.02em]">{g.k}</dt>
+                <dd className="mt-3 max-w-[22ch] text-white/80">{g.v}</dd>
+              </div>
+            ))}
+          </dl>
+          <nav data-reveal="up" className="mt-14 flex flex-wrap gap-2" aria-label={c.jump}>
+            {SECTIONS.map((x) => (
+              <a key={x.id} href={`#${x.id}`} className="btn-outline">{c[x.k]}</a>
+            ))}
+          </nav>
+        </div>
+      </section>
+
       <section id="como-llegar" className="frame scroll-mt-28 pt-32">
         <SectionTitle title={c.gettingThere} lead={c.gettingThereLead} />
-        <div data-reveal="stagger" className="mt-14 space-y-2">
-          {c.routes.map(({ from, lines }) => (
-            <div key={from} className="grid grid-cols-1 gap-4 bg-surface p-6 sm:p-8 md:grid-cols-[minmax(0,1fr)_2fr] md:gap-12">
-              <h3 className="self-start font-display text-lead leading-none tracking-[-0.01em]">{from}</h3>
-              <ul className="max-w-[60ch] space-y-2">
+        <div data-reveal="stagger" className="mt-14 grid grid-cols-1 gap-2 md:grid-cols-2 lg:grid-cols-3">
+          {c.routes.map(({ from, key, lines }) => (
+            <div key={from} className="flex flex-col bg-surface p-8">
+              <h3 className="font-display text-lead leading-tight tracking-[-0.01em]">{from}</h3>
+              <p className="mt-3 font-display text-title leading-none tracking-[-0.02em] text-green">{key}</p>
+              <ul className="mt-6 space-y-3">
                 {lines.map((l) => (
                   <li key={l}>{l}</li>
                 ))}
@@ -351,16 +438,27 @@ export default async function GuiaPracticaPage({ params }: PageProps<'/[lang]/gu
       <Feature id="cuando-ir" photo={PHOTOS.quiosco} alt={c.whenAlt} title={c.when}>
         <p>{c.whenP1}</p>
         <p>{c.whenP2}</p>
-        <dl className="space-y-1">
-          {c.seasons.map((s) => (
-            <div key={s.when} className="grid gap-1 py-2 sm:grid-cols-[140px_1fr] sm:gap-4">
-              <dt className="font-medium">{s.when}</dt>
-              <dd>{s.what}</dd>
-            </div>
-          ))}
-        </dl>
         <Link href={href(lang, '/eventos')} className="btn-outline">{c.calendar}</Link>
       </Feature>
+
+      <section className="frame pb-16" aria-labelledby="anio-title">
+        <SectionTitle id="anio-title" title={c.year} lead={c.yearLead} />
+        <ol data-reveal="stagger" className="mt-14 grid grid-cols-3 gap-x-2 gap-y-10 sm:grid-cols-4 lg:grid-cols-12">
+          {CLIMATE.map((m, i) => (
+            <li key={c.months[i]} className="flex flex-col">
+              <div className="flex h-32 items-end bg-surface" aria-hidden="true">
+                <div className="w-full bg-sage" style={{ height: `${Math.max(4, m.rain)}%` }} />
+              </div>
+              <p className="mt-3 font-display text-lead leading-none">{c.months[i]}</p>
+              <p className="meta mt-2 text-muted">
+                {Math.round(m.rain)} mm · {Math.round(m.max)}° / {Math.round(m.min)}°
+              </p>
+              <p className="meta mt-2 leading-snug text-green">{c.fests[i]}</p>
+            </li>
+          ))}
+        </ol>
+        <p className="meta mt-8 max-w-[80ch] text-muted">{c.yearNote}</p>
+      </section>
 
       <Feature id="info-util" photo={PHOTOS.callejonPiojo} alt={c.infoAlt} title={c.info} reverse>
         <ul className="list-disc space-y-3 pl-5">
@@ -368,22 +466,31 @@ export default async function GuiaPracticaPage({ params }: PageProps<'/[lang]/gu
             <li key={tip}>{tip}</li>
           ))}
         </ul>
-        <div className="space-y-2 bg-surface p-6">
+        <div className="bg-surface p-8">
           <h3 className="font-display text-lead leading-none">{c.phones}</h3>
-          <p className="pt-2">{c.emergencies}: <a href="tel:911" className="font-medium underline">911</a></p>
-          <p>{c.tourism}: <a href="tel:+524142651999" className="font-medium underline">414 265 1999</a></p>
-          <p>{c.capta}: <a href="tel:+524422385033" className="font-medium underline">442 238 5033</a></p>
-          <p className="meta text-muted">{c.office}</p>
+          <ul className="mt-6 space-y-5">
+            {[
+              { label: c.emergencies, tel: '911', shown: '911' },
+              { label: c.tourism, tel: '+524142651999', shown: '414 265 1999' },
+              { label: c.capta, tel: '+524422385033', shown: '442 238 5033' },
+            ].map((t) => (
+              <li key={t.tel}>
+                <p className="meta text-muted">{t.label}</p>
+                <a href={`tel:${t.tel}`} className="font-display text-title leading-tight tracking-[-0.01em] hover:underline">{t.shown}</a>
+              </li>
+            ))}
+          </ul>
+          <p className="meta mt-6 text-muted">{c.office}</p>
         </div>
       </Feature>
 
       <section id="preguntas" className="frame scroll-mt-28 pt-16">
         <SectionTitle title={c.faq} lead={c.faqLead} />
-        <div data-reveal="stagger" className="mt-14 space-y-2">
+        <div data-reveal="stagger" className="mt-14 grid grid-cols-1 gap-2 lg:grid-cols-2">
           {c.faqs.map(({ id, q, lines }) => (
-            <div key={id} id={id} className="grid scroll-mt-28 grid-cols-1 gap-4 bg-surface p-6 sm:p-8 md:grid-cols-[minmax(0,1fr)_2fr] md:gap-12">
-              <h3 className="self-start font-display text-lead leading-none tracking-[-0.01em]">{q}</h3>
-              <ul className="max-w-[60ch] space-y-2">
+            <div key={id} id={id} className="scroll-mt-28 bg-surface p-8 sm:p-10">
+              <h3 className="font-display text-title leading-tight tracking-[-0.01em]">{q}</h3>
+              <ul className="mt-6 max-w-[60ch] space-y-3">
                 {lines.map((l) => (
                   <li key={l}>{l}</li>
                 ))}
