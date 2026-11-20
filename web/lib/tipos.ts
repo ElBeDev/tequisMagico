@@ -158,8 +158,8 @@ export const TYPE_PAGES: TypePage[] = [
     label: { es: 'Mercados', en: 'Markets' },
     title: { es: 'Mercados de artesanías en Tequisquiapan', en: 'Craft markets in Tequisquiapan' },
     description: {
-      es: (n) => `${n} mercados de Tequisquiapan: artesanías, cestería, comida regional y el Parador Artesanal, con horarios y cómo llegar.`,
-      en: (n) => `${n} markets in Tequisquiapan: crafts, basketry, regional food and the Parador Artesanal, with opening hours and directions.`,
+      es: (n) => `${n} mercados de Tequisquiapan: artesanías, cestería y comida regional, con horarios y cómo llegar.`,
+      en: (n) => `${n} markets in Tequisquiapan: crafts, basketry and regional food, with opening hours and directions.`,
     },
     intro: {
       es: 'Los mercados de artesanías y el mercado municipal, casi todos a unas cuadras de la plaza. Lleva efectivo.',

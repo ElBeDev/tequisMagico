@@ -20,7 +20,7 @@ Pedido del dueño del sitio (19 nov 2026), después de la revisión de hoteles: 
 | Mercado Artesanal Telésforo Trejo | 03169b97 | hecho (19 nov) | FB de 2021 (fachada e interior) + Commons del interior de dos pisos |
 | Mercado Guadalupano Municipal | 20fafbc6 | hecho (19 nov) | dos fotos de Commons del interior (2011, antes de la remodelación) |
 | Mercado Tequesquicalli | 00741d5f | hecho (19 nov) | cuatro fotos de Commons con su letrero |
-| Parador Artesanal Luis Donaldo Colosio | 8cf3c98a | revisado (19 nov) | FB activo (may 2026) agregado; sus fotos son carteles y de banco: sigue con la genérica |
+| Parador Artesanal Luis Donaldo Colosio | 8cf3c98a | dado de baja (19 nov) | sin ninguna foto real (FB: carteles y banco; nada en Commons). Baja a petición del dueño del sitio ("los que no tengan foto, quítalos"). En prospectos |
 
 ## Para decidir (dueño del sitio)
 

@@ -628,8 +628,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Spa in downtown Tequis, about 400 meters from the main square, offering relaxing and deep-tissue massages, hot stones, lymphatic drainage, facials, wine therapy, chocolate therapy, magnetic therapy, body-contouring treatments, manicures and pedicures. It has couples packages and a six-month membership, and offers outdoor massages in its garden. It doesn’t publish hours or prices: book by phone or WhatsApp.',
   },
   '5ac169d9-1f02-5784-a097-8de7024cb625': { // Hecho en Babu
-    shortDescription: 'Recycled glass workshop and shop, with classes',
-    fullDescription: 'Workshop and shop in the Barrio de San Juan, 1.1 km from the main square, that turns glass bottles into useful objects. According to the town tourism directory, it offers guided tours of the glass studio and workshops for all ages, by reservation only. INEGI’s DENUE business census lists it as an art glass workshop. It has no website and doesn’t publish hours or prices.',
+    shortDescription: 'Workshop that turns wine bottles into lamps, mirrors and art, with glass classes',
+    fullDescription: 'A glass art workshop and shop at Paseo del Jazmín 8, in Barrio de San Juan, 1.1 km from the main square. The project started in 1989 in Mexico City and uses more than ten techniques to turn wine, liquor and perfume bottles into lamps, tables, mirrors, dreamcatchers, mobiles and murals. It offers "glass tastings", modular courses and group workshops, and makes custom pieces to order; ask for the catalog on WhatsApp.',
   },
   '16820788-258a-5f1b-b601-f4026f6938b8': { // Museo ¡México me encanta!
     shortDescription: 'Museum of Mexican everyday life in miniature',

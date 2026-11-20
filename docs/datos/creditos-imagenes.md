@@ -854,6 +854,22 @@ Fotos de su web propia [rancholosvenados.com](http://rancholosvenados.com), la m
 | `rancho-los-venados-juegos.jpg` | Sala de juegos | [original](http://rancholosvenados.com/assets/images/salon-juegos.jpg) |
 | `rancho-los-venados-jardin-2.jpg` | Jardín | [original](http://rancholosvenados.com/assets/images/jardin-cipreses.jpg) |
 
+## Hecho en Babu (19 nov 2026)
+
+Fotos de su web propia [hechoenbabu.com](https://hechoenbabu.com), que da Paseo del Jazmín 8 y el 414 109 1951 (iguales a la base).
+
+| Archivo | Qué es | Archivo original |
+|---|---|---|
+| `hecho-en-babu-lampara.jpg` | Lámpara de hojas de vidrio | [original](https://hechoenbabu.com/images/1086/24752562/9C197633-673A-4350-88A3-B35C37582CAD_1_105_c-yDBx-YAavEbIhZmGl7iniQ.jpeg) |
+| `hecho-en-babu-atrapasuenos.jpg` | Atrapasueños de vidrio | [original](https://hechoenbabu.com/images/1066/21591995/PHOTO-2023-12-01-20-15-03-jgdGw_20JA4v-TwdC9Skbw.jpg) |
+| `hecho-en-babu-farol.jpg` | Farol con vidrio reciclado | [original](https://hechoenbabu.com/images/1200/24752553/WhatsAppImage2022-11-10at11.33.30AM-VFRpDMUhlFmOeCu7pVVRNw.jpeg) |
+| `hecho-en-babu-mural.jpg` | Mural de vidrio con viñedo | [original](https://hechoenbabu.com/images/1920/24941976/vinedomuralrestaurante-gbOjrZ9VcCVRqfeh0axYPg.jpg) |
+| `hecho-en-babu-platos.jpg` | Platos y piezas de vidrio fundido | [original](https://hechoenbabu.com/images/1086/21595626/455DA71C-91D4-4EB4-9D8B-F8A0E5865401_1_105_c-ZDaZimRMUlZ2gK0igxeOXA.jpeg) |
+| `hecho-en-babu-botellas.jpg` | Botellas aplanadas | [original](https://hechoenbabu.com/images/1086/24752586/C8880E34-D69D-41E9-918C-93C01BC73B5E_1_105_c-ZauwpnjR1wUhQyMrtrfMXA.jpeg) |
+| `hecho-en-babu-vitral.jpg` | Panel de vidrio reciclado | [original](https://hechoenbabu.com/images/1200/21595640/DSC_0121-s8RkdN4uPZjaGrkL0EckqA.JPG) |
+| `hecho-en-babu-cruz.jpg` | Panel de bloques de vidrio | [original](https://hechoenbabu.com/images/1086/24752582/9330849F-9982-43CB-BE4C-44B44430CA74_1_105_c-u-v1jB96ALGbSl-7AlYCRw.jpeg) |
+| `hecho-en-babu-cuadro.jpg` | Cuadro con fondos de botella | [original](https://hechoenbabu.com/images/724/24752559/7EB0230A-B24F-4518-A819-6B65245066B6_1_105_c-qVtcdt87n9h-PaqQwV6Q4Q.jpeg) |
+
 ## Mercados públicos (19 nov 2026)
 
 Los mercados no son negocios ni tienen web: usan fotos de Wikimedia Commons del propio mercado (acreditadas también en `web/lib/photos.ts`, que alimenta /creditos) y, el Telésforo Trejo, dos de su página de Facebook.
