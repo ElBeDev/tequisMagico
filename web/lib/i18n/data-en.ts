@@ -668,8 +668,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Town-run shop and gallery about 90 meters from the main square that displays and sells, wholesale and retail, work by the town’s artisans, mostly in willow, wicker, wood and other plant fibers: baskets, tortilla warmers, hampers and ornaments. It opened in 1999 and also organizes fairs and workshops for artisans. It doesn’t publish its hours.',
   },
   '1fc6ed2e-b5aa-5b8f-80c9-19d89a485ddc': { // Querencia Media Luna
-    shortDescription: 'Family willow and wicker basketry workshop',
-    fullDescription: 'Willow and wicker basketry workshop at Margarita Maza de Juárez 5, in the Barrio de la Magdalena, 1.3 km from the main square. It is one of the 14 craft workshops listed by the town tourism office, where artisans explain how they work, from gathering the willow to the finished piece, and sell their work. According to that directory, it’s open Monday to Saturday from 10 a.m. to 5 p.m. It is also listed in INEGI’s DENUE business census. It has no website: call before you go.',
+    shortDescription: 'Family workshop of natural fibers specializing in picnic baskets, with shipping',
+    fullDescription: 'A family basketry workshop working with natural fibers at Margarita Maza de Juárez 5, in the Barrio de la Magdalena, 1.3 km from the main square. Its specialty is picnic baskets with wooden lids, made entirely in Tequisquiapan, and it also makes baskets, tall hampers, trays and lamps. It ships across Mexico and sets up a stall at the town fairs.',
   },
   '6b95be31-9a41-58c9-867e-50cd777ea364': { // Taller Artesanal Clarita
     shortDescription: 'Family willow and wicker basketry workshop',
@@ -688,8 +688,8 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     fullDescription: 'Willow and wicker basketry workshop at Francisco Márquez 34, in the Barrio de la Magdalena, 830 meters from the main square. It is one of the 14 craft workshops listed by the town tourism office, where artisans explain how they work, from gathering the willow to the finished piece, and sell their work. According to that directory, it’s open every day from noon to 7 p.m. It is also listed in INEGI’s DENUE business census. It has no website: call before you go.',
   },
   '1ab0773a-9bb3-5154-8c62-ee31c3e2b150': { // Artesanías La Línea
-    shortDescription: 'Family willow and wicker basketry workshop',
-    fullDescription: 'Willow and wicker basketry workshop at Fernando Montes de Oca 45, at the corner of Juan de la Barrera, in the Barrio de la Magdalena, 1.5 km from the main square. It is one of the 14 craft workshops listed by the town tourism office, where artisans explain how they work, from gathering the willow to the finished piece, and sell their work. According to that directory, it’s open Monday to Saturday from 10 a.m. to 6 p.m. It is also listed in INEGI’s DENUE business census. It has no website: call before you go.',
+    shortDescription: 'Family wicker and willow workshop: baskets, bassinets, tortilla warmers and hampers',
+    fullDescription: 'A willow and wicker basketry workshop at Fernando Montes de Oca 45, on the corner of Juan de la Barrera, in the Barrio de la Magdalena, 1.5 km from the main square. It makes picnic baskets with lids, baby bassinets, fabric-lined hampers, tortilla warmers, jewelry boxes and gift baskets, natural or dyed. It is one of the craft workshops listed by the municipal tourism office; call ahead or message its Facebook page before visiting.',
   },
   'e0494707-e05f-59c2-be0f-cd6726e19c3c': { // Xayu
     shortDescription: 'Hidalgo-style pit barbecue and carne asada, 300 meters from the square',

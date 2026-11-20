@@ -694,6 +694,34 @@ Para negocios sin web propia. Una cuenta cuenta como oficial si su teléfono, di
 | Chalets Media Luna | `chalets-media-luna-recamara-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=4578807402219031) | Misma cuenta |
 | Chalets Media Luna | `chalets-media-luna-entrada.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=585243763600727) | Misma cuenta |
 | Chalets Media Luna | `chalets-media-luna-alberca-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=561290022662768) | Misma cuenta |
+| Artesanías La Línea | `artesanias-la-linea-taller.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3182778188432498) | Su Facebook (sin dirección) lleva el letrero «Taller La Línea» |
+| Artesanías La Línea | `artesanias-la-linea-canastas-picnic.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=4775443062499328) | Misma cuenta |
+| Artesanías La Línea | `artesanias-la-linea-moises.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=724179806386194) | Misma cuenta |
+| Artesanías La Línea | `artesanias-la-linea-letrero.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3182805298429787) | Misma cuenta |
+| Artesanías La Línea | `artesanias-la-linea-canasta.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3957204340989875) | Misma cuenta |
+| Artesanías La Línea | `artesanias-la-linea-moises-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3870878909622419) | Misma cuenta |
+| Artesanías La Línea | `artesanias-la-linea-canastas.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3639392059437773) | Misma cuenta |
+| Artesanías La Línea | `artesanias-la-linea-canastas-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=3414991371877844) | Misma cuenta |
+| Artesanías La Línea | `artesanias-la-linea-tortilleros.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=4348810715162567) | Misma cuenta |
+| Casa del Artesano | `casa-del-artesano-lamparas.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=240501830702164) | Página «Casa del Artesano Tequisquiapan» (artesanías de fibras de artesanos de Tequis) |
+| Casa del Artesano | `casa-del-artesano-cestos.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=258090635609950) | Misma cuenta |
+| Casa del Artesano | `casa-del-artesano-canastas.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=250359216383092) | Misma cuenta |
+| Casa del Artesano | `casa-del-artesano-sillon.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=227006572051690) | Misma cuenta |
+| Casa del Artesano | `casa-del-artesano-sombrero.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=241854430566904) | Misma cuenta |
+| Casa del Artesano | `casa-del-artesano-lampara.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=240501717368842) | Misma cuenta |
+| Casa del Artesano | `casa-del-artesano-canasta.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=230379511714396) | Misma cuenta |
+| Casa del Artesano | `casa-del-artesano-sillas.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=227006435385037) | Misma cuenta |
+| Casa del Artesano | `casa-del-artesano-cestos-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=258090602276620) | Misma cuenta |
+| Casa del Artesano | `casa-del-artesano-lampara-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=240501474035533) | Misma cuenta |
+| Querencia Media Luna | `querencia-media-luna-canastas-picnic.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122104695393276272) | Margarita Maza de Juárez y 414 226 3012, iguales a la base |
+| Querencia Media Luna | `querencia-media-luna-puesto.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122105098683276272) | Misma cuenta |
+| Querencia Media Luna | `querencia-media-luna-picnic.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122103025149276272) | Misma cuenta |
+| Querencia Media Luna | `querencia-media-luna-canastas.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122104695357276272) | Misma cuenta |
+| Querencia Media Luna | `querencia-media-luna-canasta.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122103025443276272) | Misma cuenta |
+| Querencia Media Luna | `querencia-media-luna-cestos.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122103025401276272) | Misma cuenta |
+| Querencia Media Luna | `querencia-media-luna-canastas-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122103025311276272) | Misma cuenta |
+| Querencia Media Luna | `querencia-media-luna-canasta-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122103025275276272) | Misma cuenta |
+| Querencia Media Luna | `querencia-media-luna-picnic-2.jpg` | [Facebook](https://www.facebook.com/photo.php?fbid=122103025113276272) | Misma cuenta |
 
 ## Hotel La Querencia (18 nov 2026)
 
