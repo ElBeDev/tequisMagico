@@ -9,7 +9,9 @@ export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
   const category = searchParams.get('category');
   const featured = searchParams.get('featured');
-  const limit = searchParams.get('limit') || '100';
+  // Sin `limit` se devuelven todos: con el tope de 100 que había, la app iOS y el panel (que no
+  // mandan `limit`) solo veían 100 de los 174 lugares activos.
+  const limit = searchParams.get('limit') || '1000';
   
   try {
     let query = 'SELECT * FROM places WHERE is_active = true';

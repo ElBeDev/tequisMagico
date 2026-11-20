@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { CATEGORIES, SITE_URL, THEMATIC_ROUTES, getEvents, getPlaces, isIndexable } from '@/lib/data';
+import { CATEGORIES, PLACE_CATEGORIES, SITE_URL, THEMATIC_ROUTES, getEvents, getPlaces, isIndexable } from '@/lib/data';
 import { GUIDES } from '@/lib/guides';
 import { LANGS, href } from '@/lib/i18n';
 import { activeTypePages } from '@/lib/tipos';
@@ -30,7 +30,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...page('/guia-practica', 0.8),
     ...page('/guias', 0.8),
     ...GUIDES.flatMap((g) => page(`/guias/${g.slug}`, 0.8, g.updatedISO)),
-    ...Object.values(CATEGORIES).flatMap((c) => page(`/lugares/${c.slug}`, 0.8)),
+    ...PLACE_CATEGORIES.flatMap((key) => page(`/lugares/${CATEGORIES[key].slug}`, 0.8)),
     ...activeTypePages(places).flatMap((t) => page(`/lugares/${CATEGORIES[t.category].slug}/${t.slug}`, 0.8)),
     ...THEMATIC_ROUTES.flatMap((r) => page(`/rutas/${r.slug}`, 0.6)),
     // Las fichas delgadas llevan noindex (isIndexable): no van en el sitemap.

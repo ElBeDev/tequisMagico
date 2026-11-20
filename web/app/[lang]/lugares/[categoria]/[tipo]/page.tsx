@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/lugares/[c
     title: type.title[lang],
     description,
     alternates: alternates(lang, path),
-    openGraph: { title: type.title[lang], description },
+    // Sin `openGraph` propio: uno aquí reemplaza al del layout y la página se queda sin og:image.
   };
 }
 

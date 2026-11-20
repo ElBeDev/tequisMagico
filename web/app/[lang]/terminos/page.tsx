@@ -5,7 +5,11 @@ import { alternates, href, langOf } from '@/lib/i18n';
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/terminos'>): Promise<Metadata> {
   const lang = langOf(await params);
-  return { title: lang === 'en' ? 'Terms of use' : 'Términos de uso', alternates: alternates(lang, '/terminos') };
+  return {
+    title: lang === 'en' ? 'Terms of use' : 'Términos de uso',
+    description: lang === 'en' ? 'Terms of use of the Tequisquiapan Mágico website and app.' : 'Términos de uso del sitio y la app de Tequisquiapan Mágico.',
+    alternates: alternates(lang, '/terminos'),
+  };
 }
 
 // Adaptado del borrador de la app (ViewsLegalViews.swift); pendiente de revisión legal. La

@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
-import { notFound } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import { Fragment, Suspense } from 'react';
 import Link from 'next/link';
-import { CATEGORIES, categoryFromSlug, categoryInfo, getPlaces, subcategoriesOf, toSummary, type PlaceCategory } from '@/lib/data';
+import { CATEGORIES, PLACE_CATEGORIES, SECTION_OF_CATEGORY, categoryFromSlug, categoryInfo, getPlaces, subcategoriesOf, toSummary, type PlaceCategory } from '@/lib/data';
 import { LANGS, alternates, href, langOf } from '@/lib/i18n';
 import { activeTypePages, isNeedPage, typePageByKey } from '@/lib/tipos';
 import { CategoryTabs, PlaceGrid } from '@/components/PlaceGrid';
@@ -12,7 +12,7 @@ import { PageIntro } from '@/components/Section';
 export const revalidate = 300;
 
 export function generateStaticParams() {
-  return LANGS.flatMap((lang) => Object.values(CATEGORIES).map((c) => ({ lang, categoria: c.slug })));
+  return LANGS.flatMap((lang) => PLACE_CATEGORIES.map((key) => ({ lang, categoria: CATEGORIES[key].slug })));
 }
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/lugares/[categoria]'>): Promise<Metadata> {
@@ -55,16 +55,16 @@ const SEO: Record<'es' | 'en', Partial<Record<PlaceCategory, Seo>>> = {
       description: (n) => `${n} experiencias en Tequisquiapan y alrededores: viñedos de la Ruta del Vino y Queso, queserías, balnearios, vuelo en globo aerostático y talleres.`,
     },
     turistico: {
-      title: 'Qué ver en Tequisquiapan: plaza, parroquia, La Pila y la presa',
-      description: (n) => `${n} sitios turísticos de Tequisquiapan: la Plaza Miguel Hidalgo, el Templo de Santa María de la Asunción, La Pila, su parque y la Presa Centenario.`,
+      title: 'Qué ver en Tequisquiapan: plaza, templos y Centro Geográfico',
+      description: (n) => `${n} sitios turísticos de Tequisquiapan: la Plaza Miguel Hidalgo, la parroquia de Santa María de la Asunción, el templo de la Magdalena y el Monumento al Centro Geográfico.`,
     },
     hospedaje: {
       title: 'Hoteles en Tequisquiapan: dónde hospedarse',
       description: (n) => `${n} hoteles y hoteles boutique en Tequisquiapan, Querétaro, con ubicación en el mapa y cómo llegar.`,
     },
     compras: {
-      title: 'Mercados, artesanías y dulces típicos en Tequisquiapan',
-      description: (n) => `${n} lugares de compras en Tequisquiapan: mercados de artesanías, cestería, dulcerías y productos locales, con mapa y cómo llegar.`,
+      title: 'Mercados, artesanías y cestería en Tequisquiapan',
+      description: (n) => `${n} lugares de compras en Tequisquiapan: mercados, artesanías y talleres de cestería, con mapa y cómo llegar.`,
     },
   },
   en: {
@@ -77,16 +77,16 @@ const SEO: Record<'es' | 'en', Partial<Record<PlaceCategory, Seo>>> = {
       description: (n) => `${n} experiences in and around Tequisquiapan: wineries on the Wine and Cheese Route, cheese farms, water parks, hot-air balloon flights and workshops.`,
     },
     turistico: {
-      title: 'Things to see in Tequisquiapan: main square, church, La Pila and the dam',
-      description: (n) => `${n} sights in Tequisquiapan: Plaza Miguel Hidalgo, the Church of Santa María de la Asunción, La Pila and its park, and the Centenario dam.`,
+      title: 'Things to see in Tequisquiapan: main square, churches and the Geographic Center',
+      description: (n) => `${n} sights in Tequisquiapan: Plaza Miguel Hidalgo, the parish church of Santa María de la Asunción, the church of La Magdalena and the Geographic Center of Mexico monument.`,
     },
     hospedaje: {
       title: 'Hotels in Tequisquiapan: where to stay',
       description: (n) => `${n} hotels and boutique hotels in Tequisquiapan, Querétaro, Mexico, with a map and directions.`,
     },
     compras: {
-      title: 'Markets, crafts and traditional sweets in Tequisquiapan',
-      description: (n) => `${n} places to shop in Tequisquiapan: craft markets, basketry, sweet shops and local products, with a map and directions.`,
+      title: 'Markets, crafts and basketry in Tequisquiapan',
+      description: (n) => `${n} places to shop in Tequisquiapan: markets, craft shops and basket-weaving workshops, with a map and directions.`,
     },
   },
 };
@@ -96,6 +96,9 @@ export default async function CategoriaPage({ params }: PageProps<'/[lang]/lugar
   const lang = langOf(p);
   const category = categoryFromSlug(p.categoria);
   if (!category) notFound();
+  // /lugares/eventos y /lugares/rutas no son listados de lugares: van a su sección.
+  const section = SECTION_OF_CATEGORY[category];
+  if (section) permanentRedirect(href(lang, section));
   const all = (await getPlaces(lang)).map(toSummary);
   const places = all.filter((x) => x.category === category);
   const c = categoryInfo(lang, category);

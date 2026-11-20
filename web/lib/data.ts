@@ -84,22 +84,29 @@ export type TequisEvent = {
 
 // Mismo orden, nombres y colores que `PlaceCategory` en ModelsPlaceCategory.swift.
 export const CATEGORIES: Record<PlaceCategory, { label: string; slug: string; color: string; blurb: string }> = {
-  turistico: { label: 'Sitios Turísticos', slug: 'sitios-turisticos', color: '#2563eb', blurb: 'Plazas, templos, monumentos y parques del pueblo.' },
+  turistico: { label: 'Sitios Turísticos', slug: 'sitios-turisticos', color: '#2563eb', blurb: 'Plazas, templos y monumentos del pueblo.' },
   experiencias: { label: 'Experiencias', slug: 'experiencias', color: '#7c3aed', blurb: 'Viñedos, queserías, balnearios, globo aerostático y talleres.' },
   gastronomia: { label: 'Gastronomía', slug: 'gastronomia', color: '#ea580c', blurb: 'Restaurantes, cafés, antojitos y bares.' },
   hospedaje: { label: 'Hospedaje', slug: 'hospedaje', color: '#16a34a', blurb: 'Hoteles, posadas y hoteles boutique.' },
   eventos: { label: 'Eventos', slug: 'eventos', color: '#dc2626', blurb: 'Festivales, ferias y exposiciones.' },
-  compras: { label: 'Compras', slug: 'compras', color: '#db2777', blurb: 'Mercados, artesanías, cestería y dulces típicos.' },
+  compras: { label: 'Compras', slug: 'compras', color: '#db2777', blurb: 'Mercados, artesanías y cestería.' },
   rutas: { label: 'Rutas', slug: 'rutas', color: '#0d9488', blurb: 'Recorridos a pie, en bici y por los viñedos.' },
 };
 
+// `eventos` y `rutas` son categorías de la app, pero en la web son secciones propias: ningún lugar
+// las usa. Sin esto, /lugares/eventos y /lugares/rutas salían vacías ("Todavía no hay lugares…"),
+// indexables y en el sitemap.
+export const SECTION_OF_CATEGORY: Partial<Record<PlaceCategory, string>> = { eventos: '/eventos', rutas: '/rutas' };
+/** Las categorías que sí tienen listado de lugares en /lugares/<slug>. */
+export const PLACE_CATEGORIES = (Object.keys(CATEGORIES) as PlaceCategory[]).filter((key) => !(key in SECTION_OF_CATEGORY));
+
 const CATEGORIES_EN: Record<PlaceCategory, { label: string; blurb: string }> = {
-  turistico: { label: 'Sights', blurb: 'Plazas, churches, monuments and parks in town.' },
+  turistico: { label: 'Sights', blurb: 'Plazas, churches and monuments in town.' },
   experiencias: { label: 'Experiences', blurb: 'Wineries, cheese makers, hot springs, hot-air balloons and workshops.' },
   gastronomia: { label: 'Food & drink', blurb: 'Restaurants, cafés, street food and bars.' },
   hospedaje: { label: 'Where to stay', blurb: 'Hotels, inns and boutique hotels.' },
   eventos: { label: 'Events', blurb: 'Festivals, fairs and exhibitions.' },
-  compras: { label: 'Shopping', blurb: 'Markets, crafts, basketry and traditional sweets.' },
+  compras: { label: 'Shopping', blurb: 'Markets, crafts and basketry.' },
   rutas: { label: 'Routes', blurb: 'Walking, cycling and winery routes.' },
 };
 
@@ -235,6 +242,23 @@ export const eventKey = (id: string) => `e:${id}`;
 /** Texto sin acentos y en minúsculas, para comparar búsquedas. */
 export function foldText(text: string): string {
   return text.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+}
+
+// Varios viñedos y queserías de la ruta están en municipios vecinos. Si la dirección termina en uno
+// de ellos, ese es su municipio: antes la ficha les agregaba ", Tequisquiapan, Qro." a todos
+// ("…, Ezequiel Montes, Tequisquiapan, Qro.") y el JSON-LD decía Tequisquiapan.
+const NEARBY_TOWNS = ['Ezequiel Montes', 'Colón', 'Cadereyta de Montes', 'San Juan del Río', 'Pedro Escobedo'];
+
+/** Municipio de un lugar, según su dirección. */
+export function localityOf(address: string): string {
+  const last = foldText(address.split(',').pop()?.trim() ?? '');
+  return NEARBY_TOWNS.find((town) => foldText(town) === last) ?? 'Tequisquiapan';
+}
+
+/** La dirección como se muestra: con municipio y estado si no los trae. */
+export function fullAddress(address: string): string {
+  if (localityOf(address) !== 'Tequisquiapan') return `${address}, Qro.`;
+  return /tequisquiapan/i.test(address) ? address : `${address}, Tequisquiapan, Qro.`;
 }
 
 export function categoryFromSlug(slug: string): PlaceCategory | null {

@@ -4,7 +4,11 @@ import { alternates, langOf } from '@/lib/i18n';
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/privacidad'>): Promise<Metadata> {
   const lang = langOf(await params);
-  return { title: lang === 'en' ? 'Privacy notice' : 'Aviso de privacidad', alternates: alternates(lang, '/privacidad') };
+  return {
+    title: lang === 'en' ? 'Privacy notice' : 'Aviso de privacidad',
+    description: lang === 'en' ? 'What data the Tequisquiapan Mágico website and app collect, and what they do with it.' : 'Qué datos recogen el sitio y la app de Tequisquiapan Mágico y qué se hace con ellos.',
+    alternates: alternates(lang, '/privacidad'),
+  };
 }
 
 // Adaptado del borrador de la app (ViewsLegalViews.swift). Igual que aquel, falta que lo

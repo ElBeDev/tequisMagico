@@ -284,7 +284,7 @@ export const PLACES_EN: Record<string, PlaceEn> = {
   },
   'b8af5274-eaa2-51a2-95c7-f36bd866e8eb': { // Hotel San Carlos
     shortDescription: 'Downtown hotel with a pool, a gym and Spa Studio 7',
-    fullDescription: 'Downtown hotel, about 500 meters from Plaza Miguel Hidalgo, with single and double rooms, junior suites and master suites. It has a pool, a gym, La Spezia restaurant and Spa Studio 7, with a sauna or steam room, a hot tub and massages. There is also a meeting room and an event hall. Its website has not been updated since 2020, so confirm services when you book.',
+    fullDescription: 'Downtown hotel, about 500 meters from Plaza Miguel Hidalgo, with single and double rooms, junior suites and master suites. It has a pool, a gym, La Spezia restaurant and Spa Studio 7, with a sauna or steam room, a hot tub and massages. There is also a meeting room and an event hall, plus free parking and an electric-car charger. It now operates as Hecthorny San Carlos, part of Best Western’s BW Signature Collection, and is booked on bestwestern.com; check-in is at 3 PM and check-out at noon.',
   },
   '56d20bea-e58d-5269-8a84-bcf606a6c716': { // Matian Hotel Boutique
     shortDescription: '14-room boutique hotel with a pool, garden and spa',
@@ -701,7 +701,7 @@ export const PLACES_EN: Record<string, PlaceEn> = {
   },
   'e0494707-e05f-59c2-be0f-cd6726e19c3c': { // Xayu
     shortDescription: 'Hidalgo-style pit barbecue and carne asada, 300 meters from the square',
-    fullDescription: 'A restaurant, bar and grill about 300 meters from Plaza Miguel Hidalgo. Its specialty is Hidalgo-style barbacoa cooked in an earth pit, and in the afternoons it serves carne asada. It is listed in INEGI’s national business directory (DENUE).',
+    fullDescription: 'A restaurant, bar and grill about 300 meters from Plaza Miguel Hidalgo. Its specialty is Hidalgo-style barbacoa cooked in an earth pit, and in the afternoons it serves carne asada.',
   },
   '8f1db728-d1ad-518d-9fb7-bdd1af0deb06': { // Sabor a Mí
     shortDescription: 'Mexican food, breakfast and pozole steps from the square',
@@ -769,7 +769,7 @@ export const PLACES_EN: Record<string, PlaceEn> = {
   },
   '8cb4cb03-a520-519a-a8ca-ce88ef17f3a5': { // La Puerta
     shortDescription: 'Restaurant and café on Juárez Poniente, next to the square',
-    fullDescription: 'A restaurant and café on Juárez Poniente, about 90 meters from Plaza Miguel Hidalgo. It is listed in the town’s tourism office directory and in INEGI’s national business directory (DENUE). Check the hours before you go.',
+    fullDescription: 'A restaurant and café on Juárez Poniente, about 90 meters from Plaza Miguel Hidalgo. It is listed in the town’s tourism office directory. Check the hours before you go.',
   },
   'd3b92989-1395-5f47-aa5d-e3e8e4449bd5': { // Chocolate Molinillo
     shortDescription: 'Coffee, baked goods and a pottery shop on Andador Independencia',
@@ -914,7 +914,7 @@ export const EVENTS_EN: Record<string, EventEn> = {
   '0d094ed3-5ce4-4d8c-b7c2-7348b8bcc3ec': { // Fiesta de la Santa Cruz
     title: 'Feast of the Holy Cross',
     shortDescription: 'Dance of the Moors and Christians',
-    fullDescription: 'Festival of the Barrio de San Juan, from May 1 to 5; the main day is the 3rd, with the traditional Dance of the Moors and Christians.',
+    fullDescription: 'Festival of the Barrio de San Juan, from May 1 to 5; the main day is the 3rd, with the traditional Dance of the Moors and Christians. In 2025 it closed with a castillo, a tower of fireworks.',
     organizerName: 'Barrio de San Juan',
   },
   'de96a0ba-d0e4-4094-ad3a-a3974e6f2f95': { // Feria Nacional del Queso y Vino

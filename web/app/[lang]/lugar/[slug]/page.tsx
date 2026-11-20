@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { BadgeCheck, Globe, Info, Mail, MapPin, MessageCircle, Navigation, Phone } from 'lucide-react';
-import { SITE_URL, categoryInfo, getPlace, getPlaces, isIndexable, mapsDirectionsUrl, placeKey, priceInfo, type Place } from '@/lib/data';
+import { SITE_URL, categoryInfo, fullAddress, getPlace, getPlaces, isIndexable, localityOf, mapsDirectionsUrl, placeKey, priceInfo, type Place } from '@/lib/data';
 import { dict } from '@/lib/dict';
 import { LANGS, alternates, href, langOf, type Lang } from '@/lib/i18n';
 import { openingHoursSpec, scheduleEntries } from '@/lib/schedule';
@@ -159,7 +159,7 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
     address: {
       '@type': 'PostalAddress',
       streetAddress: place.address || undefined,
-      addressLocality: 'Tequisquiapan',
+      addressLocality: localityOf(place.address),
       addressRegion: 'Querétaro',
       addressCountry: 'MX',
     },
@@ -257,7 +257,7 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
         <aside className="space-y-5 lg:sticky lg:top-28 lg:self-start">
           <div data-reveal="up" className="space-y-4 bg-surface p-6">
             {place.address && (
-              <p className="flex gap-3"><MapPin className="mt-0.5 size-4 shrink-0" aria-hidden /> {/tequisquiapan/i.test(place.address) ? place.address : `${place.address}, Tequisquiapan, Qro.`}</p>
+              <p className="flex gap-3"><MapPin className="mt-0.5 size-4 shrink-0" aria-hidden /> {fullAddress(place.address)}</p>
             )}
             {place.phoneNumber && (
               <a href={`tel:${place.phoneNumber.replace(/[^\d+]/g, '')}`} className="flex gap-3 hover:underline">
