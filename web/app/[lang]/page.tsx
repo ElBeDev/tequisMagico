@@ -145,9 +145,9 @@ const ACTIVITY_DEFS = [
 
 const BIG_WORD_DEFS = [
   { href: '/por-que-tequis#historia', image: PHOTOS.parroquiaTarde.src },
-  { href: '/por-que-tequis#tradiciones', image: PHOTOS.mercadoTequesquicalli.src },
-  { href: '/por-que-tequis#sabores', image: PHOTOS.feriaQuesoVino.src },
-  { href: '/por-que-tequis#alrededores', image: PHOTOS.penaBernal.src },
+  { href: '/por-que-tequis#tradiciones', image: PHOTOS.cesteria.src },
+  { href: '/por-que-tequis#sabores', image: PHOTOS.feriaQuesoTabla.src },
+  { href: '/por-que-tequis#alrededores', image: PHOTOS.penaBernalPueblo.src },
 ];
 
 const APP_PHOTOS = [

@@ -52,12 +52,9 @@ const COPY = {
     ),
     facts: 'Datos de Tequis',
     factsList: [
-      { k: 'Querétaro', v: 'es el estado. El municipio y su cabecera se llaman Tequisquiapan.' },
       { k: '1,870 m', v: 'de altitud sobre el nivel del mar, en la cabecera.' },
-      { k: '72,201', v: 'habitantes en todo el municipio, según el Censo 2020 del INEGI.' },
+      { k: '72,201', v: 'habitantes en todo el municipio de Tequisquiapan, Querétaro, según el Censo 2020 del INEGI.' },
       { k: '34,955', v: 'habitantes en la cabecera, el pueblo, según el mismo censo.' },
-      { k: '1551', v: 'año de su fundación, según el municipio.' },
-      { k: '2012', v: 'Pueblo Mágico desde el 17 de octubre: el 61.º del país.' },
     ],
     history: 'Historia',
     historyLead: 'Casi cinco siglos alrededor del agua.',
@@ -81,22 +78,22 @@ const COPY = {
       { label: 'Wikipedia en español', url: 'https://es.wikipedia.org/wiki/Tequisquiapan' },
       { label: 'Wikipedia en inglés', url: 'https://en.wikipedia.org/wiki/Tequisquiapan' },
     ],
-    heritageAlt: 'Templo de Santa María Magdalena',
+    heritageAlt: 'Parroquia de Santa María de la Asunción',
     heritage: 'Templos, barrios y capillas',
     heritageP: [
       'La parroquia de Santa María de la Asunción, neoclásica y de cantera, preside la Plaza Miguel Hidalgo con sus portales, su quiosco y sus sabinos. A unas calles, el templo de Santa María Magdalena guarda la memoria de la fundación.',
       'Entre los barrios de San Juan y La Magdalena hay capillas de indios como la de la Cruz Verde, y a lo largo del año se celebran casi cien fiestas patronales en templos y capillas.',
     ],
     historicRoute: 'Ruta Histórica',
-    craftsAlt: 'Mercado de Artesanías Tequesquicalli',
+    craftsAlt: 'Canastas de mimbre a la venta en Tequisquiapan',
     crafts: 'El Paraíso de la cestería',
     craftsP: [
       'Tequis se ganó el apodo por sus canastas, muebles y figuras tejidas con vara de sauz, mimbre, carrizo y raíz de sabino. La mayoría de los talleres están en el Barrio de la Magdalena.',
-      'Para comprar: el mercado Tequesquicalli, el más antiguo; el Telésforo Trejo, con más de 60 locales en dos pisos; y el Parador Artesanal, que abre fines de semana y días festivos junto a la terminal de autobuses.',
+      'Para comprar, dos mercados a una calle de la plaza: el Tequesquicalli, el más antiguo, y el Telésforo Trejo, con más de 60 locales en dos pisos.',
       'El mimbre también sale a las fiestas: en Tejedores de Luz (Día de Muertos) y en la Villa Navideña, las figuras tejidas llenan las plazas.',
     ],
     craftsRoute: 'Ruta Artesanal',
-    flavorsAlt: 'Feria del Queso y el Vino en Tequisquiapan',
+    flavorsAlt: 'Tabla de quesos y copa de vino en la Feria del Queso y el Vino',
     flavors: 'Queso, vino y cocina de pueblo',
     flavorsP: [
       'Tequis es parada de la Ruta Arte, Queso y Vino de Querétaro. En la zona se producen más de 60 etiquetas, y los viñedos del municipio están a menos de 20 minutos del centro. Las queserías hacen quesos frescos y madurados, de vaca y de cabra.',
@@ -104,7 +101,7 @@ const COPY = {
       'En la mesa: barbacoa de borrego con su consomé, enchiladas queretanas, gorditas de maíz quebrado y, de postre, charamuscas y dulces de leche; para tomar, pulque o curado de tuna.',
     ],
     wineRoute: 'Ruta del Vino y Queso',
-    bernalAlt: 'Peña de Bernal',
+    bernalAlt: 'La Peña de Bernal desde la calle principal del pueblo',
     bernal: 'La Peña de Bernal',
     bernalP: [
       'A unos 35 km, en el municipio de Ezequiel Montes, se levanta la Peña de Bernal: un monolito de unos 350 metros sobre el pueblo del mismo nombre, también Pueblo Mágico.',
@@ -137,12 +134,9 @@ const COPY = {
     ),
     facts: 'Tequis at a glance',
     factsList: [
-      { k: 'Querétaro', v: 'is the state. Both the municipality and its main town are called Tequisquiapan.' },
       { k: '1,870 m', v: 'above sea level (6,135 ft), in the main town.' },
-      { k: '72,201', v: 'people live in the whole municipality, according to INEGI’s 2020 census.' },
+      { k: '72,201', v: 'people live in the whole municipality of Tequisquiapan, Querétaro, according to INEGI’s 2020 census.' },
       { k: '34,955', v: 'people live in the main town itself, according to the same census.' },
-      { k: '1551', v: 'the year it was founded, according to the municipality.' },
-      { k: '2012', v: 'a Pueblo Mágico since October 17: the 61st in Mexico.' },
     ],
     history: 'History',
     historyLead: 'Nearly five centuries around water.',
@@ -166,22 +160,22 @@ const COPY = {
       { label: 'Wikipedia (Spanish)', url: 'https://es.wikipedia.org/wiki/Tequisquiapan' },
       { label: 'Wikipedia (English)', url: 'https://en.wikipedia.org/wiki/Tequisquiapan' },
     ],
-    heritageAlt: 'Church of Santa María Magdalena',
+    heritageAlt: 'Parish church of Santa María de la Asunción',
     heritage: 'Churches, neighborhoods and chapels',
     heritageP: [
       'The neoclassical stone parish church of Santa María de la Asunción presides over Plaza Miguel Hidalgo with its arcades, bandstand and cypress trees. A few streets away, the church of Santa María Magdalena keeps the memory of the founding.',
       'Between the San Juan and La Magdalena neighborhoods there are Indigenous chapels such as the Cruz Verde, and close to a hundred patron saint feasts are held in churches and chapels throughout the year.',
     ],
     historicRoute: 'Historic Route',
-    craftsAlt: 'Tequesquicalli crafts market',
+    craftsAlt: 'Wicker baskets for sale in Tequisquiapan',
     crafts: 'The basket-weaving capital',
     craftsP: [
       'Tequis earned the nickname “Paradise of Basketry” for its baskets, furniture and figures woven from willow, wicker, reed and cypress root. Most workshops are in the Barrio de la Magdalena.',
-      'Where to buy: the Tequesquicalli market, the oldest; the Telésforo Trejo, with more than 60 stalls on two floors; and the Parador Artesanal, open on weekends and holidays next to the bus terminal.',
+      'Where to buy: two markets a block from the plaza, the Tequesquicalli, the oldest, and the Telésforo Trejo, with more than 60 stalls on two floors.',
       'Wicker also comes out for the festivals: during Tejedores de Luz (Day of the Dead) and the Christmas village, woven figures fill the plazas.',
     ],
     craftsRoute: 'Crafts Route',
-    flavorsAlt: 'Cheese and Wine Fair in Tequisquiapan',
+    flavorsAlt: 'Cheese board and a glass of wine at the Cheese and Wine Fair',
     flavors: 'Cheese, wine and small-town cooking',
     flavorsP: [
       'Tequis is a stop on Querétaro’s Art, Cheese and Wine Route. More than 60 wine labels are made in the area, and the town’s vineyards are less than 20 minutes from the center. Cheese makers produce fresh and aged cheeses from cow and goat milk.',
@@ -189,7 +183,7 @@ const COPY = {
       'At the table: lamb barbacoa with its consommé, enchiladas queretanas, gorditas de maíz quebrado and, for dessert, charamuscas and milk sweets; to drink, pulque or prickly-pear curado.',
     ],
     wineRoute: 'Wine and Cheese Route',
-    bernalAlt: 'Peña de Bernal',
+    bernalAlt: 'Peña de Bernal seen from the main street of town',
     bernal: 'Peña de Bernal',
     bernalP: [
       'About 35 km away, in the municipality of Ezequiel Montes, rises the Peña de Bernal: a monolith of about 350 meters above the town of the same name, also a Pueblo Mágico.',
@@ -221,11 +215,14 @@ export default async function PorQueTequisPage({ params }: PageProps<'/[lang]/po
 
       <section id="nombre" className="frame mt-32 scroll-mt-28" aria-labelledby="nombre-title">
         <h2 id="nombre-title" data-split="lines" className="heading">{c.name}</h2>
-        <div data-reveal="stagger" className="mt-12 grid grid-cols-1 gap-2 md:grid-cols-3">
-          {c.words.map((w) => (
-            <div key={w.k} className="bg-surface p-8 sm:p-10">
-              <p className="font-display text-title leading-none tracking-[-0.02em]">{w.k}</p>
-              <p className="mt-4">{w.v}</p>
+        <div data-reveal="stagger" className="mt-14 grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-6">
+          {c.words.map((w, i) => (
+            <div key={w.k}>
+              <p className="font-display text-head leading-none tracking-[-0.02em]">
+                {i > 0 && <span className="text-muted">+ </span>}
+                {w.k}
+              </p>
+              <p className="mt-4 max-w-[24ch] text-muted">{w.v}</p>
             </div>
           ))}
         </div>
@@ -239,8 +236,8 @@ export default async function PorQueTequisPage({ params }: PageProps<'/[lang]/po
         <div data-reveal="stagger" className="mt-12 grid grid-cols-1 gap-2 md:grid-cols-3">
           {c.factsList.map((f) => (
             <div key={f.k} className="bg-surface p-8 sm:p-10">
-              <p className="font-display text-title leading-none tracking-[-0.02em]">{f.k}</p>
-              <p className="mt-4">{f.v}</p>
+              <p className="font-display text-head leading-none tracking-[-0.02em]">{f.k}</p>
+              <p className="mt-6 max-w-[30ch]">{f.v}</p>
             </div>
           ))}
         </div>
@@ -267,28 +264,28 @@ export default async function PorQueTequisPage({ params }: PageProps<'/[lang]/po
         </p>
       </section>
 
-      <Feature id="patrimonio" photo={PHOTOS.temploMagdalena} alt={c.heritageAlt} title={c.heritage}>
+      <Feature id="patrimonio" photo={PHOTOS.parroquiaAtrio} alt={c.heritageAlt} title={c.heritage}>
         {c.heritageP.map((p) => (
           <p key={p}>{p}</p>
         ))}
         <Link href={href(lang, '/rutas/historica')} className="btn-outline">{c.historicRoute}</Link>
       </Feature>
 
-      <Feature id="tradiciones" photo={PHOTOS.mercadoTequesquicalli} alt={c.craftsAlt} title={c.crafts} reverse>
+      <Feature id="tradiciones" photo={PHOTOS.cesteria} alt={c.craftsAlt} title={c.crafts} reverse>
         {c.craftsP.map((p) => (
           <p key={p}>{p}</p>
         ))}
         <Link href={href(lang, '/rutas/artesanal')} className="btn-outline">{c.craftsRoute}</Link>
       </Feature>
 
-      <Feature id="sabores" photo={PHOTOS.feriaQuesoVino} alt={c.flavorsAlt} title={c.flavors}>
+      <Feature id="sabores" photo={PHOTOS.feriaQuesoTabla} alt={c.flavorsAlt} title={c.flavors}>
         {c.flavorsP.map((p) => (
           <p key={p}>{p}</p>
         ))}
         <Link href={href(lang, '/rutas/vino-y-queso')} className="btn-outline">{c.wineRoute}</Link>
       </Feature>
 
-      <Feature id="alrededores" photo={PHOTOS.penaBernal} alt={c.bernalAlt} title={c.bernal} reverse>
+      <Feature id="alrededores" photo={PHOTOS.penaBernalPueblo} alt={c.bernalAlt} title={c.bernal} reverse>
         {c.bernalP.map((p) => (
           <p key={p}>{p}</p>
         ))}

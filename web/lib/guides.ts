@@ -919,8 +919,8 @@ export const GUIDES: Guide[] = [
           'Los templos son de entrada libre. En el Barrio de la Magdalena, el templo de Santa María Magdalena es donde se celebró la misa de fundación del pueblo, en 1551; su restauración terminó en 2022. En el límite con el Barrio de San Juan quedan las Capillas de Indios, de la época colonial.',
         ],
         places: ['Plaza Miguel Hidalgo', 'Monumento al Centro Geográfico de México', 'Templo de Santa María Magdalena', 'Capillas de Indios'],
-        photo: PHOTOS.temploMagdalena,
-        photoAlt: 'Templo de Santa María Magdalena',
+        photo: PHOTOS.parroquiaAtrio,
+        photoAlt: 'Parroquia de Santa María de la Asunción',
       },
       {
         id: 'arte',

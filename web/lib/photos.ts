@@ -47,7 +47,8 @@ export const PHOTOS = {
   parroquiaNoche: commons('TequisNoche.jpg', 'Parroquia de Tequisquiapan de noche', 'Jjos2018', 'CC BY-SA 4.0'),
   parroquiaTarde: commons('Una_tarde_en_la_Parroquia.JPG', 'Una tarde en la Parroquia', 'Christian Espino Cruz', 'CC BY-SA 4.0'),
   plazaLetras: commons('Tequis_Plaza_I_(31540630618).jpg', 'Tequis Plaza I', 'Carl Campbell', 'CC BY-SA 2.0'),
-  temploMagdalena: commons('TemploSantaMaríaTequis.jpg', 'Templo de Santa María, Tequisquiapan', 'Thelmadatter', 'CC BY-SA 3.0'),
+  // En Commons se llama "Templo de Santa María", pero es la parroquia de la Asunción (cúpula rosa), no la Magdalena.
+  parroquiaAtrio: commons('TemploSantaMaríaTequis.jpg', 'Parroquia de Santa María de la Asunción', 'Thelmadatter', 'CC BY-SA 3.0'),
   quiosco: commons('PlazaKioskTequis.jpg', 'Plaza y quiosco de Tequisquiapan', 'AlejandroLinaresGarcia', 'CC BY-SA 3.0'),
   portalesPlaza: commons('PortalesTequis.jpg', 'Portales de la plaza de Tequisquiapan', 'AlejandroLinaresGarcia', 'CC BY-SA 3.0'),
   calleNinosHeroes: commons('Calle_Niños_Héroes,_Tequisquiapan.jpg', 'Calle Niños Héroes, Tequisquiapan', 'Diego Zamorano Pulido', 'CC BY-SA 4.0'),
@@ -81,6 +82,9 @@ export const PHOTOS = {
   pendulo: commons('Péndulo_de_Tequisquiapan.jpg', 'Péndulo del Centro Geográfico', 'Abril7j99', 'CC BY-SA 4.0', 1280),
   feriaQuesoVino: commons('FeriaQuesoVino01.jpg', 'Feria del Queso y el Vino', 'AlejandroLinaresGarcia', 'CC BY-SA 3.0'),
   vinedosDeCote: commons('De_Cote_-_Casa_Vitivinícola_-_Olivos_y_Viñedos.jpg', 'De Cote, Casa Vitivinícola: olivos y viñedos', 'Ruydiez', 'CC BY-SA 4.0'),
+  cesteria: commons('BasketsTequis.jpg', 'Canastas a la venta en Tequisquiapan', 'AlejandroLinaresGarcia', 'CC BY-SA 3.0'),
+  feriaQuesoTabla: commons('Feria_del_queso.jpg', 'Tabla de quesos en la Feria del Queso y el Vino', 'SusanViajes', 'CC BY-SA 4.0'),
+  penaBernalPueblo: commons('Vista_de_la_Peña_de_Bernal.jpg', 'La Peña de Bernal desde la calle principal', 'Bastian Corelia', 'CC BY-SA 4.0'),
   penaBernal: commons('Peña_de_Bernal_(Querétaro).jpg', 'Peña de Bernal (Querétaro)', 'Juan Carlos Fonseca Mata', 'CC BY-SA 4.0'),
   penaBernalNoche: commons('Peña_de_Bernal,_Querétaro_(33184543251).jpg', 'Peña de Bernal de noche', 'Comisión Mexicana de Filmaciones', 'CC BY-SA 2.0'),
 

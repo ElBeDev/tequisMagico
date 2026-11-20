@@ -885,8 +885,8 @@ export const GUIDES_EN: Guide[] = [
           'Churches are free to enter. In the Barrio de la Magdalena, the church of Santa María Magdalena is where the town’s founding Mass was held, in 1551; its restoration was finished in 2022. On the edge of the Barrio de San Juan are the Capillas de Indios, chapels from the colonial era.',
         ],
         places: ['Plaza Miguel Hidalgo', 'Monumento al Centro Geográfico de México', 'Templo de Santa María Magdalena', 'Capillas de Indios'],
-        photo: PHOTOS.temploMagdalena,
-        photoAlt: 'Church of Santa María Magdalena',
+        photo: PHOTOS.parroquiaAtrio,
+        photoAlt: 'Parish church of Santa María de la Asunción',
       },
       {
         id: 'arte',
