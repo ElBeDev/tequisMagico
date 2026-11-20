@@ -17,10 +17,10 @@ Pedido del dueño del sitio (19 nov 2026), después de la revisión de hoteles: 
 | Taller Artesanal Margarita | c2033f68 | dado de baja (19 nov) | 414 109 0634; sin nada en línea (teléfono y nombre). En prospectos |
 | Taller Nuevo Diseño | 98f7a580 | dado de baja (19 nov) | 414 107 6670; sin nada en línea (teléfono y nombre). En prospectos |
 | Tienda de Artesanías Otomíes | 385bd2c3 | dado de baja (19 nov) | sin teléfono; Independencia 20; sin nada en línea (teléfono y nombre). En prospectos |
-| Mercado Artesanal Telésforo Trejo | 03169b97 | pendiente | mercado público |
-| Mercado Guadalupano Municipal | 20fafbc6 | pendiente | mercado público |
-| Mercado Tequesquicalli | 00741d5f | pendiente | mercado público |
-| Parador Artesanal Luis Donaldo Colosio | 8cf3c98a | pendiente | mercado público |
+| Mercado Artesanal Telésforo Trejo | 03169b97 | hecho (19 nov) | FB de 2021 (fachada e interior) + Commons del interior de dos pisos |
+| Mercado Guadalupano Municipal | 20fafbc6 | hecho (19 nov) | dos fotos de Commons del interior (2011, antes de la remodelación) |
+| Mercado Tequesquicalli | 00741d5f | hecho (19 nov) | cuatro fotos de Commons con su letrero |
+| Parador Artesanal Luis Donaldo Colosio | 8cf3c98a | revisado (19 nov) | FB activo (may 2026) agregado; sus fotos son carteles y de banco: sigue con la genérica |
 
 ## Para decidir (dueño del sitio)
 

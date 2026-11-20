@@ -529,6 +529,7 @@ SQL en `database/databasefix_seo_2026-11-16.sql` (aplicado, con respaldo). El de
 - **Casa del Artesano** (`database/databasefix_casa_del_artesano_2026-11-19.sql`): su Facebook (sin publicar desde 2020) muestra lo que vende: lámparas, cestos, sombreros y muebles de mimbre. Correo y diez fotos reales; sin `content_verified`.
 - **Querencia Media Luna** (`database/databasefix_querencia_media_luna_2026-11-19.sql`): su Facebook, activo en 2026, confirma dirección y teléfono. Taller de canastas de picnic con envíos, nueve fotos reales y `content_verified`. Redirect `querencia-media-luna` → `taller-artesanal-querencia-media-luna`.
 - **Compras: bajas** (`database/databasefix_baja_compras_sin_presencia_2026-11-19.sql`): Artesanías Peques, Taller Artesanal Clarita, Taller Artesanal Margarita, Taller Nuevo Diseño y Tienda de Artesanías Otomíes no tienen nada en línea; se dan de baja y quedan en prospectos.
+- **Mercados** (`database/databasefix_mercados_2026-11-19.sql`): Tequesquicalli, Telésforo Trejo y Guadalupano con fotos de Commons del propio mercado (acreditadas en `web/lib/photos.ts`) y, el Telésforo Trejo, de su página; el Parador Colosio gana su Facebook pero sigue con la genérica.
 - Registro de prospectos sin web o con poca presencia en línea: `docs/negocio/prospectos-presencia-digital.md`.
 - Webs que ese día no respondieron: El Atorón, hotelplazatequis.com (Hotel La Plaza, La Cantina, La Valentina y Las Brasas), hotelstgeorge.mx y pozareal.com.mx (el dominio ya no existe). Quedaron en pendientes.
 

@@ -854,6 +854,24 @@ Fotos de su web propia [rancholosvenados.com](http://rancholosvenados.com), la m
 | `rancho-los-venados-juegos.jpg` | Sala de juegos | [original](http://rancholosvenados.com/assets/images/salon-juegos.jpg) |
 | `rancho-los-venados-jardin-2.jpg` | Jardín | [original](http://rancholosvenados.com/assets/images/jardin-cipreses.jpg) |
 
+## Mercados públicos (19 nov 2026)
+
+Los mercados no son negocios ni tienen web: usan fotos de Wikimedia Commons del propio mercado (acreditadas también en `web/lib/photos.ts`, que alimenta /creditos) y, el Telésforo Trejo, dos de su página de Facebook.
+
+| Mercado | Foto | Autor | Licencia |
+|---|---|---|---|
+| Tequesquicalli | [Tequis009.jpg](https://commons.wikimedia.org/wiki/File:Tequis009.jpg) | Thelmadatter | CC BY-SA 4.0 |
+| Tequesquicalli | [Mercado_Tequesquicalli_Tequisquiapan.jpg](https://commons.wikimedia.org/wiki/File:Mercado_Tequesquicalli_Tequisquiapan.jpg) | A01650705 Aura | CC BY-SA 4.0 |
+| Tequesquicalli | [Mercado_de_Artesanías_Tequisquiapan.jpg](https://commons.wikimedia.org/wiki/File:Mercado_de_Artesan%C3%ADas_Tequisquiapan.jpg) | A01337320Rosa | CC BY-SA 4.0 |
+| Tequesquicalli | [Tequis011.jpg](https://commons.wikimedia.org/wiki/File:Tequis011.jpg) | Thelmadatter | CC BY-SA 4.0 |
+| Telésforo Trejo | [Mercado_de_artesanías_de_Tequisquapan._-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:Mercado_de_artesan%C3%ADas_de_Tequisquapan._-_panoramio.jpg) | ArCaRa | CC BY 3.0 |
+| Telésforo Trejo | `mercado-telesforo-trejo-fachada.jpg` ([Facebook](https://www.facebook.com/photo.php?fbid=184503787425470)) | Página «Mercado Artesanal Telesforo Trejo Uribe» | — |
+| Telésforo Trejo | `mercado-telesforo-trejo-interior.jpg` ([Facebook](https://www.facebook.com/photo.php?fbid=184503777425471)) | Misma página | — |
+| Guadalupano Municipal | [InsideMarketTequis.jpg](https://commons.wikimedia.org/wiki/File:InsideMarketTequis.jpg) | Thelmadatter | CC BY-SA 3.0 |
+| Guadalupano Municipal | [MunicipalMarketTequis.jpg](https://commons.wikimedia.org/wiki/File:MunicipalMarketTequis.jpg) | Thelmadatter | CC BY-SA 3.0 |
+
+El Parador Artesanal Luis Donaldo Colosio sigue con la genérica de artesanías: su Facebook solo tiene carteles y fotos que parecen de banco, y en Commons no hay ninguna suya.
+
 ## Historial anterior
 
 ### Fotos reales de negocios específicos (hasta oct 2026; ya no aplica a Freixenet ni Globos)

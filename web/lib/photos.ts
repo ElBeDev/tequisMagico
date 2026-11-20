@@ -54,6 +54,13 @@ export const PHOTOS = {
   callejonPiojo: commons('Callejón_del_Piojo.jpg', 'Callejón del Piojo', 'Emanuel De Lucio', 'CC BY-SA 4.0'),
   globoValle: commons('Tequisquiapan,_Querétaro_(24461457671).jpg', 'Globo aerostático en Tequisquiapan', 'Comisión Mexicana de Filmaciones', 'CC BY-SA 2.0'),
   mercadoTequesquicalli: commons('Tequis009.jpg', 'Mercado de Artesanías Tequesquicalli', 'Thelmadatter', 'CC BY-SA 4.0'),
+  // Mercados públicos (revisión de compras, 19 nov 2026): fotos de cada mercado que se usan en su ficha.
+  mercadoTequesquicalliFachada: commons('Mercado_Tequesquicalli_Tequisquiapan.jpg', 'Fachada del Mercado Tequesquicalli', 'A01650705 Aura', 'CC BY-SA 4.0'),
+  mercadoTequesquicalliEntrada: commons('Mercado_de_Artesanías_Tequisquiapan.jpg', 'Entrada del Mercado de Artesanías Tequesquicalli', 'A01337320Rosa', 'CC BY-SA 4.0'),
+  mercadoTequesquicalliPasillo: commons('Tequis011.jpg', 'Pasillo del Mercado de Artesanías Tequesquicalli', 'Thelmadatter', 'CC BY-SA 4.0'),
+  mercadoTelesforoTrejo: commons('Mercado_de_artesanías_de_Tequisquapan._-_panoramio.jpg', 'Interior del Mercado Artesanal Telésforo Trejo', 'ArCaRa', 'CC BY 3.0'),
+  mercadoMunicipal: commons('InsideMarketTequis.jpg', 'Interior del Mercado Guadalupano Municipal', 'Thelmadatter', 'CC BY-SA 3.0'),
+  mercadoMunicipalPuestos: commons('MunicipalMarketTequis.jpg', 'Puestos del Mercado Guadalupano Municipal', 'Thelmadatter', 'CC BY-SA 3.0'),
   pendulo: commons('Péndulo_de_Tequisquiapan.jpg', 'Péndulo del Centro Geográfico', 'Abril7j99', 'CC BY-SA 4.0', 1280),
   feriaQuesoVino: commons('FeriaQuesoVino01.jpg', 'Feria del Queso y el Vino', 'AlejandroLinaresGarcia', 'CC BY-SA 3.0'),
   vinedosDeCote: commons('De_Cote_-_Casa_Vitivinícola_-_Olivos_y_Viñedos.jpg', 'De Cote, Casa Vitivinícola: olivos y viñedos', 'Ruydiez', 'CC BY-SA 4.0'),
