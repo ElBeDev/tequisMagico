@@ -297,7 +297,7 @@ export const GUIDES: Guide[] = [
         id: 'posadas',
         title: 'Las posadas',
         paragraphs: [
-          'Del 16 al 23 de diciembre hay [posadas](/evento/posadas-navidenas) en las calles del centro. No aparecen en el programa municipal de 2025: en 2019 las coordinaba un comité ciudadano de voluntarios, y cada noche, a las 19:00, una familia del centro hacía de anfitriona.',
+          'Del 16 al 23 de diciembre hay posadas en las calles del centro. No aparecen en el programa municipal de 2025: en 2019 las coordinaba un comité ciudadano de voluntarios, y cada noche, a las 19:00, una familia del centro hacía de anfitriona.',
           'En 2024 el municipio hizo además una posada del pueblo, con concierto, el 15 de diciembre en el Parque La Pila.',
         ],
       },

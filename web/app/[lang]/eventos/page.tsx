@@ -15,12 +15,12 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/eventos'>)
   return lang === 'en'
     ? {
         title: 'Events in Tequisquiapan this weekend',
-        description: 'What’s on in Tequisquiapan this weekend, plus the calendar of festivals and fairs: the Christmas Village, the Posadas, New Year’s Eve in the square, the Cheese and Wine Fair and more.',
+        description: 'What’s on in Tequisquiapan this weekend, plus the calendar of festivals and fairs: the Christmas Village, New Year’s Eve in the square, the Cheese and Wine Fair, Day of the Dead and more.',
         alternates: alternates(lang, '/eventos'),
       }
     : {
         title: 'Eventos en Tequisquiapan este fin de semana',
-        description: 'Qué hay este fin de semana en Tequisquiapan y el calendario de fiestas y ferias: Villa Navideña, Posadas, Año Nuevo en la Plaza, Feria del Queso y Vino y más.',
+        description: 'Qué hay este fin de semana en Tequisquiapan y el calendario de fiestas y ferias: Villa Navideña, Año Nuevo en la Plaza, Feria del Queso y Vino, Día de Muertos y más.',
         alternates: alternates(lang, '/eventos'),
       };
 }
@@ -42,8 +42,8 @@ export default async function EventosPage({ params }: PageProps<'/[lang]/eventos
     <>
       <PageIntro title={en ? 'Festivals and events in Tequis' : 'Fiestas y eventos en Tequis'}>
         {en
-          ? 'From the National Cheese and Wine Fair to the Posadas: the dates of what happens in town.'
-          : 'De la Feria Nacional del Queso y Vino a las Posadas: las fechas de lo que pasa en el pueblo.'}
+          ? 'From the Cheese and Wine Fair to the Christmas Village: the dates of what happens in town.'
+          : 'De la Feria del Queso y Vino a la Villa Navideña: las fechas de lo que pasa en el pueblo.'}
       </PageIntro>
       <div className="frame">
         <EventGroup

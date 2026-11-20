@@ -888,6 +888,48 @@ Los mercados no son negocios ni tienen web: usan fotos de Wikimedia Commons del 
 
 El Parador Artesanal Luis Donaldo Colosio sigue con la genérica de artesanías: su Facebook solo tiene carteles y fotos que parecen de banco, y en Commons no hay ninguna suya.
 
+## Eventos (19 nov 2026)
+
+Casi todos los eventos los organiza el Municipio, así que sus fotos salen de su Facebook oficial ([facebook.com/tequismpio](https://www.facebook.com/tequismpio)) o de tequis.travel, el sitio de Turismo municipal. Están en `/srv/tequis/uploads/eventos/`. Solo fotos del propio evento: los carteles y las fotos de banco no se usan.
+
+| Evento | Archivo | Origen | Fecha |
+|---|---|---|---|
+| Feria del Queso y Vino | `evento-feria-queso-vino-quesos.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1398658478966189) | 20 may 2026 |
+| Feria del Queso y Vino | `evento-feria-queso-vino-parroquia.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1099207502244623) | 23 may 2025, inauguración |
+| Feria del Queso y Vino | `evento-feria-queso-vino-cata.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1105478868284153) | 31 may 2025 |
+| Feria del Queso y Vino | `evento-feria-queso-vino-noche.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1100218092143564) | 24 may 2025 |
+| Feria del Queso y Vino | `evento-feria-queso-vino-fuegos.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1099207378911302) | 23 may 2025 |
+| Feria del Queso y Vino | `evento-feria-queso-vino-vinos.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1398658412299529) | 20 may 2026 |
+| Día de Muertos (Tejedores de Luz) | `evento-tejedores-de-luz-catrinas.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1230373605794678) | 30 oct 2025 |
+| Día de Muertos (Tejedores de Luz) | `evento-tejedores-de-luz-papel-picado.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1230373579128014) | 30 oct 2025 |
+| Día de Muertos (Tejedores de Luz) | `evento-tejedores-de-luz-parroquia.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1230373559128016) | 30 oct 2025 |
+| Día de Muertos (Tejedores de Luz) | `evento-tejedores-de-luz-catrina.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1230373215794717) | 30 oct 2025 |
+| Día de Muertos (Tejedores de Luz) | `evento-tejedores-de-luz-altar.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1230372895794749) | 30 oct 2025 |
+| Día de Muertos (Tejedores de Luz) | `evento-tejedores-de-luz-alebrije.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1230372839128088) | 30 oct 2025 |
+| Villa Navideña | `evento-villa-navidena-carrusel.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1282230813942290) | 31 dic 2025 |
+| Villa Navideña | `evento-villa-navidena-arbol.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1282230817275623) | 31 dic 2025 |
+| Villa Navideña | `evento-villa-navidena-casitas.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1282230830608955) | 31 dic 2025 |
+| Villa Navideña | `evento-villa-navidena-puestos.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1282230820608956) | 31 dic 2025 |
+| Villa Navideña | `evento-villa-navidena-atardecer.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1282230810608957) | 31 dic 2025 |
+| Enamórate en Tequisquiapan | `evento-enamorate-corazon.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1317154280449943) | 12 feb 2026 |
+| Enamórate en Tequisquiapan | `evento-enamorate-feria.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1317154273783277) | 12 feb 2026 |
+| Enamórate en Tequisquiapan | `evento-enamorate-plaza.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1317154177116620) | 12 feb 2026 |
+| La Fiesta del Pueblo | `evento-fiesta-del-pueblo-noche.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1165431845622188) | 16 ago 2025 |
+| La Fiesta del Pueblo | `evento-fiesta-del-pueblo-rueda.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1165431872288852) | 16 ago 2025 |
+| La Fiesta del Pueblo | `evento-fiesta-del-pueblo-parroquia.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1165388822293157) | 16 ago 2025 |
+| La Fiesta del Pueblo | `evento-fiesta-del-pueblo-kiosco.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1165553872276652) | 16 ago 2025 |
+| Fiesta de la Santa Cruz | `evento-santa-cruz-castillo.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1086761773489196) | 5 may 2025, Barrio de San Juan |
+| Fiesta de la Santa Cruz | `evento-santa-cruz-castillo-2.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1086761746822532) | 5 may 2025 |
+| Fiestas Patrias | `evento-fiestas-patrias-fuegos.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1190603719771667) | 16 sep 2025 |
+| Fiestas Patrias | `evento-fiestas-patrias-parroquia.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1190603723105000) | 16 sep 2025 |
+| Fiestas Patrias | `evento-fiestas-patrias-antorcha.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1190603729771666) | 16 sep 2025 |
+| Fiestas Patrias | `evento-fiestas-patrias-papel-picado.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1189859236512782) | 15 sep 2025 |
+| Fiestas Patrias | `evento-fiestas-patrias-pabellon.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1189859209846118) | 15 sep 2025 |
+| Fiestas Patrias | `evento-fiestas-patrias-banderas.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1189859193179453) | 15 sep 2025 |
+| Fiestas Patrias | `evento-fiestas-patrias-banderines.jpg` | [Facebook del Municipio](https://www.facebook.com/photo/?fbid=1189859263179446) | 15 sep 2025 |
+| Fiesta de Santa María de la Asunción | `evento-asuncion-procesion.jpg` | [tequis.travel](https://tequis.travel/wp-json/wp/v2/media/2220) (procesión de la fiesta patronal) | nov 2023 |
+| Año Nuevo en la Plaza | `evento-ano-nuevo-plaza.jpg` | [tequis.travel](https://tequis.travel/wp-json/wp/v2/media/2116) (plaza con el árbol en Año Nuevo) | nov 2023 |
+
 ## Historial anterior
 
 ### Fotos reales de negocios específicos (hasta oct 2026; ya no aplica a Freixenet ni Globos)

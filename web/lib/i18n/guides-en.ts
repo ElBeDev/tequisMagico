@@ -263,7 +263,7 @@ export const GUIDES_EN: Guide[] = [
         id: 'posadas',
         title: 'Posadas',
         paragraphs: [
-          'From December 16 to 23 there are Christmas [posadas](/en/event/posadas-navidenas) in the streets of the center. They were not in the 2025 municipal program: in 2019 a volunteer citizens’ committee coordinated them, and each night at 7 p.m. a family in the center played host.',
+          'From December 16 to 23 there are Christmas posadas in the streets of the center. They were not in the 2025 municipal program: in 2019 a volunteer citizens’ committee coordinated them, and each night at 7 p.m. a family in the center played host.',
           'In 2024 the municipality also held a town posada, with a concert, on December 15 at Parque La Pila.',
         ],
       },

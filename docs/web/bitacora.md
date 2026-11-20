@@ -533,6 +533,7 @@ SQL en `database/databasefix_seo_2026-11-16.sql` (aplicado, con respaldo). El de
 - **Parador Artesanal Luis Donaldo Colosio** dado de baja (`database/databasefix_baja_parador_colosio_2026-11-19.sql`): sin ninguna foto real; sigue en prospectos. La página de mercados ya no lo menciona (`web/lib/tipos.ts`).
 - **Hecho en Babu** (`database/databasefix_hecho_en_babu_2026-11-19.sql`): tiene web propia (con restos de plantilla) y Facebook activo; arte en vidrio reciclado, cursos y "catas de vidrio", nueve fotos de su web y `content_verified`.
 - **Turísticos sin foto propia dados de baja** (`database/databasefix_baja_turisticos_sin_foto_2026-11-19.sql`): Parque La Pila, Presa Centenario, Museo ¡México me encanta! y Centro Cultural Gloria Michaus Fernández, a petición del dueño del sitio. Se quitan de las listas `places` de las guías (los textos los siguen mencionando) y el redirect `la-pila`.
+- **Eventos** (`database/databasefix_eventos_2026-11-19.sql`, seguimiento en `docs/datos/eventos-revision-2026-11.md`): nueve eventos cambian la foto genérica de la parroquia o la plaza por fotos del propio evento, del Facebook oficial del Municipio (organizador de casi todos) o de tequis.travel, en `/srv/tequis/uploads/eventos/`. Se dan de baja los ocho sin ninguna foto real: Fundación, Noches de Leyendas, Estrellas y Raíces, Posadas, Festival del Artesano, Espíritus de Primavera, Semana Santa y Vendimias. La guía de Navidad ya no enlaza a las posadas y la página de eventos ya no las nombra.
 - Registro de prospectos sin web o con poca presencia en línea: `docs/negocio/prospectos-presencia-digital.md`.
 - Webs que ese día no respondieron: El Atorón, hotelplazatequis.com (Hotel La Plaza, La Cantina, La Valentina y Las Brasas), hotelstgeorge.mx y pozareal.com.mx (el dominio ya no existe). Quedaron en pendientes.
 
@@ -554,7 +555,6 @@ SQL en `database/databasefix_seo_2026-11-16.sql` (aplicado, con respaldo). El de
 | Borrar los restos del scaffold y de Vercel en la raíz (ver `CLAUDE.md`) | Código |
 | Verificar direcciones, horarios, teléfonos y coordenadas de los 28 lugares sin confirmar. Varios pines del centro están amontonados porque tienen coordenadas aproximadas | Llamar o visitar |
 | Pedir permiso escrito para las 25 fotos de K'puchinos, Viñedos Azteca, Sala Vivé, Vuela en Globo, Cava Bocanegra, Finca VAI y De Cote, que la web ya publica | Tú |
-| Confirmar la fecha de la "Fiesta de la Fundación" en la base (las fuentes dicen 24 jun, 24 jul o 25 jul) | Datos |
 | Revisión legal del aviso de privacidad y los términos | Abogado |
 | Probar la app en un iPhone o simulador con iOS 18 antes de publicarla, incluida la ficha de un lugar: en esa versión solo se comprobó compilando | Tú / Código |
 | Rehacer `web-admin/.env.local` para correr el panel en local: sigue apuntando a Neon (ver [`../panel/panel-admin.md`](../panel/panel-admin.md)) | Tú |
@@ -563,6 +563,6 @@ SQL en `database/databasefix_seo_2026-11-16.sql` (aplicado, con respaldo). El de
 | Dar de alta otros lugares reales de la investigación, si se confirman (Balneario La Vega, Quesos Quiroz, Granja Lavyn; lista en `docs/datos/investigacion-guias-2026-11.md`) | Tú en el panel |
 | Traducir en `web/lib/i18n/data-en.ts` cada lugar o evento nuevo (si no, sale en español en `/en`) | Código |
 | Dar de alta actividades y patrimonio (~19 confirmados: Centro Geográfico, Templo de la Magdalena, Granja Lavyn, Museo ¡México me encanta!, temazcal, minas de ópalo, cabalgatas…) con `docs/datos/investigacion-actividades-patrimonio-2026-11.md`. Las guías ya los nombran: 14 nombres de guías no salen como ficha hasta que existan | Código |
-| Eventos de `docs/datos/investigacion-agenda-2026-11.md`: Desfile Navideño (18 dic), organizador de Estrellas y Raíces y la hora del Año Nuevo en la Plaza (está guardada en UTC) | Código |
+| Eventos de `docs/datos/investigacion-agenda-2026-11.md`: Desfile Navideño (18 dic) y la hora del Año Nuevo en la Plaza (está guardada en UTC). Un evento nuevo solo con fotos reales del evento | Código |
 | Pedir permiso escrito para las fotos de webs de negocios: ahora son 43 lugares con foto propia | Tú |
 
