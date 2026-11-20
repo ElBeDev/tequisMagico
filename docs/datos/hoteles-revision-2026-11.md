@@ -32,7 +32,7 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Casa Geranios | e5d5a3dc | hecho (19 nov) | FB oficial (teléfono y calle iguales), sin publicar desde mar 2023; sin verificar. 5 fotos |
 | Chalets Media Luna | 561f2a98 | hecho (19 nov) | FB oficial (dirección y teléfono iguales); web caída; sin publicar desde jul 2024. 9 fotos. Sin verificar |
 | Elohim | 88604a35 | hecho (19 nov) | Renombrado a Hotel Elohim (redirect). FB oficial (dirección y 2.º teléfono iguales), sin publicar desde 2022; sin verificar. 9 fotos |
-| Hostal Pahpaqui | 215572ec | hecho (19 nov) | Renombrado a Casa Pahpaqui (redirect). FB oficial sin publicar desde may 2020: ¿sigue abierto? Sin verificar. 8 fotos |
+| Hostal Pahpaqui | 215572ec | hecho (19 nov) | Renombrado a Casa Pahpaqui (redirect). FB oficial sin publicar desde may 2020: ¿sigue abierto? Sin verificar. 8 fotos. **Dado de baja el 19 nov** (`databasefix_sin_confirmar_2026-11-19.sql`), igual que Hotel Boutique M&F y Hotel Villa 12: no se pudo confirmar que sigan operando |
 | Hotel Boutique Bello Atardecer | cb296b5a | hecho (19 nov) | Web propia nueva (hotelbelloatardecer.com) + FB activo. 9 fotos de su web. Verificado |
 | Hotel Boutique Casa Grande | 582272a9 | hecho (19 nov) | FB activo (may 2026), calle y teléfono iguales. 6 fotos de 2018 (las demás con logo). Verificado |
 | Hotel Bugambilias Rooms | 875c0753 | hecho (19 nov) | FB activo (abr 2026), dirección igual. 9 fotos. Verificado |
