@@ -1,0 +1,121 @@
+# Fase 1 de monetización: avance
+
+Bitácora de la fase 1 del [plan de monetización](plan-monetizacion-hoteles.md): qué se hizo, cómo se hizo, qué falta y en qué orden. **Se actualiza al terminar cada paso.** Las redes de afiliados están en [`afiliados/`](afiliados/README.md).
+
+Empezó el 28 nov 2026. Meta: tenerla en línea antes de la temporada de la Villa Navideña (abre el 13 dic 2026).
+
+## Estado
+
+| Paso | Estado | Dónde |
+|---|---|---|
+| Migración de la base (`ref_code`, `cta_override`, `place_booking_links`, `click_events`) | ✅ Escrita y probada en local · ⬜ Falta correrla en el VPS | `database/databasemigration_monetizacion_2026-11-28.sql` |
+| `/go/` en el panel: redirige y registra clics; registra vistas y tel/mailto por POST | ✅ Escrito y probado en local · ⬜ Falta desplegar | `web-admin/app/go/[id]/[channel]/route.ts`, `web-admin/lib/go.ts` |
+| API: cada lugar trae `ref_code`, `cta_override` y `booking_links` | ✅ En local · ⬜ Falta desplegar | `web-admin/app/api/places/route.ts` |
+| Panel: editor de plataformas por lugar (y canal forzado) | ✅ En local · ⬜ Falta desplegar | `web-admin/app/admin/places/BookingLinksEditor.tsx`, `web-admin/app/api/places/[id]/booking-links/route.ts` |
+| Panel: página "Clics y vistas" | ✅ En local · ⬜ Falta desplegar | `web-admin/app/admin/clics/page.tsx` |
+| Caddy: `tequismagico.com/go/*` → panel | ✅ En el repo (`handle /go/*` → 127.0.0.1:3100; el resto en su propio `handle`) · ⬜ Falta aplicarlo en el VPS | `deploy/Caddyfile` |
+| Web: todos los botones de salida de las fichas pasan por `/go/` | ✅ En local · ⬜ Falta desplegar | `web/app/[lang]/lugar/[slug]/page.tsx`, `web/lib/go.ts`, `web/components/Track.tsx` |
+| Web: bloque "Reserva tu estancia" en hospedaje, con aviso de afiliado y barra fija en celular | ✅ En local | lo mismo |
+| Web: vistas de ficha (`sendBeacon`) | ✅ En local | `web/components/Track.tsx` |
+| Web: "¿Es tu negocio?" en todas las fichas | ✅ En local | ficha |
+| Web: `Disallow: /go/` en `robots.ts` | ✅ En local | `web/app/robots.ts` |
+| Guía de Navidad: sección "Dónde dormir" con 9 hoteles del centro y botón de reserva | ✅ En local (ES y EN) | `web/lib/guides.ts`, `web/lib/i18n/guides-en.ts` |
+| Revisión de plataformas de los 58 alojamientos | ✅ Investigada · ✅ Comprobada en Booking (28 activas, 12 ya no existen, 2 con otro nombre) · ✅ SQL de carga probado en local (29 Booking + 2 Airbnb) · ✅ Visto bueno del dueño (28 nov) · ⬜ Carga en el VPS | [`../datos/hospedaje-plataformas-2026-11.md`](../datos/hospedaje-plataformas-2026-11.md) |
+| Aviso de privacidad: sección de afiliados | ⬜ Al aprobarse Booking (texto listo en [`afiliados/cj.md`](afiliados/cj.md)) | `web/app/[lang]/privacidad/page.tsx` |
+| Plantilla de afiliado de Booking en el panel (`AFFILIATE_BOOKING`) | ⬜ Al aprobarse Booking | `/etc/tequis/` en el VPS |
+| App iOS | Fase 2 | |
+
+## Cómo quedó armado
+
+### `/go/`
+
+- **URL:** `https://tequismagico.com/go/<place_id>/<canal>?src=<página>&lang=es|en`. Caddy la manda al panel, que es el único que lee la base.
+- **GET** registra el clic (si no es un bot conocido) y redirige con un 302:
+  - **Plataformas** (`booking`, `airbnb`…): a la URL guardada en `place_booking_links`. Si existe la variable `AFFILIATE_<PLATAFORMA>` en el panel, la envuelve en el enlace de afiliado con el SID `<ref>_<src>_<lang>`, por ejemplo `H012_guia-navidad_es`.
+  - **WhatsApp:** `wa.me` con el mensaje ya escrito y el código del lugar: "¡Hola! Los vi en Tequis Mágico y quisiera información. (Ref: TM-H012)".
+  - **Web propia, Maps, Facebook e Instagram:** su URL.
+  - **Si el dato no existe** (cambió en el panel y la web aún no se entera), va a la portada y no registra nada.
+- **POST** solo registra: la vista de la ficha (`/go/<id>/view`) y los enlaces que no se pueden redirigir (`phone`, `email`, `owner`).
+- **Qué se guarda en `click_events`:** lugar, tipo (`click` o `view`), canal, página de origen, idioma, web o app, y fecha. **Sin cookies, sin IP y sin datos personales.**
+- **Encabezados:** `Cache-Control: no-store`, `X-Robots-Tag: noindex` y `Referrer-Policy: strict-origin-when-cross-origin`. La web **nunca** pone `rel="noreferrer"` en estos enlaces, porque CJ reporta los clics sin origen ([`afiliados/booking.md`](afiliados/booking.md)).
+
+### Qué botón sale (`web/lib/go.ts`, `bookingCtas`)
+
+1. Canal forzado (`cta_override`), si hay acuerdo con el negocio.
+2. Plataformas con afiliado ("Ver precios en Booking.com").
+3. Plataformas sin afiliado ("Ver en Airbnb").
+4. WhatsApp, web propia, teléfono.
+
+Mientras Booking no apruebe, la plantilla de afiliado no existe y Booking cuenta como "sin afiliado". El botón queda "Ver en Booking.com", sin aviso de afiliado y con `rel="nofollow noopener"`. Al poner la variable en el panel, en 5 minutos todo cambia solo a "Ver precios en Booking.com", con aviso y `rel="sponsored"`.
+
+### Códigos de lugar
+
+`TM-` + letra de categoría + número: H hospedaje, G gastronomía, E experiencias, T turístico, C compras. Los existentes se numeraron por orden alfabético; un lugar nuevo recibe el siguiente número de su categoría (trigger `places_ref_code`). **Un código nunca cambia**: ya puede estar en un mensaje de WhatsApp de un cliente.
+
+## Pruebas en local (28 nov 2026)
+
+Contra una copia de los 172 lugares en una base local (`tequis_monet_prueba`), con el panel en el puerto 3100 y la web en el 3200:
+
+- **Migración:** corre dos veces sin errores. Códigos `TM-H001` a `TM-H058`, etc., sin repetidos. Un lugar nuevo recibe `TM-H059`.
+- **`/go/`:**
+  - Booking redirige con la plantilla de prueba y el SID `H012_tipo-con-alberca_es`.
+  - WhatsApp sale con el mensaje y el código.
+  - Un canal que no existe, o un lugar sin web, manda a la portada.
+  - Un bot (Googlebot) no se registra.
+  - El POST de vista y el de teléfono devuelven 204 y se registran.
+- **Editor de plataformas:**
+  - Sin sesión: 401.
+  - Una URL de otra plataforma se rechaza.
+  - Una URL con parámetros se guarda limpia.
+- **Ficha de La Granja:**
+  - El bloque de reservar sale arriba de los datos de contacto.
+  - Los enlaces llevan los `rel` correctos y ninguno lleva `noreferrer`.
+  - En celular (390 px) no ensancha la página y la barra fija queda abajo.
+- **Guía de Navidad:** cada hotel lleva su botón, medido como `guia:navidad`.
+- **Build de producción del panel** (`next build`): pasa. La web pasa `tsc` y `eslint` en los archivos tocados.
+- **SQL de carga de plataformas:** corre en la base local (28 Booking + 2 Airbnb) y se puede repetir.
+
+## Lo que sigue, en orden
+
+1. ✅ Comprobar las URLs de Booking en el Chrome del dueño (28 nov 2026, anotado en [`../datos/hospedaje-plataformas-2026-11.md`](../datos/hospedaje-plataformas-2026-11.md#comprobación-en-booking)).
+2. ✅ SQL de carga: `database/databaseseed_plataformas_2026-11.sql` (29 Booking + 2 Airbnb), probado en local.
+3. ✅ Visto bueno del dueño para cargar y desplegar (28 nov 2026). St. George se carga (en Booking ya es "Hotel Omenia", misma ficha en Expedia). Villa Florencia no, hasta que contesten. Los Airbnb de confianza media quedan sin cargar.
+4. **Desplegar, con el sí del dueño**, en este orden (el API nuevo lee tablas que la migración crea). Comandos:
+   ```
+   # 1. respaldo
+   ssh root@72.60.173.175 "sudo -u tequis pg_dump -Fc -d tequis -f /srv/tequis/backups/db-antes-monetizacion.dump"
+   # 2 y 3. migración y carga
+   ssh root@72.60.173.175 "sudo -u tequis psql -d tequis -v ON_ERROR_STOP=1" < database/databasemigration_monetizacion_2026-11-28.sql
+   ssh root@72.60.173.175 "sudo -u tequis psql -d tequis -v ON_ERROR_STOP=1" < database/databaseseed_plataformas_2026-11.sql
+   # 4. panel
+   deploy/deploy.sh panel
+   # 5. Caddy: subir deploy/Caddyfile a /etc/caddy/Caddyfile, validar y recargar
+   # 6. web
+   deploy/deploy.sh web
+   ```
+   Los pasos, en palabras:
+   1. Respaldo de la base.
+   2. Migración en el VPS.
+   3. Carga de plataformas.
+   4. `deploy/deploy.sh panel`.
+   5. Caddy con la regla de `/go/`.
+   6. `deploy/deploy.sh web`.
+5. **Probar en producción:** un clic de cada canal, verlo en "Clics y vistas", y revisar que `curl -sI https://tequismagico.com/go/...` responda 302.
+6. **Cuando Booking apruebe:**
+   1. Sacar la plantilla de enlace profundo de `booking.cj.com`.
+   2. Ponerla como `AFFILIATE_BOOKING` en `/etc/tequis/` y reiniciar el panel.
+   3. Publicar la sección de afiliados del aviso de privacidad.
+   4. Revisar que el aviso de afiliado salga en las fichas.
+
+## Lo que se encontró en el camino
+
+- **Booking solo paga si la persona reserva en la misma sesión** del navegador. Por eso el botón lleva directo a la página del hotel, y el selector de fechas (fase 2) sube de prioridad.
+- **CJ reporta los clics que llegan sin página de origen.** En la web no pasa, pero en la app sí (Safari abierto desde la app no manda origen): hay que resolverlo antes de poner enlaces de afiliado en la app.
+- **Datos de la base por revisar**, salidos de la revisión de plataformas:
+  - Neptuno y Casa Jasave en la misma dirección.
+  - Posible cambio de nombre de Villa Florencia y de San Carlos.
+  - Hotel Sauces y Sol y Fiesta con un operador nuevo ("OHMS").
+  - Villas Tequisquiapan posiblemente cerrado hasta enero de 2026.
+- **12 alojamientos ya no existen en Booking**, entre ellos dos del centro que recomienda la guía de Navidad (Matian y Suites Poza Real): en la guía salen con su WhatsApp o su web, que siguen bien.
+- **St. George Spa & Temazcal parece llamarse ahora "Hotel Omenia"** (misma dirección en Booking).
+- **Al menos 8 alojamientos de Booking no están en el panel** (lista en la tabla de plataformas): candidatos para dar de alta.

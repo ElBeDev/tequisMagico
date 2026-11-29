@@ -15,12 +15,20 @@
 
 tequismagico.com {
 	import comun
+	# /go/: los botones de salida de las fichas (Booking, WhatsApp, web…). Los atiende el panel, que es
+	# el único que lee la base: registra el clic y redirige. Sin handle_path: el panel espera /go/ en la
+	# ruta. Ver docs/negocio/fase1-monetizacion-avance.md.
+	handle /go/* {
+		reverse_proxy 127.0.0.1:3100
+	}
 	# web/proxy.ts hace rewrite con request.nextUrl: con X-Forwarded-Proto https lo arma como
 	# https://localhost:3000/... y Next intenta proxy TLS a su propio puerto (500 en todo).
 	# localhost y no 127.0.0.1: el servicio arranca con -H localhost (ver tequis-web.service), que
 	# en este servidor escucha en ::1; Caddy prueba las dos direcciones de localhost.
-	reverse_proxy localhost:3000 {
-		header_up X-Forwarded-Proto http
+	handle {
+		reverse_proxy localhost:3000 {
+			header_up X-Forwarded-Proto http
+		}
 	}
 }
 

@@ -3,6 +3,7 @@
 import { useEffect, useState, use } from 'react';
 import Link from 'next/link';
 import { PlaceForm, type PlaceFormValues } from '../../PlaceForm';
+import { BookingLinksEditor } from '../../BookingLinksEditor';
 
 export default function EditPlacePage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
@@ -63,6 +64,7 @@ export default function EditPlacePage({ params }: { params: Promise<{ id: string
         {error && <p className="text-red-600">{error}</p>}
         {!initial && !error && <p className="text-gray-600">Cargando...</p>}
         {initial && <PlaceForm initial={initial} />}
+        {initial && <BookingLinksEditor placeId={id} />}
       </div>
     </div>
   );

@@ -54,6 +54,13 @@ export type Place = {
   isVerified: boolean;
   contentVerified: boolean;
   updatedAt: string;
+  /** Código corto del lugar ("TM-H023"): va en el mensaje de WhatsApp para que el negocio sepa
+   *  que el cliente llegó por nosotros. */
+  refCode: string | null;
+  /** Plataformas de reserva donde está el lugar; `affiliate` = ya tenemos afiliado ahí. */
+  bookingLinks: { platform: string; affiliate: boolean }[];
+  /** Canal principal forzado por acuerdo con el negocio (null = automático). */
+  ctaOverride: string | null;
 };
 
 export type TequisEvent = {
@@ -377,6 +384,9 @@ export async function getPlaces(lang: Lang = 'es'): Promise<Place[]> {
       isVerified: !!p.is_verified,
       contentVerified: !!p.content_verified,
       updatedAt: p.updated_at,
+      refCode: p.ref_code ?? null,
+      bookingLinks: Array.isArray(p.booking_links) ? p.booking_links : [],
+      ctaOverride: p.cta_override ?? null,
     }));
   // Slugs asignados en orden de creación estable (id) para que no cambien si cambia el rating.
   assignSlugs([...places].sort((a, b) => a.id.localeCompare(b.id)), (p) => p.name);

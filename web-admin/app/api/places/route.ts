@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { pool } from '@/lib/db';
 import { validatePlaceFields } from '@/lib/validation';
+import { hasAffiliate, type Platform } from '@/lib/go';
 
 
 export const dynamic = 'force-dynamic';
@@ -14,7 +15,12 @@ export async function GET(request: Request) {
   const limit = searchParams.get('limit') || '1000';
   
   try {
-    let query = 'SELECT * FROM places WHERE is_active = true';
+    // booking_links: en qué plataformas está el lugar (sin la URL: la web y la app mandan a
+    // /go/<id>/<plataforma>, que la resuelve). `affiliate` dice si ya tenemos afiliado ahí, para
+    // elegir el botón principal y poner el aviso de afiliado.
+    let query = `SELECT places.*,
+      COALESCE((SELECT json_agg(b.platform ORDER BY b.platform) FROM place_booking_links b WHERE b.place_id = places.id), '[]') AS booking_platforms
+      FROM places WHERE is_active = true`;
     const params: any[] = [];
     let paramCount = 1;
     
@@ -33,11 +39,15 @@ export async function GET(request: Request) {
     params.push(parseInt(limit));
     
     const result = await pool.query(query, params);
+    const places = result.rows.map(({ booking_platforms, ...place }) => ({
+      ...place,
+      booking_links: (booking_platforms as Platform[]).map((platform) => ({ platform, affiliate: hasAffiliate(platform) })),
+    }));
     
     return NextResponse.json({
       success: true,
       count: result.rowCount,
-      places: result.rows
+      places
     }, {
       headers: {
         'Cache-Control': 'no-store, must-revalidate',

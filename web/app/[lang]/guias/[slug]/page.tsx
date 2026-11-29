@@ -9,6 +9,7 @@ import { PageHero } from '@/components/PageHero';
 import { ArchPhoto } from '@/components/Frame';
 import { JsonLd, PlaceRow } from '@/components/Cards';
 import GuideText from '@/components/GuideText';
+import { bookingCtas, relFor } from '@/lib/go';
 
 export const revalidate = 300;
 
@@ -24,10 +25,10 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/guias/[slu
   const guide = getGuide(p.slug, lang);
   if (!guide) return {};
   return {
-    title: guide.title,
+    title: guide.metaTitle ?? guide.title,
     description: guide.description,
     alternates: alternates(lang, `/guias/${p.slug}`),
-    openGraph: { title: guide.title, description: guide.description, type: 'article', images: [guide.photo.src] },
+    openGraph: { title: guide.metaTitle ?? guide.title, description: guide.description, type: 'article', images: [guide.photo.src] },
   };
 }
 
@@ -106,9 +107,16 @@ export default async function GuidePage({ params }: PageProps<'/[lang]/guias/[sl
               )}
               {rows.length > 0 && (
                 <ul data-reveal="up" className="mt-8 max-w-[640px]">
-                  {rows.map((p) => (
-                    <PlaceRow key={p.id} place={toSummary(p)} lang={lang} />
-                  ))}
+                  {rows.map((p) => {
+                    // Hospedaje: botón de reserva medido como `guia:<slug>` (plan de monetización).
+                    const cta = p.category === 'hospedaje' ? bookingCtas(p, `guia:${guide.slug}`, lang).primary : null;
+                    const action = cta && !cta.beacon ? (
+                      <a href={cta.href} target="_blank" rel={relFor(cta)} className="meta underline decoration-1 underline-offset-4 hover:decoration-2">
+                        {cta.label}
+                      </a>
+                    ) : undefined;
+                    return <PlaceRow key={p.id} place={toSummary(p)} lang={lang} action={action} />;
+                  })}
                 </ul>
               )}
             </div>

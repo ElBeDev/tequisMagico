@@ -3,10 +3,15 @@ import { categoryInfo, eventKey, eventStatus, formatDateRange, placeKey, priceIn
 import { dict } from '@/lib/dict';
 import { href, type Lang } from '@/lib/i18n';
 import SaveButton from './SaveButton';
+import LcpImage from './LcpImage';
 import { GRID_SIZES, photoAttrs } from '@/lib/images';
 
-/** Foto del lugar/evento o, si no hay, un bloque liso con el nombre de su categoría. */
-export function Photo({ src, alt, label, sizes = GRID_SIZES, className = '' }: { src: string | null; alt: string; label?: string; sizes?: string; className?: string }) {
+/**
+ * Foto del lugar/evento o, si no hay, un bloque liso con el nombre de su categoría.
+ * `priority` es para la foto principal de una página (la que Google mide como LCP): se pide de inmediato
+ * y con prioridad alta (ver LcpImage). Todas las demás se quedan con carga diferida.
+ */
+export function Photo({ src, alt, label, sizes = GRID_SIZES, className = '', priority = false }: { src: string | null; alt: string; label?: string; sizes?: string; className?: string; priority?: boolean }) {
   if (!src) {
     return (
       <div className={`flex items-end bg-stone p-4 font-display text-lead text-white ${className}`} aria-hidden>
@@ -14,6 +19,7 @@ export function Photo({ src, alt, label, sizes = GRID_SIZES, className = '' }: {
       </div>
     );
   }
+  if (priority) return <LcpImage {...photoAttrs(src, sizes)} alt={alt} className={`object-cover ${className}`} />;
   // eslint-disable-next-line @next/next/no-img-element
   return <img {...photoAttrs(src, sizes)} alt={alt} loading="lazy" className={`object-cover ${className}`} />;
 }
@@ -58,7 +64,9 @@ export function PlaceCard({ place, lang, variant = 'plain', reveal = true }: { p
 }
 
 /** Renglón de índice (guías): miniatura en arco, nombre en Gilda, tipo y precio, y el corazón. */
-export function PlaceRow({ place, lang }: { place: PlaceSummary; lang: Lang }) {
+/** `action`: un enlace extra debajo del renglón (p. ej. "Ver precios en Booking" en las guías). Va
+ *  fuera del <Link> porque un enlace no puede ir dentro de otro. */
+export function PlaceRow({ place, lang, action }: { place: PlaceSummary; lang: Lang; action?: React.ReactNode }) {
   const price = priceInfo(lang, place.priceRange);
   return (
     <li className="relative">
@@ -72,7 +80,8 @@ export function PlaceRow({ place, lang }: { place: PlaceSummary; lang: Lang }) {
           </span>
         </span>
       </Link>
-      <SaveButton id={placeKey(place.id)} name={place.name} lang={lang} className="absolute right-0 top-1/2 -translate-y-1/2" />
+      <SaveButton id={placeKey(place.id)} name={place.name} lang={lang} className={`absolute right-0 ${action ? 'top-12 -translate-y-1/2' : 'top-1/2 -translate-y-1/2'}`} />
+      {action && <div className="-mt-2 pb-4 pl-[84px]">{action}</div>}
     </li>
   );
 }

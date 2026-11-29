@@ -9,10 +9,22 @@ Todo lo del proyecto en un solo lugar. Empieza por "El proyecto hoy" y luego ve 
 | [`web/plan-sitio-web.md`](web/plan-sitio-web.md) | El sitio público `tequismagico.com` (`web/`): páginas, contenido, datos, animaciones, diseño, dónde está cada cosa en el código, despliegue y dominio |
 | [`web/bitacora.md`](web/bitacora.md) | Registro de cómo se hizo la web: separación de la app, registro y DNS del dominio, despliegues, diseño, problemas y arreglos, pendientes |
 | [`web/plan-seo-2026-11.md`](web/plan-seo-2026-11.md) | Diagnóstico con datos de Search Console (API), plan SEO por fases con su estado, y línea base para medir |
+| [`web/plan-rendimiento-2026-11.md`](web/plan-rendimiento-2026-11.md) | Rendimiento con PageSpeed (API): diagnóstico, tareas con su estado, lo que se descartó y mediciones de antes y después |
 | [`marca/README.md`](marca/README.md) | El logo: qué archivo usar en cada fondo, colores y reglas |
 | [`negocio/prospectos-presencia-digital.md`](negocio/prospectos-presencia-digital.md) | Negocios sin web, con la web caída o con poca presencia en línea, para ofrecerles servicios. Se agrega cada negocio al revisarlo |
+| [`negocio/campana-correos-2026-11.md`](negocio/campana-correos-2026-11.md) | Campaña de primer contacto con los negocios del registro: reparto, calendario y bitácora de envíos. Los textos están en [`negocio/campana-correos-mensajes.md`](negocio/campana-correos-mensajes.md) |
+| [`negocio/campana-correos-avance.md`](negocio/campana-correos-avance.md) | Avance de la campaña de correos: qué se mandó, qué sigue y preguntas abiertas. Se actualiza al cerrar cada día |
+| [`negocio/guia-diagnostico-y-oferta.md`](negocio/guia-diagnostico-y-oferta.md) | Guía para revisar la presencia en internet de un negocio y decidir qué ofrecerle: los diez pasos, los casos ya vistos, de hallazgo a servicio y precio, reglas y errores cometidos |
+| [`negocio/campana-correos-metodo.md`](negocio/campana-correos-metodo.md) | Cómo se hace y se manda cada correo de la campaña: formato elegido, diagnóstico previo, script de envío y lo que sigue |
+| [`negocio/plan-monetizacion-hoteles.md`](negocio/plan-monetizacion-hoteles.md) | Plan para ganar con el tráfico de "Dónde dormir": botón de reservar con afiliados (Booking, Expedia, Vrbo…), medición de cada clic con `/go/`, negocios que llegan solos y fases |
+| [`negocio/fase1-monetizacion-avance.md`](negocio/fase1-monetizacion-avance.md) | Avance de la fase 1 de monetización: qué está hecho, cómo quedó armado `/go/`, pruebas, pasos de despliegue y hallazgos |
+| [`datos/hospedaje-plataformas-2026-11.md`](datos/hospedaje-plataformas-2026-11.md) | En qué plataformas de reserva (Booking, Airbnb, Expedia…) está cada alojamiento, con su comprobación |
+| [`negocio/afiliados/`](negocio/afiliados/README.md) | Redes y programas de afiliados: estado del registro de cada una, lo que dice su contrato y las reglas que salen de ellos |
+| [`negocio/redes-sociales-meta.md`](negocio/redes-sociales-meta.md) | Facebook e Instagram de Tequis Mágico: estado de la configuración en Meta, pasos que faltan, cómo se publica y cómo se les escribe a los negocios |
+| [`negocio/precios-servicios-2026-11.md`](negocio/precios-servicios-2026-11.md) | Precios de páginas web, arreglos y fotos para negocios, en pago único o mensual. Aprobados el 24 nov 2026, sin IVA |
 | [`negocio/propuesta-sitio-web.md`](negocio/propuesta-sitio-web.md) | Propuesta del sitio web público: mercado, competencia, modelo de negocio, arquitectura y plan por fases |
 | [`app-ios/roadmap.md`](app-ios/roadmap.md) | Estado completo y roadmap de la app iOS: qué está hecho, qué falta, bugs, auditoría, legal |
+| [`app-ios/app-store.md`](app-ios/app-store.md) | Subir la app al App Store: qué se dejó listo, pasos en App Store Connect, texto de la ficha, privacidad, capturas y riesgos de revisión |
 | [`panel/panel-admin.md`](panel/panel-admin.md) | El panel de administración (`web-admin/`): qué hace, cómo se protege, cómo correrlo |
 | [`datos/base-de-datos.md`](datos/base-de-datos.md) | La base PostgreSQL: archivos SQL, qué datos están verificados y cuáles no |
 | [`datos/creditos-imagenes.md`](datos/creditos-imagenes.md) | Origen y licencia de cada foto (atribución obligatoria) |
@@ -31,7 +43,7 @@ Fuera de esta carpeta, a propósito:
 
 | Pieza | Dónde | Estado |
 |---|---|---|
-| App iOS | `Tequis Magico/` (Xcode, SwiftUI + SwiftData) | Funcional: mapa, explorar, eventos, favoritos, "cerca de mí", compartir con foto, Spotlight, Siri. En el iPhone se llama "Tequis Mágico", pide iOS 18 o mayor y lleva el Globo de ícono. Sin publicar en App Store |
+| App iOS | `Tequis Magico/` (Xcode, SwiftUI + SwiftData) | Con el diseño de la web y su mismo contenido: inicio, explorar en lista o mapa, eventos, guías, rutas, "Mi viaje", "cerca de mí", Spotlight y Siri. En el iPhone se llama "Tequis Mágico", pide iOS 18 o mayor. Lista para subir; sin publicar en App Store (ver `app-ios/app-store.md`) |
 | Panel de admin | `web-admin/`, https://panel.tequismagico.com/admin | En producción. Contraseña única; CRUD de lugares y eventos, fotos, analytics, etiqueta "Sin verificar" |
 | API | `web-admin/app/api/` | En producción. Lectura pública (la usa la app), escritura con contraseña |
 | Base de datos | PostgreSQL 18 en nuestro VPS | 45 lugares activos (17 confirmados) y 17 eventos |
@@ -43,6 +55,7 @@ Fuera de esta carpeta, a propósito:
 - **GitHub**: `ElBeDev/tequisMagico` (un solo repo para todo).
 - **VPS** `72.60.173.175`: sitio, panel, API, base y fotos. Se despliega con `deploy/deploy.sh`; ver [`../deploy/README.md`](../deploy/README.md). **Vercel y Neon se dieron de baja el 5 nov 2026.**
 - **Hostinger**: registro y DNS de `tequismagico.com` (vence el **2 nov 2027**) y correo `hola@tequismagico.com`.
+- **Meta** (desde el 28 nov 2026): página de Facebook "Tequis Mágico", Instagram @tequismagicomx y la app `tequisMagicoPublicador`; ver [`negocio/redes-sociales-meta.md`](negocio/redes-sociales-meta.md).
 - **OpenFreeMap**: teselas de los mapas de la web (gratis, sin cuenta).
 
 ### Lo más importante pendiente

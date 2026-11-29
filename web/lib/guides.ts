@@ -23,6 +23,8 @@ export type GuideSection = {
 export type Guide = {
   slug: string;
   title: string;
+  /** Título para Google (`<title>`), si debe decir algo que el título corto no dice. Si falta, se usa `title`. */
+  metaTitle?: string;
   /** Título corto para la portada de la guía (dos renglones como máximo). */
   heroTitle: string;
   lead: string;
@@ -65,7 +67,7 @@ export const GUIDES: Guide[] = [
           'La parroquia de Santa María de la Asunción preside la plaza. Es de cantera, se construyó por etapas entre los siglos XVI y XIX y su reloj es de 1897. A unas calles, en Niños Héroes 17, el péndulo recuerda el decreto de 1916 que hizo de Tequis el centro geográfico del país.',
           'Baja después hacia La Pila, el depósito de agua del pueblo desde 1567, y al Callejón del Piojo, donde estaban los lavaderos públicos.',
         ],
-        places: ['Plaza Miguel Hidalgo', 'Templo de Santa María de la Asunción'],
+        places: ['Plaza Miguel Hidalgo', 'Templo de Santa María de la Asunción', 'Parque La Pila'],
         photo: PHOTOS.callejonPiojo,
         photoAlt: 'El Callejón del Piojo',
       },
@@ -271,9 +273,18 @@ export const GUIDES: Guide[] = [
           'La [Villa Navideña](/evento/villa-navidena) abre el domingo 13 de diciembre de 2026 y cierra el 6 de enero de 2027. Repite el tema de 2025, los productos mexicanos: venden productores locales y hay un carrusel de dos pisos, también gratis. En 2025 la visitaron 700 mil personas, según el municipio, y en FITUR 2026 la reconocieron como la Mejor Villa Navideña de México 2025.',
           'La sede de 2026 todavía no se anuncia. En 2025 ocupó la Plaza Miguel Hidalgo, la Plaza Santa Cecilia, el Parque La Pila y el Auditorio Municipal. En la plaza principal estaban el carrusel, un mercadito navideño de productores locales y los talleres “Manitas en acción”, y todas las noches había “nevadas”: nieve artificial con proyección, en varias funciones entre las 19:00 y las 22:00.',
         ],
-        places: ['Plaza Miguel Hidalgo'],
+        places: ['Plaza Miguel Hidalgo', 'Parque La Pila'],
         photo: PHOTOS.quiosco,
         photoAlt: 'El quiosco de la Plaza Miguel Hidalgo',
+      },
+      {
+        id: 'dormir',
+        title: 'Dónde dormir',
+        paragraphs: [
+          'Para la Villa, lo más cómodo es dormir en el centro y moverse a pie. En 2025 la Villa ocupó la Plaza Miguel Hidalgo, la Plaza Santa Cecilia y el Parque La Pila, y los hoteles de abajo quedan a menos de 350 metros de la plaza principal. Todos tienen sus datos confirmados.',
+          'Para la noche del 31 y los fines de semana de diciembre, reserva con tiempo. Hay más opciones en [hoteles en el centro](/lugares/hospedaje/en-el-centro) y en [todo el hospedaje](/lugares/hospedaje).',
+        ],
+        places: ['Hotel La Plaza de Tequisquiapan', 'Suites Poza Real', 'Hotel Boutique Bello Atardecer', 'Posada del Virrey', 'Hotel Las Delicias', 'Hotel Boutique La Granja', 'Hotel Casa de Vino', 'Matian Hotel Boutique', 'Hotel Sauces'],
       },
       {
         id: 'encendido',
@@ -1113,6 +1124,8 @@ export const GUIDES: Guide[] = [
   {
     slug: 'pena-de-bernal',
     title: 'La Peña de Bernal desde Tequis',
+    // Se busca "tequisquiapan a peña de bernal" (Search Console, nov 2026: posición 7, sin clics).
+    metaTitle: 'De Tequisquiapan a la Peña de Bernal: 40 minutos, cómo subir y qué comer',
     heroTitle: 'La Peña de Bernal',
     lead: 'A unos 40 minutos: cómo subir, a qué hora y qué comer abajo.',
     description:

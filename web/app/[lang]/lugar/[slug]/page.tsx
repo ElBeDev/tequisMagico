@@ -2,9 +2,11 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { BadgeCheck, Globe, Info, Mail, MapPin, MessageCircle, Navigation, Phone } from 'lucide-react';
-import { SITE_URL, categoryInfo, fullAddress, getPlace, getPlaces, isIndexable, localityOf, mapsDirectionsUrl, placeKey, priceInfo, type Place } from '@/lib/data';
+import { SITE_URL, categoryInfo, foldText, fullAddress, getPlace, getPlaces, isIndexable, localityOf, placeKey, priceInfo, type Place } from '@/lib/data';
+import { PLATFORM_LABELS, bookingCtas, goHref, relFor, type Cta } from '@/lib/go';
 import { dict } from '@/lib/dict';
 import { LANGS, alternates, href, langOf, type Lang } from '@/lib/i18n';
+import { activeTypePages, isNeedPage, placesOfType, typePageByKey } from '@/lib/tipos';
 import { openingHoursSpec, scheduleEntries } from '@/lib/schedule';
 import { JsonLd, Photo, PlaceCard } from '@/components/Cards';
 import { SectionTitle } from '@/components/Section';
@@ -12,6 +14,7 @@ import OpenNow from '@/components/OpenNow';
 import { FacebookIcon, InstagramIcon, instagramHandle } from '@/components/SocialIcons';
 import SaveButton from '@/components/SaveButton';
 import PlacesMap from '@/components/PlacesMap';
+import { BeaconLink, TrackView } from '@/components/Track';
 
 export const revalidate = 300;
 
@@ -27,7 +30,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/lugar/[slu
   if (!place) return {};
   const description = metaDescription(place, lang);
   return {
-    title: `${place.name} · ${place.subcategory} ${lang === 'en' ? 'in' : 'en'} Tequisquiapan`,
+    title: metaTitle(place, lang),
     description,
     alternates: alternates(lang, `/lugar/${place.slug}`),
     // Ficha delgada (lib/data.ts): visible en el sitio, pero no en Google. `follow` para que siga los links.
@@ -51,16 +54,16 @@ function Gallery({ photos, name, label }: { photos: string[]; name: string; labe
   if (side.length === 0) {
     return (
       <div className="frame">
-        <div data-reveal="image" className="overflow-hidden">
-          <Photo src={main} alt={name} label={label} sizes="100vw" className="aspect-[16/9] w-full" />
+        <div data-reveal="image" data-lcp className="overflow-hidden">
+          <Photo priority src={main} alt={name} label={label} sizes="100vw" className="aspect-[16/9] w-full" />
         </div>
       </div>
     );
   }
   return (
     <div className="frame grid grid-cols-1 gap-2 sm:aspect-[16/7] sm:grid-cols-[2fr_1fr]">
-      <div data-reveal="image" className="min-h-0 overflow-hidden">
-        <Photo src={main} alt={name} label={label} sizes="(min-width: 640px) 66vw, 100vw" className="aspect-[4/3] w-full sm:aspect-auto sm:h-full" />
+      <div data-reveal="image" data-lcp className="min-h-0 overflow-hidden">
+        <Photo priority src={main} alt={name} label={label} sizes="(min-width: 640px) 66vw, 100vw" className="aspect-[4/3] w-full sm:aspect-auto sm:h-full" />
       </div>
       <div className={`grid min-h-0 gap-2 ${SIDE_COLS[side.length]} sm:grid-cols-2 sm:grid-rows-2`}>
         {side.map((src, i) => (
@@ -71,6 +74,20 @@ function Gallery({ photos, name, label }: { photos: string[]; name: string; labe
       </div>
     </div>
   );
+}
+
+// El título dice el municipio real: cuatro viñedos de la ruta están en Ezequiel Montes y Colón, y
+// antes todos salían como "Viñedo en Tequisquiapan". Si el nombre ya trae el tipo ("Balneario La Vega",
+// "Cabañas Gil", "Viñedos Azteca") no se repite: "Balneario La Vega en Tequisquiapan". Y si además
+// trae el pueblo ("Hotel Río Tequisquiapan"), el nombre solo ya lo dice todo.
+function metaTitle(place: Place, lang: Lang): string {
+  const town = localityOf(place.address);
+  const inTown = `${lang === 'en' ? 'in' : 'en'} ${town}`;
+  const name = ` ${foldText(place.name)} `;
+  const type = foldText(place.subcategory);
+  const named = [type, `${type}s`, `${type}es`].some((t) => name.includes(` ${t} `));
+  if (!named) return `${place.name} · ${place.subcategory} ${inTown}`;
+  return name.includes(` ${foldText(town)} `) ? place.name : `${place.name} ${inTown}`;
 }
 
 // Lo que sale en Google bajo el título. Search Console (nov 2026) mostraba fichas en la posición 5–8
@@ -87,9 +104,11 @@ function metaDescription(place: Place, lang: Lang): string {
   ].filter(Boolean) as string[];
   const list = [...has, en ? 'map and directions' : 'mapa y cómo llegar'].join(', ');
   const lead = place.shortDescription ? `${place.shortDescription}. ` : '';
-  return en
-    ? `${lead}${place.subcategory} in Tequisquiapan, Querétaro, Mexico: ${list}.`
-    : `${lead}${place.subcategory} en Tequisquiapan, Querétaro: ${list}.`;
+  const town = localityOf(place.address);
+  const where = town === 'Tequisquiapan'
+    ? (en ? 'in Tequisquiapan, Querétaro, Mexico' : 'en Tequisquiapan, Querétaro')
+    : (en ? `in ${town}, Querétaro, Mexico, near Tequisquiapan` : `en ${town}, Querétaro, cerca de Tequisquiapan`);
+  return `${lead}${place.subcategory} ${where}: ${list}.`;
 }
 
 function schemaType(place: Place): string {
@@ -112,9 +131,12 @@ function schemaType(place: Place): string {
   }
 }
 
-function whatsappLink(number: string): string {
-  const digits = number.replace(/\D/g, '');
-  return `https://wa.me/${digits.length === 10 ? `52${digits}` : digits}`;
+/** Botón de reserva: enlace a /go/ (o tel: con aviso). Nunca rel="noreferrer": ver lib/go.ts. */
+function CtaLink({ cta, placeId, lang, className, children }: { cta: Cta; placeId: string; lang: Lang; className?: string; children?: React.ReactNode }) {
+  if (cta.beacon) {
+    return <BeaconLink href={cta.href} placeId={placeId} channel={cta.channel} src="ficha" lang={lang} className={className}>{children ?? cta.label}</BeaconLink>;
+  }
+  return <a href={cta.href} target="_blank" rel={relFor(cta)} className={className}>{children ?? cta.label}</a>;
 }
 
 function distanceKm(a: Place, b: Place): number {
@@ -135,9 +157,26 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
   if (!place) notFound();
 
   const c = categoryInfo(lang, place.category);
+  // Reservar (solo hospedaje): plataforma con afiliado primero, contacto directo siempre a la vista.
+  // Plan: docs/negocio/plan-monetizacion-hoteles.md.
+  const booking = place.category === 'hospedaje' ? bookingCtas(place, 'ficha', lang) : null;
+  const hasAffiliate = !!booking && [booking.primary, ...booking.others].some((x) => x?.affiliate);
+  const go = (channel: string) => goHref(place.id, channel, 'ficha', lang);
   const price = priceInfo(lang, place.priceRange);
   const schedule = scheduleEntries(place.scheduleText, lang);
   const photos = place.imageUrls.length ? place.imageUrls : place.thumbnailUrl ? [place.thumbnailUrl] : [];
+  // Páginas por tipo y por necesidad (lib/tipos.ts) en las que sale este lugar: "Cabañas", "Hoteles con
+  // alberca"… La ficha las enlaza para que quien llegó por un hotel vea los demás, y para que Google
+  // llegue a esas páginas desde cada ficha y no solo desde la categoría. Primero el tipo de lugar.
+  const mainType = typePageByKey(place.category, places).get(place.subcategoryKey);
+  const related = activeTypePages(places)
+    .filter((tp) => placesOfType(tp, [place]).length > 0)
+    .sort((a, b) => Number(isNeedPage(a)) - Number(isNeedPage(b)))
+    .map((tp) => ({
+      slug: tp.slug,
+      path: href(lang, `/lugares/${c.slug}/${tp.slug}`),
+      text: isNeedPage(tp) ? tp.title[lang] : en ? `${tp.label.en} in Tequisquiapan` : `${tp.label.es} en Tequisquiapan`,
+    }));
   const nearby = places
     .filter((p) => p.id !== place.id)
     .map((p) => ({ p, d: distanceKm(place, p) }))
@@ -170,6 +209,9 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
     priceRange: place.priceRange !== 'free' ? price?.symbol : undefined,
     isAccessibleForFree: place.priceRange === 'free' ? true : undefined,
     openingHours: hours ?? undefined,
+    hasMap: `https://www.google.com/maps/search/?api=1&query=${place.latitude},${place.longitude}`,
+    // Solo cuando el lugar está marcado pet friendly (se marca con fuente: la web del negocio).
+    petsAllowed: place.featureKeys.includes('Pet Friendly') ? true : undefined,
     amenityFeature: place.amenities.length
       ? place.amenities.map((a) => ({ '@type': 'LocationFeatureSpecification', name: a, value: true }))
       : undefined,
@@ -178,6 +220,7 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
   return (
     <article>
       <JsonLd data={jsonLd} />
+      <TrackView placeId={place.id} lang={lang} />
       <JsonLd
         data={{
           '@context': 'https://schema.org',
@@ -185,7 +228,8 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
           itemListElement: [
             { '@type': 'ListItem', position: 1, name: en ? 'Places' : 'Lugares', item: `${SITE_URL}${href(lang, '/lugares')}` },
             { '@type': 'ListItem', position: 2, name: c.label, item: `${SITE_URL}${href(lang, `/lugares/${c.slug}`)}` },
-            { '@type': 'ListItem', position: 3, name: place.name },
+            ...(mainType ? [{ '@type': 'ListItem', position: 3, name: mainType.label[lang], item: `${SITE_URL}${href(lang, `/lugares/${c.slug}/${mainType.slug}`)}` }] : []),
+            { '@type': 'ListItem', position: mainType ? 4 : 3, name: place.name },
           ],
         }}
       />
@@ -194,6 +238,12 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
         <nav className="meta text-muted" aria-label={t.breadcrumb}>
           <Link href={href(lang, '/lugares')} className="hover:text-ink">{en ? 'Places' : 'Lugares'}</Link> ·{' '}
           <Link href={href(lang, `/lugares/${c.slug}`)} className="hover:text-ink">{c.label}</Link>
+          {mainType && (
+            <>
+              {' '}·{' '}
+              <Link href={href(lang, `/lugares/${c.slug}/${mainType.slug}`)} className="hover:text-ink">{mainType.label[lang]}</Link>
+            </>
+          )}
         </nav>
         <h1 data-split="lines" className="display mt-6 max-w-[13ch]">{place.name}</h1>
         <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-lead text-muted">
@@ -241,6 +291,19 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
             </section>
           )}
 
+          {related.length > 0 && (
+            <section className="mt-12">
+              <h2 className="font-display text-lead leading-none tracking-[-0.01em]">{en ? 'More like this' : 'Más lugares así'}</h2>
+              <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                {related.map((r) => (
+                  <li key={r.slug}>
+                    <Link href={r.path} className="underline decoration-1 underline-offset-4 hover:decoration-2">{r.text}</Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           <section className="mt-12">
             <h2 className="font-display text-lead leading-none tracking-[-0.01em]">{en ? 'Location' : 'Ubicación'}</h2>
             <div className="mt-4">
@@ -255,41 +318,71 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
         </div>
 
         <aside className="space-y-5 lg:sticky lg:top-28 lg:self-start">
+          {booking?.primary && (
+            <div id="reservar" data-reveal="up" className="space-y-4 bg-surface p-6">
+              <h2 className="font-display text-lead leading-none tracking-[-0.01em]">{en ? 'Book your stay' : 'Reserva tu estancia'}</h2>
+              <CtaLink cta={booking.primary} placeId={place.id} lang={lang} className="btn w-full justify-center" />
+              {booking.others.length > 0 && (
+                <p className="text-muted">
+                  {en ? 'Also on ' : 'También en '}
+                  {booking.others.map((o, i) => (
+                    <span key={o.channel}>
+                      {i > 0 && ' · '}
+                      <CtaLink cta={o} placeId={place.id} lang={lang} className="underline decoration-1 underline-offset-4 hover:decoration-2">{PLATFORM_LABELS[o.channel] ?? o.channel}</CtaLink>
+                    </span>
+                  ))}
+                </p>
+              )}
+              {booking.primary.external && booking.direct.length > 0 && (
+                <p className="text-muted">
+                  {en ? 'Or ask the hotel directly: it may have a better rate.' : 'O pregúntale directo al hotel: puede tener mejor precio.'}
+                </p>
+              )}
+              {hasAffiliate && (
+                <p className="meta text-muted">
+                  {en
+                    ? 'Some links are affiliate links: if you book, we may earn a commission at no extra cost to you.'
+                    : 'Algunos enlaces son de afiliado: si reservas, podemos recibir una comisión sin costo extra para ti.'}
+                </p>
+              )}
+            </div>
+          )}
           <div data-reveal="up" className="space-y-4 bg-surface p-6">
             {place.address && (
               <p className="flex gap-3"><MapPin className="mt-0.5 size-4 shrink-0" aria-hidden /> {fullAddress(place.address)}</p>
             )}
             {place.phoneNumber && (
-              <a href={`tel:${place.phoneNumber.replace(/[^\d+]/g, '')}`} className="flex gap-3 hover:underline">
+              <BeaconLink href={`tel:${place.phoneNumber.replace(/[^\d+]/g, '')}`} placeId={place.id} channel="phone" src="ficha" lang={lang} className="flex gap-3 hover:underline">
                 <Phone className="mt-0.5 size-4 shrink-0" aria-hidden /> {place.phoneNumber}
-              </a>
+              </BeaconLink>
             )}
+            {/* Todo lo que sale del sitio pasa por /go/ (registra el clic). Sin rel="noreferrer": lib/go.ts. */}
             {place.whatsappNumber && (
-              <a href={whatsappLink(place.whatsappNumber)} target="_blank" rel="noopener" className="flex gap-3 hover:underline">
+              <a href={go('whatsapp')} target="_blank" rel="nofollow noopener" className="flex gap-3 hover:underline">
                 <MessageCircle className="mt-0.5 size-4 shrink-0" aria-hidden /> WhatsApp
               </a>
             )}
             {place.website && (
-              <a href={place.website} target="_blank" rel="noopener" className="flex gap-3 break-all hover:underline">
+              <a href={go('website')} target="_blank" rel="nofollow noopener" className="flex gap-3 break-all hover:underline">
                 <Globe className="mt-0.5 size-4 shrink-0" aria-hidden /> {place.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}
               </a>
             )}
             {place.instagramUrl && (
-              <a href={place.instagramUrl} target="_blank" rel="noopener" className="flex gap-3 break-all hover:underline">
+              <a href={go('instagram')} target="_blank" rel="nofollow noopener" className="flex gap-3 break-all hover:underline">
                 <InstagramIcon className="mt-0.5 size-4 shrink-0" /> {instagramHandle(place.instagramUrl)}
               </a>
             )}
             {place.facebookUrl && (
-              <a href={place.facebookUrl} target="_blank" rel="noopener" className="flex gap-3 hover:underline">
+              <a href={go('facebook')} target="_blank" rel="nofollow noopener" className="flex gap-3 hover:underline">
                 <FacebookIcon className="mt-0.5 size-4 shrink-0" /> Facebook
               </a>
             )}
             {place.email && (
-              <a href={`mailto:${place.email}`} className="flex gap-3 break-all hover:underline">
+              <BeaconLink href={`mailto:${place.email}`} placeId={place.id} channel="email" src="ficha" lang={lang} className="flex gap-3 break-all hover:underline">
                 <Mail className="mt-0.5 size-4 shrink-0" aria-hidden /> {place.email}
-              </a>
+              </BeaconLink>
             )}
-            <a href={mapsDirectionsUrl(place.latitude, place.longitude)} target="_blank" rel="noopener" className="btn mt-2 w-full justify-center">
+            <a href={go('maps')} target="_blank" rel="nofollow noopener" className="btn mt-2 w-full justify-center">
               <Navigation className="size-4" aria-hidden /> {t.directions}
             </a>
           </div>
@@ -310,8 +403,30 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
               ))}
             </ul>
           )}
+
+          {/* Para que los negocios lleguen solos (plan de monetización). */}
+          <p className="meta text-muted">
+            {en ? 'Is this your business? ' : '¿Es tu negocio? '}
+            <BeaconLink
+              href={`mailto:hola@tequismagico.com?subject=${encodeURIComponent(`${place.name} (${place.refCode ?? place.slug})`)}`}
+              placeId={place.id}
+              channel="owner"
+              src="ficha"
+              lang={lang}
+              className="underline decoration-1 underline-offset-4 hover:text-ink"
+            >
+              {en ? 'Write to us to update it or to get more visitors.' : 'Escríbenos para actualizar sus datos o atraer más clientes.'}
+            </BeaconLink>
+          </p>
         </aside>
       </div>
+
+      {/* En celular el botón de reservar queda siempre a mano, abajo. Sin sombra (tasteskill): fondo sólido. */}
+      {booking?.primary && (
+        <div className="fixed inset-x-0 bottom-0 z-40 bg-bg px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 lg:hidden">
+          <CtaLink cta={booking.primary} placeId={place.id} lang={lang} className="btn w-full justify-center" />
+        </div>
+      )}
 
       {nearby.length > 0 && (
         <section className="frame mt-40">
@@ -323,6 +438,8 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
           </div>
         </section>
       )}
+      {/* Espacio para que la barra fija de reservar no tape el final de la página en celular. */}
+      {booking?.primary && <div aria-hidden className="h-24 lg:hidden" />}
     </article>
   );
 }

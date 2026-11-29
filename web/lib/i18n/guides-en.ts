@@ -31,7 +31,7 @@ export const GUIDES_EN: Guide[] = [
           'The parish church of Santa María de la Asunción presides over the plaza. It is built of cantera stone, went up in stages between the 16th and 19th centuries, and its clock dates from 1897. A few streets away, at Niños Héroes 17, the pendulum commemorates the 1916 decree that made Tequis the geographic center of the country.',
           'Then head down to La Pila, the town’s water reservoir since 1567, and to the Callejón del Piojo, where the public washhouses used to be.',
         ],
-        places: ['Plaza Miguel Hidalgo', 'Templo de Santa María de la Asunción'],
+        places: ['Plaza Miguel Hidalgo', 'Templo de Santa María de la Asunción', 'Parque La Pila'],
         photo: PHOTOS.callejonPiojo,
         photoAlt: 'The Callejón del Piojo',
       },
@@ -237,9 +237,18 @@ export const GUIDES_EN: Guide[] = [
           'The [Villa Navideña](/en/event/villa-navidena) opens on Sunday, December 13, 2026, and closes on January 6, 2027. It repeats the 2025 theme, Mexican products: local producers sell their goods and there is a two-story carousel, also free. According to the municipality, 700,000 people visited it in 2025, and at FITUR 2026 it was recognized as the Best Christmas Village in Mexico 2025.',
           'The 2026 venues have not been announced yet. In 2025 it took over Plaza Miguel Hidalgo, Plaza Santa Cecilia, Parque La Pila and the Auditorio Municipal. The main square had the carousel, a Christmas market of local producers and the “Manitas en acción” workshops, and every night there were “snowfalls”: artificial snow with projections, in several shows between 7 and 10 p.m.',
         ],
-        places: ['Plaza Miguel Hidalgo'],
+        places: ['Plaza Miguel Hidalgo', 'Parque La Pila'],
         photo: PHOTOS.quiosco,
         photoAlt: 'The bandstand in Plaza Miguel Hidalgo',
+      },
+      {
+        id: 'dormir',
+        title: 'Where to stay',
+        paragraphs: [
+          'For the Villa, it’s easiest to stay downtown and get around on foot. In 2025 the Villa took over Plaza Miguel Hidalgo, Plaza Santa Cecilia and Parque La Pila, and the hotels below are less than 350 meters from the main plaza. All of them have confirmed details.',
+          'For New Year’s Eve and the December weekends, book ahead. There are more options in [hotels downtown](/lugares/hospedaje/en-el-centro) and [all places to stay](/lugares/hospedaje).',
+        ],
+        places: ['Hotel La Plaza de Tequisquiapan', 'Suites Poza Real', 'Hotel Boutique Bello Atardecer', 'Posada del Virrey', 'Hotel Las Delicias', 'Hotel Boutique La Granja', 'Hotel Casa de Vino', 'Matian Hotel Boutique', 'Hotel Sauces'],
       },
       {
         id: 'encendido',
