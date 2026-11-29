@@ -194,6 +194,7 @@ export function buildNav(places: Place[], events: TequisEvent[], today: string, 
           href: h('/guia-practica'),
           links: [
             { href: h('/guia-practica#como-llegar'), label: L('Cómo llegar', 'Getting there') },
+            { href: h('/traslados'), label: L('Traslados desde la CDMX', 'Transfers from Mexico City') },
             { href: h('/guia-practica#cuando-ir'), label: L('Cuándo visitar', 'When to visit') },
             { href: h('/guia-practica#info-util'), label: L('Información útil', 'Useful info') },
             { href: h('/mapa'), label: L('Mapa del pueblo', 'Town map') },

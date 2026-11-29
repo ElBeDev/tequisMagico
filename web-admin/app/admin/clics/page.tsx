@@ -22,7 +22,7 @@ export default async function ClicsPage({ searchParams }: PageProps<'/admin/clic
   const category = typeof sp.cat === 'string' ? sp.cat : '';
   const since = `NOW() - INTERVAL '${period} days'`;
 
-  const [byChannel, byPlace, bySource, byWeek] = await Promise.all([
+  const [byChannel, byPlace, bySource, byWeek, byLink] = await Promise.all([
     pool.query<{ channel: string; clicks: string }>(
       `SELECT channel, COUNT(*) AS clicks FROM click_events WHERE kind = 'click' AND created_at > ${since}
        GROUP BY channel ORDER BY 2 DESC`,
@@ -48,6 +48,14 @@ export default async function ClicsPage({ searchParams }: PageProps<'/admin/clic
               COUNT(*) FILTER (WHERE kind = 'view') AS views, COUNT(*) FILTER (WHERE kind = 'click') AS clicks
          FROM click_events WHERE created_at > NOW() - INTERVAL '12 weeks'
         GROUP BY date_trunc('week', created_at AT TIME ZONE 'America/Mexico_City') ORDER BY 1 DESC`,
+    ),
+    // Enlaces que no son de un lugar (/go/x/<clave>): traslados, autos, tours, autobuses.
+    pool.query<{ key: string; platform: string; clicks: string; sources: string | null }>(
+      `SELECT a.key, a.platform, COUNT(e.id) AS clicks,
+              string_agg(DISTINCT e.source, ', ') AS sources
+         FROM affiliate_links a
+         LEFT JOIN click_events e ON e.link_key = a.key AND e.created_at > ${since}
+        GROUP BY a.key, a.platform ORDER BY 3 DESC, 1`,
     ),
   ]);
 
@@ -111,6 +119,23 @@ export default async function ClicsPage({ searchParams }: PageProps<'/admin/clic
               </tbody>
             </table>
           </div>
+        </div>
+
+        <div className="bg-white rounded-lg shadow p-6 overflow-x-auto">
+          <h2 className="font-semibold mb-3">Enlaces de transporte y tours ({PERIODS[period]})</h2>
+          <table className="w-full text-sm">
+            <thead><tr className="text-left text-gray-500"><th className="py-2">Clave</th><th>Plataforma</th><th className="text-right">Clics</th><th className="pl-6">Desde</th></tr></thead>
+            <tbody>
+              {byLink.rows.map((r) => (
+                <tr key={r.key} className="border-t">
+                  <td className="py-2">{r.key}</td>
+                  <td>{r.platform}</td>
+                  <td className="text-right">{r.clicks}</td>
+                  <td className="pl-6 text-gray-600">{r.sources}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
 
         <div className="bg-white rounded-lg shadow p-6 overflow-x-auto">

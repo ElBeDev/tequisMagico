@@ -28,6 +28,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...page('/app', 0.5),
     ...page('/por-que-tequis', 0.8),
     ...page('/guia-practica', 0.8),
+    ...page('/traslados', 0.8),
     ...page('/guias', 0.8),
     ...GUIDES.flatMap((g) => page(`/guias/${g.slug}`, 0.8, g.updatedISO)),
     ...PLACE_CATEGORIES.flatMap((key) => page(`/lugares/${CATEGORIES[key].slug}`, 0.8)),

@@ -22,22 +22,29 @@ export function isChannel(c: string): c is Channel {
 
 export const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
-/** Variable de entorno con la plantilla de afiliado de cada plataforma, p. ej.
- *  AFFILIATE_BOOKING="https://www.anrdoezrs.net/click-<PID>-<AID>?url={url}&sid={sid}".
- *  {url} va codificada; {sid} es nuestra etiqueta de clic. Sin variable, la plataforma va sin
- *  afiliado (enlace normal, que igual se mide). Vive en /etc/tequis/, nunca en el repo. */
-function affiliateTemplate(platform: Platform): string | null {
+/** Variable de entorno con la plantilla de afiliado de cada plataforma. Dos formas:
+ *  - Envoltura (redes como CJ): AFFILIATE_BOOKING="https://www.anrdoezrs.net/click-<PID>-<AID>?url={url}&sid={sid}".
+ *    {url} va codificada.
+ *  - Parámetros que se agregan a la URL (programas directos), empezando con "+":
+ *    AFFILIATE_GETYOURGUIDE="+partner_id=MWFKQ4L&cmp={sid}".
+ *  {sid} es nuestra etiqueta de clic. Sin variable, la plataforma va sin afiliado (enlace normal,
+ *  que igual se mide). Vive en /etc/tequis/, nunca en el repo. */
+function affiliateTemplate(platform: string): string | null {
   const value = process.env[`AFFILIATE_${platform.toUpperCase()}`]?.trim();
-  return value && value.includes('{url}') ? value : null;
+  return value && (value.includes('{url}') || value.startsWith('+')) ? value : null;
 }
 
-export function hasAffiliate(platform: Platform): boolean {
+export function hasAffiliate(platform: string): boolean {
   return affiliateTemplate(platform) !== null;
 }
 
-export function platformUrl(platform: Platform, url: string, sid: string): string {
+export function platformUrl(platform: string, url: string, sid: string): string {
   const template = affiliateTemplate(platform);
   if (!template) return url;
+  if (template.startsWith('+')) {
+    const params = template.slice(1).replace('{sid}', encodeURIComponent(sid));
+    return `${url}${url.includes('?') ? '&' : '?'}${params}`;
+  }
   return template.replace('{url}', encodeURIComponent(url)).replace('{sid}', encodeURIComponent(sid));
 }
 

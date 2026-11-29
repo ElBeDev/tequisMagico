@@ -14,7 +14,14 @@ Los identificadores y contraseñas de afiliado **nunca van en el repo**: van en 
 | Agoda | Hoteles | ⬜ | | ⬜ |
 | Trip.com | Hoteles | ⬜ | | ⬜ |
 | Travelpayouts | Varias marcas con un solo registro | ⬜ | | ⬜ |
-| Despegar | Muy usado en México | ⬜ | | ⬜ |
+| Despegar | Muy usado en México | 28 nov 2026 | Descartado: no tiene programa para sitios de contenido | — |
+| Busbud | Autobús CDMX y Querétaro → Tequis | 29 nov 2026 | **No está en CJ**: su página dice que es por CJ, pero el buscador de anunciantes no lo encuentra ("No hay resultados"). Opciones: Travelpayouts (PayPal, mínimo 50 USD; banco, 400) o FlexOffers | ⬜ |
+| Civitatis | Globo y tours de Tequis | 29 nov 2026 | Solicitado | ⏳ Esperando respuesta |
+| Discover Cars (por CJ, id 5341335) | Renta de autos (cubre México) | 29 nov 2026 | Solicitado: 54 % de lo que gana DiscoverCars por renta más 23 % del seguro, cookie de 120 días, pago 60 días después de entregar el auto. Términos: sin anuncios en buscadores, sin redes sociales, sin cupones, sin subafiliados | ⏳ Solicitud pendiente (revisión manual) |
+| Suntransfers (por CJ, id 4727627) | Traslado desde el aeropuerto de la CDMX | 29 nov 2026 | Solicitado: 4 % por viaje cumplido, cookie de 30 días, paga en GBP/EUR. Términos: no pujar por su marca en buscadores | ⏳ Solicitud pendiente (revisión manual) |
+| [GetYourGuide](getyourguide.md) | 14 tours de queso y vino | 29 nov 2026 | Aceptado | ⏳ Cuenta activa (ID MWFKQ4L, 8 %). Falta guardar el banco: el formulario no acepta la CLABE, se le escribe a soporte |
+
+**Otras fuentes de ingreso** (tours, transporte, productos, boletos, anuncios): [`oportunidades-2026-11.md`](oportunidades-2026-11.md).
 
 ## Reglas que salen de los contratos (valen para todas)
 

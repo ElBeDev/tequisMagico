@@ -20,6 +20,7 @@ const FIRST: Record<string, string> = {
   mapa: 'map',
   'por-que-tequis': 'why-tequis',
   'guia-practica': 'travel-tips',
+  traslados: 'transfers',
   guias: 'guides',
   'mi-viaje': 'my-trip',
   app: 'app',

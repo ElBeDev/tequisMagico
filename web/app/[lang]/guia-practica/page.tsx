@@ -5,6 +5,7 @@ import { alternates, href, langOf, type Lang } from '@/lib/i18n';
 import { JsonLd } from '@/components/Cards';
 import { Feature, PageHero } from '@/components/PageHero';
 import { SectionTitle } from '@/components/Section';
+import { linkHref, linkRel, type OutLink } from '@/lib/go';
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/guia-practica'>): Promise<Metadata> {
   const lang = langOf(await params);
@@ -49,6 +50,34 @@ const CLIMATE = [
   { max: 23.7, min: 7.5, rain: 8.5 },
   { max: 22.4, min: 5.6, rain: 7.2 },
 ];
+// Enlaces de cada forma de llegar, en el mismo orden que `routes` (CDMX en autobús, CDMX en auto,
+// aeropuerto, traslado privado, Querétaro, Bernal). Pasan por /go/x/<clave> (se miden y llevan el
+// afiliado cuando lo hay). Plan: docs/web/busquedas-transporte-2026-11.md.
+const ROUTE_LINKS: Record<Lang, OutLink[][]> = {
+  es: [
+    [{ key: 'etn-tequis', platform: 'etn', label: 'Horarios y boletos en ETN' }],
+    [{ key: 'discovercars-mex', platform: 'discovercars', label: 'Renta un auto en el aeropuerto de la CDMX' }],
+    [
+      { key: 'booking-taxi', platform: 'booking', label: 'Reserva un taxi desde el aeropuerto' },
+      { key: 'discovercars-qro', platform: 'discovercars', label: 'Renta un auto en el aeropuerto de Querétaro' },
+    ],
+    [{ key: 'suntransfers-aicm-tequis', platform: 'suntransfers', label: 'Cotiza el traslado desde el aeropuerto de la CDMX' }],
+    [],
+    [{ key: 'gyg-tequis', platform: 'getyourguide', label: 'Tours a Bernal y los viñedos' }],
+  ],
+  en: [
+    [{ key: 'etn-tequis-en', platform: 'etn', label: 'ETN times and tickets' }],
+    [{ key: 'discovercars-mex', platform: 'discovercars', label: 'Rent a car at Mexico City airport' }],
+    [
+      { key: 'booking-taxi', platform: 'booking', label: 'Book an airport taxi' },
+      { key: 'discovercars-qro', platform: 'discovercars', label: 'Rent a car at Querétaro airport' },
+    ],
+    [{ key: 'suntransfers-aicm-tequis', platform: 'suntransfers', label: 'Get a quote from Mexico City airport' }],
+    [],
+    [{ key: 'gyg-tequis', platform: 'getyourguide', label: 'Bernal and winery tours' }],
+  ],
+};
+
 const SECTIONS = [
   { id: 'como-llegar', k: 'gettingThere' },
   { id: 'cuando-ir', k: 'when' },
@@ -473,7 +502,7 @@ export default async function GuiaPracticaPage({ params }: PageProps<'/[lang]/gu
       <section id="como-llegar" className="frame scroll-mt-28 pt-32">
         <SectionTitle title={c.gettingThere} lead={c.gettingThereLead} />
         <div data-reveal="stagger" className="mt-14 grid grid-cols-1 gap-2 md:grid-cols-2 lg:grid-cols-3">
-          {c.routes.map(({ from, key, lines }) => (
+          {c.routes.map(({ from, key, lines }, i) => (
             <div key={from} className="flex flex-col bg-surface p-8">
               <h3 className="font-display text-lead leading-tight tracking-[-0.01em]">{from}</h3>
               <p className="mt-3 font-display text-title leading-none tracking-[-0.02em] text-green">{key}</p>
@@ -482,10 +511,32 @@ export default async function GuiaPracticaPage({ params }: PageProps<'/[lang]/gu
                   <li key={l}>{l}</li>
                 ))}
               </ul>
+              {(ROUTE_LINKS[lang][i] ?? []).length > 0 && (
+                <ul className="mt-auto space-y-2 pt-6">
+                  {ROUTE_LINKS[lang][i].map((l) => (
+                    <li key={l.key}>
+                      {/* Sin rel="noreferrer": lib/go.ts. */}
+                      <a href={linkHref(l.key, 'guia-practica', lang)} target="_blank" rel={linkRel(l.platform)} className="font-medium underline decoration-1 underline-offset-4 hover:decoration-2">
+                        {l.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {i === 3 && (
+                <Link href={href(lang, '/traslados')} className="mt-2 font-medium underline decoration-1 underline-offset-4 hover:decoration-2">
+                  {lang === 'en' ? 'All transfer options' : 'Todas las opciones de traslado'}
+                </Link>
+              )}
             </div>
           ))}
         </div>
         <p className="meta mt-6 text-muted">{c.routesNote}</p>
+        <p className="meta mt-2 text-muted">
+          {lang === 'en'
+            ? 'Some links are affiliate links: if you book, we may earn a commission at no extra cost to you.'
+            : 'Algunos enlaces son de afiliado: si reservas, podemos recibir una comisión sin costo extra para ti.'}
+        </p>
       </section>
 
       <Feature id="cuando-ir" photo={PHOTOS.quiosco} alt={c.whenAlt} title={c.when}>

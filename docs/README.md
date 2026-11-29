@@ -9,6 +9,7 @@ Todo lo del proyecto en un solo lugar. Empieza por "El proyecto hoy" y luego ve 
 | [`web/plan-sitio-web.md`](web/plan-sitio-web.md) | El sitio público `tequismagico.com` (`web/`): páginas, contenido, datos, animaciones, diseño, dónde está cada cosa en el código, despliegue y dominio |
 | [`web/bitacora.md`](web/bitacora.md) | Registro de cómo se hizo la web: separación de la app, registro y DNS del dominio, despliegues, diseño, problemas y arreglos, pendientes |
 | [`web/plan-seo-2026-11.md`](web/plan-seo-2026-11.md) | Diagnóstico con datos de Search Console (API), plan SEO por fases con su estado, y línea base para medir |
+| [`web/busquedas-transporte-2026-11.md`](web/busquedas-transporte-2026-11.md) | Qué busca la gente sobre transporte a, dentro y desde Tequis (Search Console + autocompletado de Google), qué nos falta y qué páginas hacer |
 | [`web/plan-rendimiento-2026-11.md`](web/plan-rendimiento-2026-11.md) | Rendimiento con PageSpeed (API): diagnóstico, tareas con su estado, lo que se descartó y mediciones de antes y después |
 | [`marca/README.md`](marca/README.md) | El logo: qué archivo usar en cada fondo, colores y reglas |
 | [`negocio/prospectos-presencia-digital.md`](negocio/prospectos-presencia-digital.md) | Negocios sin web, con la web caída o con poca presencia en línea, para ofrecerles servicios. Se agrega cada negocio al revisarlo |
