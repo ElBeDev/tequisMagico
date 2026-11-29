@@ -8,19 +8,19 @@ Empezó el 28 nov 2026. Meta: tenerla en línea antes de la temporada de la Vill
 
 | Paso | Estado | Dónde |
 |---|---|---|
-| Migración de la base (`ref_code`, `cta_override`, `place_booking_links`, `click_events`) | ✅ Escrita y probada en local · ⬜ Falta correrla en el VPS | `database/databasemigration_monetizacion_2026-11-28.sql` |
-| `/go/` en el panel: redirige y registra clics; registra vistas y tel/mailto por POST | ✅ Escrito y probado en local · ⬜ Falta desplegar | `web-admin/app/go/[id]/[channel]/route.ts`, `web-admin/lib/go.ts` |
-| API: cada lugar trae `ref_code`, `cta_override` y `booking_links` | ✅ En local · ⬜ Falta desplegar | `web-admin/app/api/places/route.ts` |
-| Panel: editor de plataformas por lugar (y canal forzado) | ✅ En local · ⬜ Falta desplegar | `web-admin/app/admin/places/BookingLinksEditor.tsx`, `web-admin/app/api/places/[id]/booking-links/route.ts` |
-| Panel: página "Clics y vistas" | ✅ En local · ⬜ Falta desplegar | `web-admin/app/admin/clics/page.tsx` |
-| Caddy: `tequismagico.com/go/*` → panel | ✅ En el repo (`handle /go/*` → 127.0.0.1:3100; el resto en su propio `handle`) · ⬜ Falta aplicarlo en el VPS | `deploy/Caddyfile` |
-| Web: todos los botones de salida de las fichas pasan por `/go/` | ✅ En local · ⬜ Falta desplegar | `web/app/[lang]/lugar/[slug]/page.tsx`, `web/lib/go.ts`, `web/components/Track.tsx` |
-| Web: bloque "Reserva tu estancia" en hospedaje, con aviso de afiliado y barra fija en celular | ✅ En local | lo mismo |
-| Web: vistas de ficha (`sendBeacon`) | ✅ En local | `web/components/Track.tsx` |
-| Web: "¿Es tu negocio?" en todas las fichas | ✅ En local | ficha |
-| Web: `Disallow: /go/` en `robots.ts` | ✅ En local | `web/app/robots.ts` |
-| Guía de Navidad: sección "Dónde dormir" con 9 hoteles del centro y botón de reserva | ✅ En local (ES y EN) | `web/lib/guides.ts`, `web/lib/i18n/guides-en.ts` |
-| Revisión de plataformas de los 58 alojamientos | ✅ Investigada · ✅ Comprobada en Booking (28 activas, 12 ya no existen, 2 con otro nombre) · ✅ SQL de carga probado en local (29 Booking + 2 Airbnb) · ✅ Visto bueno del dueño (28 nov) · ⬜ Carga en el VPS | [`../datos/hospedaje-plataformas-2026-11.md`](../datos/hospedaje-plataformas-2026-11.md) |
+| Migración de la base (`ref_code`, `cta_override`, `place_booking_links`, `click_events`) | ✅ Corrida en el VPS (28 nov 2026) | `database/databasemigration_monetizacion_2026-11-28.sql` |
+| `/go/` en el panel: redirige y registra clics; registra vistas y tel/mailto por POST | ✅ En producción | `web-admin/app/go/[id]/[channel]/route.ts`, `web-admin/lib/go.ts` |
+| API: cada lugar trae `ref_code`, `cta_override` y `booking_links` | ✅ En producción | `web-admin/app/api/places/route.ts` |
+| Panel: editor de plataformas por lugar (y canal forzado) | ✅ En producción | `web-admin/app/admin/places/BookingLinksEditor.tsx`, `web-admin/app/api/places/[id]/booking-links/route.ts` |
+| Panel: página "Clics y vistas" | ✅ En producción | `web-admin/app/admin/clics/page.tsx` |
+| Caddy: `tequismagico.com/go/*` → panel | ✅ En producción (`handle /go/*` → 127.0.0.1:3100; el resto en su propio `handle`). Copia del anterior: `/etc/caddy/Caddyfile.antes-go` | `deploy/Caddyfile` |
+| Web: todos los botones de salida de las fichas pasan por `/go/` | ✅ En producción | `web/app/[lang]/lugar/[slug]/page.tsx`, `web/lib/go.ts`, `web/components/Track.tsx` |
+| Web: bloque "Reserva tu estancia" en hospedaje, con aviso de afiliado y barra fija en celular | ✅ En producción | lo mismo |
+| Web: vistas de ficha (`sendBeacon`) | ✅ En producción | `web/components/Track.tsx` |
+| Web: "¿Es tu negocio?" en todas las fichas | ✅ En producción | ficha |
+| Web: `Disallow: /go/` en `robots.ts` | ✅ En producción | `web/app/robots.ts` |
+| Guía de Navidad: sección "Dónde dormir" con 9 hoteles del centro y botón de reserva | ✅ En producción (ES y EN) | `web/lib/guides.ts`, `web/lib/i18n/guides-en.ts` |
+| Revisión de plataformas de los 58 alojamientos | ✅ Investigada · ✅ Comprobada en Booking (28 activas, 12 ya no existen, 2 con otro nombre) · ✅ SQL de carga probado en local (29 Booking + 2 Airbnb) · ✅ Visto bueno del dueño (28 nov) · ✅ Cargado en el VPS | [`../datos/hospedaje-plataformas-2026-11.md`](../datos/hospedaje-plataformas-2026-11.md) |
 | Aviso de privacidad: sección de afiliados | ⬜ Al aprobarse Booking (texto listo en [`afiliados/cj.md`](afiliados/cj.md)) | `web/app/[lang]/privacidad/page.tsx` |
 | Plantilla de afiliado de Booking en el panel (`AFFILIATE_BOOKING`) | ⬜ Al aprobarse Booking | `/etc/tequis/` en el VPS |
 | App iOS | Fase 2 | |
@@ -75,12 +75,29 @@ Contra una copia de los 172 lugares en una base local (`tequis_monet_prueba`), c
 - **Build de producción del panel** (`next build`): pasa. La web pasa `tsc` y `eslint` en los archivos tocados.
 - **SQL de carga de plataformas:** corre en la base local (28 Booking + 2 Airbnb) y se puede repetir.
 
+## Despliegue (28 nov 2026)
+
+Hecho con el visto bueno del dueño, en este orden:
+1. **Respaldo:** `/srv/tequis/backups/db-antes-monetizacion-2026-11-28.dump` (235 lugares, 172 activos).
+2. **Migración:** códigos para los 235 lugares, activos o no, sin repetidos. Hospedaje va de `TM-H001` a `TM-H066`. **Los códigos de producción no son los de la prueba local** (La Granja es `TM-H013`), porque en producción también cuentan los lugares inactivos.
+3. **Carga:** 29 de Booking y 2 de Airbnb, en 30 alojamientos (Villas Amalur tiene los dos).
+4. **Panel:** desplegado. El API trae `booking_links`, y `/go/` responde.
+5. **Caddy:** validado y recargado. `tequismagico.com/go/...` responde 302 al destino, y la portada, `/lugares` y `/en/places` siguen en 200.
+6. **Web:** desplegada; IndexNow, 424 URLs. En producción:
+   - la ficha de La Granja tiene el bloque "Reserva tu estancia" con "Ver en Booking.com" (sin afiliado todavía);
+   - todos sus enlaces de salida van por `/go/` y ninguno lleva `noreferrer`;
+   - `robots.txt` tiene `Disallow: /go/`;
+   - la guía de Navidad muestra "Dónde dormir" con sus botones `guia:navidad`.
+7. **Prueba de registro:** un clic y una vista con User-Agent de iPhone y `src=prueba` quedaron en `click_events` y después se borraron. Las pruebas con User-Agent de bot no se registran, como debe ser.
+
+Los cambios van en los commits `7c150f2` (trabajo anterior pendiente) y `f6fd34c` (esta fase).
+
 ## Lo que sigue, en orden
 
 1. ✅ Comprobar las URLs de Booking en el Chrome del dueño (28 nov 2026, anotado en [`../datos/hospedaje-plataformas-2026-11.md`](../datos/hospedaje-plataformas-2026-11.md#comprobación-en-booking)).
 2. ✅ SQL de carga: `database/databaseseed_plataformas_2026-11.sql` (29 Booking + 2 Airbnb), probado en local.
 3. ✅ Visto bueno del dueño para cargar y desplegar (28 nov 2026). St. George se carga (en Booking ya es "Hotel Omenia", misma ficha en Expedia). Villa Florencia no, hasta que contesten. Los Airbnb de confianza media quedan sin cargar.
-4. **Desplegar, con el sí del dueño**, en este orden (el API nuevo lee tablas que la migración crea). Comandos:
+4. ✅ **Desplegado el 28 nov 2026** (ver "Despliegue"). Los comandos, para la próxima vez. **Desplegar, con el sí del dueño**, en este orden (el API nuevo lee tablas que la migración crea). Comandos:
    ```
    # 1. respaldo
    ssh root@72.60.173.175 "sudo -u tequis pg_dump -Fc -d tequis -f /srv/tequis/backups/db-antes-monetizacion.dump"
@@ -100,7 +117,7 @@ Contra una copia de los 172 lugares en una base local (`tequis_monet_prueba`), c
    4. `deploy/deploy.sh panel`.
    5. Caddy con la regla de `/go/`.
    6. `deploy/deploy.sh web`.
-5. **Probar en producción:** un clic de cada canal, verlo en "Clics y vistas", y revisar que `curl -sI https://tequismagico.com/go/...` responda 302.
+5. ✅ Probado en producción (ver "Despliegue"). Pendiente: revisar en unos días la página "Clics y vistas" del panel con datos reales.
 6. **Cuando Booking apruebe:**
    1. Sacar la plantilla de enlace profundo de `booking.cj.com`.
    2. Ponerla como `AFFILIATE_BOOKING` en `/etc/tequis/` y reiniciar el panel.
