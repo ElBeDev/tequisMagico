@@ -50,10 +50,10 @@ Leyenda: `pendiente` · `hecho` (fecha, commit) · `sin rastro` (no hay nada pro
 | Posada Mezquites | 5ddf88f6 | hecho (19 nov) | Renombrado a Hotel Los Mezquites (redirect). FB oficial, sin publicar desde sep 2023; sin verificar. 9 fotos |
 | Posada San Francisco | 05327264 | hecho (19 nov) | FB oficial abandonado desde 2013; sin verificar. 9 fotos |
 | Posada San Javier | a4ab2745 | hecho (19 nov) | FB oficial (dirección igual), sin publicar desde ago 2025; teléfono de la base corregido. 9 fotos. Sin verificar |
-| Posada del Virrey | 69d3c36a | hecho (19 nov) | FB activo (nov 2026), dirección y teléfono iguales; web caída. 9 fotos. Verificado |
+| Posada del Virrey | 69d3c36a | hecho (19 nov) | FB activo (nov 2026), dirección y teléfono iguales. 9 fotos. Verificado. **Corrección del 26 nov:** la web no está caída; es `posadadelvirrey.com.mx` (su FB enlaza la anterior, `posadadelvirrey.mx`). Puesta en la ficha el 26 nov |
 | Quinta Cobos TX | 8d6de3f5 | hecho (19 nov) | Casa completa en renta. FB oficial (teléfono igual) poco activo; sin verificar. 9 fotos |
 | Rancho Los Venados | acc203d5 | hecho (19 nov) | Fotos de su web (11). Ya verificado |
-| Suites Paraíso | c90388df | hecho (19 nov) | FB e IG activos (sep 2026), teléfono igual. 13 fotos. Verificado |
+| Suites Paraíso | c90388df | hecho (19 nov) | FB e IG activos (sep 2026), teléfono igual. 13 fotos. Verificado. **Nota del 26 nov:** tienen dominio propio, `suitesparaisotx.com.mx`, pero la página está a medias (portada "en construcción" y secciones con el texto de la plantilla); no se pone en la ficha |
 | Villas Amalu | 9d817ec8 | hecho (19 nov) | Renombrado a Villas Amalur (redirect). FB oficial sin publicar desde 2020; sin verificar. 5 fotos |
 
 ### Tanda 2: repaso (ya con fotos propias, revisar huecos)

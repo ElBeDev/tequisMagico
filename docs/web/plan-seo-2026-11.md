@@ -125,3 +125,162 @@ Correr `node deploy/gsc-report.mjs` cada semana y comparar contra la línea base
 | "aguas termales tequisquiapan" | posición 20–22 | ≤ 12 |
 | "eventos en tequisquiapan este fin de semana" | posición 8.6, 0 clics | ≥ 1 clic |
 | "viñedos tequisquiapan" | posición 23, repartida en 7 páginas | ≤ 15, en `/lugares/experiencias/vinedos` |
+
+## 4. Revisión del 20 de noviembre de 2026
+
+Reporte con `node deploy/gsc-report.mjs --inspect` (datos hasta el 18 nov). No es todavía la medición de la sección 3: solo hay tres días después de los cambios del 16.
+
+### Cómo va
+
+| Indicador | 3–15 nov | Al 18 nov |
+|---|---|---|
+| Apariciones por día | de 18 a 759 | 470 a 640 |
+| Posición diaria | de ~21 a 9.8 | 9.3 a 10.9 |
+| Acumulado | 3,112 apariciones, 32 clics | 5,464 apariciones, 49 clics, CTR 0.9 % |
+| "aguas termales" | posición 19.2 | 10.8 |
+| "viñedos" | posición 22.6 | 15.6 |
+| "plaza miguel hidalgo" | posición 17.2 | 9.8 |
+| "parque la pila" | posición 13.0 | 12.9 |
+
+Las 24 URLs clave siguen en "Enviada e indexada" con nuestra canónica. El sitemap tiene 424 URLs, sin errores.
+
+### Hallazgos
+
+1. **Tres fichas con tráfico estaban dadas de baja** (19 nov, por tener la foto genérica): Parque La Pila (93 apariciones), Presa Centenario (55 apariciones y 2 de los 49 clics, en la posición 3.5 para su nombre) y el Parador Artesanal (65). `/lugar/la-pila` también acababa en 404.
+2. **Los hoteles son la mayor oportunidad.** `/lugares/hospedaje/con-alberca` es la página con más apariciones (231) y no tiene un solo clic (posición 10.5). La gente agrega "climatizada" (unas 80 apariciones en la posición 8 a 11), "aguas termales" o "alberca termal" (unas 45), "jacuzzi", "pozas privadas", "spa" y "pet friendly".
+3. **Búsquedas en español que caen en páginas en inglés** ("hotel spa en tequisquiapan" → `/en/places/where-to-stay/with-spa`, y varias fichas). El hreflang está bien puesto; Google lo corrige solo conforme rastrea. Solo se vigila.
+4. **Los 404 con apariciones son los esperados:** "festival del globo 2027" (55, buscan el de León), Festival del Vino Joven y Spa Azteca.
+
+### Lo que se hizo (desplegado el 20 nov)
+
+| # | Tarea | Detalle |
+|---|---|---|
+| 4.1 | Reactivar Parque La Pila | Tres fotos del propio parque en Commons (Feria del Queso y el Vino, 2011). De vuelta en las guías de fin de semana y Navidad, con el redirect `la-pila → parque-la-pila`. SQL: `database/databasefix_reactiva_parque_la_pila_2026-11-20.sql` |
+| 4.2 | Página "hoteles con alberca climatizada" | `web/lib/tipos.ts`, 9 hoteles. La de alberca y esta se enlazan entre sí en su introducción |
+| 4.3 | Página "hoteles con pozas privadas" | 4 hoteles; la de jacuzzi la enlaza |
+| 4.4 | Títulos y descripciones de hoteles | El `<title>` lleva el número ("45 hoteles con alberca en Tequisquiapan") con `metaTitle`; la descripción cuenta lo que hay ("9 con alberca climatizada y 3 techada") con `has()`. También la descripción de `/lugares/hospedaje` |
+| 4.5 | Enlaces desde las fichas | Bloque "Más lugares así" con las páginas por tipo y por necesidad donde sale el lugar, y el tipo en las migas. Antes esas páginas solo se enlazaban desde la categoría |
+| 4.6 | Datos estructurados | `ItemList` y `BreadcrumbList` en las categorías; `FAQPage` en `/guia-practica` con las tarjetas de cómo llegar y las preguntas; `hasMap` y `petsAllowed` en las fichas. Las fichas ya tenían horario, precio, fotos, amenidades y `sameAs` |
+
+Sobre `FAQPage`: desde 2023 Google solo muestra el resultado enriquecido de preguntas a sitios de gobierno y de salud, así que no hay que esperar el desplegable en Google. Sirve para Bing y para los asistentes que leen datos estructurados.
+
+### 4.7 PageSpeed por API (20 nov 2026)
+
+Se creó una clave de API de PageSpeed Insights en el proyecto `tequis-magico` (fuera del repo, en `~/.config/tequis/psi-key.txt`) y el script `deploy/psi-report.mjs`. La primera medición encontró que el elemento más grande de cada página esperaba a JavaScript y que cada página precargaba fotos de otras. El diagnóstico, las tareas, lo que se descartó y las tablas de antes y después están en [`plan-rendimiento-2026-11.md`](plan-rendimiento-2026-11.md).
+
+### Pendiente
+
+- **Presa Centenario y Parador Artesanal:** no existe ninguna foto suya con licencia libre (Commons por nombre y por coordenadas, Openverse, Flickr CC), y el Facebook del Parador no tiene fotos reales. Se reactivan con una foto propia.
+- **Hoteles con agua termal:** unas 45 apariciones al mes y ningún hotel marcado, porque no hay fuente. Al revisar cada hotel (`docs/datos/hoteles-revision-2026-11.md`), si su web dice que el agua es termal, marcar la amenidad; con dos hoteles se puede abrir la página.
+- **Menús:** "menú de el maravillas" y "menú de quilombo grill" (unas 25 apariciones). No tenemos menús; habría que enlazar el del negocio cuando lo publique en su web.
+- **PageSpeed y CrUX por API:** sin llave, la cuota compartida se agota. Hace falta una llave de API en el proyecto `tequis-magico` de Google Cloud (la cuenta de servicio solo lee Search Console).
+- Las metas de la sección 3 se miden el 7 de diciembre. A la tabla se suman: `/lugares/hospedaje/con-alberca` (231 apariciones, 0 clics, posición 10.5 → al menos 3 clics) y "hotel con alberca climatizada en tequisquiapan" (posición 8.6 → 6 o mejor, en la página nueva).
+
+
+## 5. Revisión del 22 de noviembre de 2026
+
+Reportes con `node deploy/gsc-report.mjs --inspect`, `--days 7` (datos hasta el 20 nov) y `node deploy/psi-report.mjs --runs 3`. Todavía no es la medición del 7 de diciembre: los cambios del 20 nov llevan dos días.
+
+### Cómo va
+
+| Indicador | 7–13 nov | 14–20 nov |
+|---|---|---|
+| Apariciones | 1,985 | 4,111 |
+| Clics | 19 | 41 |
+| CTR | 1.0 % | 1.0 % |
+| Posición media | 13.7 | 10.5 |
+
+En 28 días (24 oct – 20 nov): 6,517 apariciones, 67 clics. En celular la posición es 8.6 y ahí está el 75 % de las apariciones; en escritorio, 17.6.
+
+| Meta de la sección 3 | Al 20 nov (7 días) | Meta al 7 dic |
+|---|---|---|
+| CTR del sitio | 1.0 % | ≥ 2 % |
+| "parque la pila" | 11.9 | ≤ 8 |
+| "eventos en tequisquiapan este fin de semana" | 8.4, 0 clics | ≥ 1 clic |
+| `/lugares/hospedaje/con-alberca` | 240 apariciones, 0 clics, posición 11.0 | ≥ 3 clics |
+| "hotel con alberca climatizada en tequisquiapan" | 7.3, todavía en `/con-alberca` | ≤ 6, en la página nueva |
+
+Las URLs clave siguen en "Enviada e indexada" con nuestra canónica, salvo las dos páginas nuevas del 20 nov (`/con-alberca-climatizada` y `/con-pozas-privadas`): "Descubierta: actualmente sin indexar". Las dos responden 200. Sitemap: 424 URLs, sin errores. Parque La Pila, reactivado el 20 nov, ya tuvo 52 apariciones en la semana (posición 10.5).
+
+**PageSpeed** (mediana de 3): en celular todas las páginas dan 95 o más (hospedaje 93 → 97, guía de balnearios 88 → 97, `/en` 93 → 100) y en escritorio 99 o más; accesibilidad, prácticas y SEO en 100. La velocidad ya no es lo que frena. Lo único raro: el LCP de la portada en celular pasó de 1.4 s a 2.0 s (el párrafo de la introducción tarda 2.4 s en pintarse; en `/en`, con el mismo párrafo, 0.2 s). Con 95 de calificación no urge; confirmar con `--runs 5` antes de tocar nada.
+
+### Hallazgos
+
+1. **El problema es el clic, no la posición ni la velocidad.** Hay una docena de páginas en la primera página de Google sin ningún clic: La Vega (120 apariciones en 28 días, posición 8.3), Quinta Los Vela, Gorditas Las Crucitas, Chiltepín, Madre Selva, Il Sapore, `/lugares/hospedaje/romanticos` y `/con-jacuzzi`. Para el nombre de un negocio, Google suele poner arriba su ficha de Maps y su web, así que parte de esto no se va a mover.
+2. **La gente busca fotos de La Vega** ("balneario la vega fotos", "fotos de balneario la vega": 11 apariciones), y su ficha tiene 2. Su web propia (`balneariolavega.mx`) es fuente válida para más.
+3. **Los títulos de cuatro lugares de la ruta decían un municipio que no es.** Freixenet México, Bodegas De Cote y Viñedos Azteca están en Ezequiel Montes y la quesería Finca VAI en Colón, pero el `<title>` y la descripción de la ficha decían "… en Tequisquiapan" (`lugar/[slug]/page.tsx`, `generateMetadata` y `metaDescription`). El JSON-LD sí usa `localityOf`.
+4. **Hay títulos de ficha que repiten la palabra:** "Balneario La Vega · Balneario en Tequisquiapan".
+5. **`/lugares/experiencias/balnearios` tiene solo 3 lugares** (La Vega, El Oasis, Termas del Rey) y es la página de "balnearios en tequisquiapan" (posición 10–12) y de "aguas termales" (18–23). Ahí está la mayor parte de lo que se busca sobre balnearios, con un listado muy corto. No es un hueco de datos: son los tres balnearios que hay en el municipio.
+6. **`/en/travel-tips` sale para búsquedas de traslados en inglés** desde la CDMX ("drop off service…", "door to door shuttle…": unas 120 apariciones), pero en la posición 57–90. Quien busca eso quiere contratar un servicio; no se persigue.
+7. **`/evento/festival-del-globo`** sigue con 182 apariciones y da 404, como se esperaba (buscan el de León).
+
+### Propuestas
+
+| # | Tarea | Tipo | Detalle |
+|---|---|---|---|
+| 5.1 | Municipio real en el título y la descripción de las fichas | Código | **Hecho y desplegado el 22 nov.** `metaTitle` y `metaDescription` de `lugar/[slug]/page.tsx` usan `localityOf(place.address)`: "Freixenet México · Viñedo en Ezequiel Montes", y la descripción dice "Viñedo en Ezequiel Montes, Querétaro, cerca de Tequisquiapan". Afecta a 3 viñedos y una quesería |
+| 5.2 | No repetir la subcategoría en el título si el nombre ya la trae | Código | **Hecho y desplegado el 22 nov.** "Balneario La Vega en Tequisquiapan" en vez de "Balneario La Vega · Balneario en Tequisquiapan"; si el nombre también trae el pueblo ("Hotel Río Tequisquiapan"), queda solo el nombre. Cambia el título de 65 de las 172 fichas, casi todas hoteles |
+| 5.3 | Más fotos de La Vega | Datos | Solo de su propia web (`balneariolavega.mx`), anotadas en `docs/datos/creditos-imagenes.md` |
+| 5.4 | Más balnearios | Datos | **Descartado (22 nov):** no hay más balnearios en Tequisquiapan que los tres que ya están. La página se queda con esos |
+| 5.5 | Pedir la indexación de las dos páginas nuevas | Manual | En Search Console, "Inspeccionar URL" → "Solicitar indexación" para `/con-alberca-climatizada` y `/con-pozas-privadas`. El API de la cuenta de servicio solo lee |
+| 5.6 | Seguir la revisión de hoteles | Datos | Cada hotel con fotos propias y `content_verified` vuelve a entrar al índice y refuerza `/con-alberca`, la página con más apariciones (`docs/datos/hoteles-revision-2026-11.md`) |
+
+## 6. Revisión del 26 de noviembre de 2026: cómo llegar a más gente
+
+Reportes con `node deploy/gsc-report.mjs --inspect` (28 días, 28 oct – 24 nov), `--days 7`, consultas propias al API de Search Console, `node deploy/psi-report.mjs --mobile --runs 3` y una búsqueda `site:` en Bing.
+
+### Cómo va
+
+| Indicador | Valor |
+|---|---|
+| 28 días | 9,094 apariciones, 91 clics, CTR 1.0 %, posición 11.6 |
+| Semana 18–24 nov contra la anterior | 4,100 contra 3,821 apariciones (+7 %); 45 contra 32 clics |
+| Por semana (lun) | 2 nov: 833 · 9 nov: 3,038 · 16 nov: 4,010 |
+| Celular / escritorio | 6,962 apariciones en posición 8.4 / 2,090 en 22.1 |
+| Páginas con apariciones | 425 (177 fichas) |
+| Inglés (`/en`) | 165 páginas, 857 apariciones, 6 clics |
+| Indexación | Las URLs clave en "Enviada e indexada"; `/con-pozas-privadas` ya entró; `/con-alberca-climatizada` sigue "Descubierta: sin indexar" |
+
+CTR por posición (búsquedas con datos): 1–3: 3.8 %; 4–5: 2.1 %; **6–10: 0.7 %**; 11–20: 0.1 %; 21+: 0.
+
+### Hallazgos
+
+1. **El sitio no existe en Bing.** `site:tequismagico.com` en Bing no da ningún resultado. Bing es el índice de ChatGPT (búsqueda), Copilot, DuckDuckGo, Yahoo y Ecosia: hoy nadie que pregunte a un asistente "qué hacer en Tequisquiapan" puede llegar a nosotros por ahí.
+2. **Salimos para lo específico y no para lo grande.** Las fichas y las páginas por tipo están en la posición 5–12, pero las búsquedas generales, que son las que traen gente, están lejos: "tequisquiapan" (portada en la 56–61), "qué hacer en tequisquiapan" (27), "hoteles en tequisquiapan" (25), "restaurantes en tequisquiapan" (23), "donde comer en tequisquiapan" (19). No es un problema de títulos: los de la portada, hospedaje y gastronomía ya dicen eso. Es autoridad: el dominio tiene un mes y casi nadie lo enlaza.
+3. **En la posición 6–10 casi nadie hace clic (0.7 %).** Buena parte son búsquedas del nombre de un negocio, donde Google pone arriba su ficha de Maps y su web. Eso no se cambia. Donde sí se puede: `/lugares/hospedaje/con-alberca` (390 apariciones, posición 11.5, 0 clics), balnearios (161, 12.7, 0), `/guias/pena-de-bernal` (154, 9.3, 0) y mercados (102, 9.1, 0).
+4. **Los eventos son lo que mejor convierte** (Villa Navideña 5.9 %, `/eventos` 3.1 %), y el calendario solo tiene 8.
+5. **Se busca el horario del mercado** ("mercado de artesanías tequisquiapan horario", posición 11) y "tequisquiapan a peña de bernal" (posición 7): las dos páginas responden, pero el título no lo dice.
+6. **No hay analítica en el sitio.** Solo vemos lo que llega desde Google; no sabemos cuánta gente entra por redes, por la app o directo, ni qué hace adentro.
+7. **Las fichas se volvieron lentas en celular.** PageSpeed (mediana de 3): `/lugar/plaza-miguel-hidalgo` 81, con LCP de 4.5 s (la foto tarda 2 s en pintarse después de cargar); el 22 nov daba 98 y 2.3 s. `/lugar/chiltepin` dio 83 (4.3 s) y `/lugar/balneario-la-vega` 100 (1.9 s), una corrida cada una. Las demás plantillas siguen en 92–99. Las fichas son el 55 % de las apariciones.
+
+### Propuestas
+
+| # | Tarea | Quién | Detalle |
+|---|---|---|---|
+| 6.1 | Dar de alta el sitio en Bing | Dueño (5 min) | Bing Webmaster Tools → "Importar desde Google Search Console". Trae el sitemap y la verificación. Requiere iniciar sesión con su cuenta, por eso no lo puede hacer el asistente |
+| 6.2 | IndexNow | Código | Archivo de llave en `web/public/` y un paso en `deploy/deploy.sh web` que avise a IndexNow (Bing, Yandex, Seznam, Naver) de las URLs del sitemap. Así Bing se entera de cada lugar nuevo el mismo día |
+| 6.3 | Enlaces desde los negocios | Campaña | En las respuestas de la campaña de correos, ofrecer gratis un enlace "Encuéntranos en Tequis Mágico" a su ficha (para su página, su Linktree o su bio de Instagram). Es la forma más directa de ganar autoridad para las búsquedas generales. También pedir a tequis.travel y a queretaro.travel que enlacen la guía, y enlazarla desde hospedajevillacampestre.com y el portafolio |
+| 6.4 | Revisar por qué las fichas tardan | Código | Comparar con lo que se hizo en [`plan-rendimiento-2026-11.md`](plan-rendimiento-2026-11.md); hay cambios sin commit en `lugar/[slug]/page.tsx` y `LcpImage.tsx` |
+| 6.5 | Títulos que contesten lo que se busca | Código | `/guias/pena-de-bernal`: decir la distancia y "desde Tequisquiapan" al principio. `/lugares/compras/mercados`: "Mercados de artesanías en Tequisquiapan: horarios…". H1 de gastronomía y hospedaje alineados con lo que se busca ("Dónde comer…", "Hoteles…") |
+| 6.6 | Más eventos con fuente | Datos | Son las páginas con mejor CTR. Faltan Reyes (6 ene), la Candelaria, Carnaval, Semana Santa y las vendimias de los viñedos, con fechas confirmadas |
+| 6.7 | Pedir indexación de `/con-alberca-climatizada` | Dueño | Search Console → Inspeccionar URL → Solicitar indexación |
+| 6.8 | Analítica propia | Decisión | Umami o Plausible en el VPS, sin cookies (no pide aviso). Para saber cuánta gente llega por redes, por la app o directo. Hay que mencionarlo en el aviso de privacidad |
+
+Lo que se sigue sin perseguir: traslados desde la CDMX en inglés, "festival del globo 2027" y las búsquedas del nombre de un negocio, donde gana su ficha de Maps.
+
+La medición de la sección 3 sigue el 7 de diciembre.
+
+### Plan de trabajo (26 nov 2026)
+
+El dueño pidió hacer todo lo que no depende de él. Lo suyo: 6.1 (Bing), 6.7 (solicitar indexación) y la decisión de 6.8 (analítica).
+
+| Paso | Tarea | Estado |
+|---|---|---|
+| P1 | Fichas lentas (6.4): AVIF en el optimizador de imágenes. La foto principal de la Plaza es vertical (1920×2560) y se recorta a 4:3, así que en celular baja 152 kB en WebP; en AVIF, unos 90 kB. Next ya ajusta la calidad de AVIF (×50/80) | **Hecho y desplegado el 26 nov.** `formats: ['image/avif', 'image/webp']` en `web/next.config.ts`. La foto de la Plaza en celular: 74 kB en AVIF contra 153 kB en WebP. Generar una AVIF nueva tarda de 0.5 a 1 s en el VPS (1 CPU), y 11 s la primera de esa foto grande; por eso tras el despliegue se pidió en AVIF la foto principal de cada página del sitemap |
+| P2 | IndexNow (6.2): llave en `web/public/`, `deploy/indexnow.mjs` con las URLs del sitemap y llamada al final de `deploy/deploy.sh web` | **Hecho el 26 nov.** Llave `e606765f023dd63a214b3f5abbf9a76a` (pública por diseño). El primer envío dio 403 "SiteVerificationNotCompleted": IndexNow tarda en validar una llave nueva. Ver P6 |
+| P3 | Títulos (6.5): Peña de Bernal con la distancia, mercados con "horarios", H1 de hospedaje y gastronomía como se busca | **Hecho y desplegado el 26 nov.** `metaTitle` opcional en las guías ("De Tequisquiapan a la Peña de Bernal: 40 minutos, cómo subir y qué comer"); mercados: "…: horarios y cómo llegar" (los tres tienen horario); H1 "Hoteles en Tequisquiapan" y "Dónde comer en Tequisquiapan", y en inglés |
+| P4 | Eventos (6.6): corregir la hora de Año Nuevo en la Plaza (guardada en UTC) y dar de alta el Desfile Navideño del 18 dic si hay foto real del desfile. Reyes, Candelaria, Carnaval, Semana Santa y vendimias no tienen fecha 2027 confirmada: quedan pendientes | **No se hizo.** La hora de Año Nuevo no se arregla con datos: `events.start_date` es `timestamp` sin zona y la web toma solo la fecha; guardarla en UTC (04:00 del 1 ene) cambiaría la fecha que muestra la web. Hay que corregir cómo el API y la app manejan la zona horaria. El Desfile Navideño (18 dic, 19:00, AlertaQro) necesita una foto real del desfile del Municipio o del DIF estatal; la búsqueda dentro de la página del Municipio en Facebook no está disponible y queda revisar a mano sus publicaciones de dic 2025 |
+| P5 | Enlaces (6.3): ofrecer el enlace "Encuéntranos en Tequis Mágico" en las respuestas de la campaña | **Hecho el 26 nov.** Texto y código del enlace al final de `docs/negocio/campana-correos-mensajes.md`; regla en `guia-diagnostico-y-oferta.md` |
+| P6 | Compilar, desplegar, avisar a IndexNow, calentar la caché de imágenes AVIF y volver a medir con PageSpeed | **Hecho el 26 nov.** Compilado y desplegado; IndexNow respondió 200 con las 424 URLs (al segundo intento). Se generaron en AVIF 489 fotos principales (8 min). PageSpeed celular, mediana de 3, antes → después: Plaza Miguel Hidalgo 81 → 95 (LCP 4.5 → 2.9 s, 853 → 690 kB), Chiltepín 83 → 98 (4.3 → 2.4 s), Balneario La Vega 100 → 99, `/lugares/hospedaje` 92 → 97 (1,359 → 1,039 kB), `/con-alberca` 97 → 97 (1,225 → 882 kB), portada 94 → 98 (941 → 769 kB) |
+| P7 | Bitácora, estados de esta tabla y notas en `CLAUDE.md` | **Hecho el 26 nov.** Bitácora (entrada y cuatro pendientes nuevos), esta tabla y dos notas en `CLAUDE.md` (IndexNow y AVIF) |
+

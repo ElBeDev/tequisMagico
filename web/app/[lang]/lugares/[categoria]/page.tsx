@@ -2,9 +2,10 @@ import type { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { Fragment, Suspense } from 'react';
 import Link from 'next/link';
-import { CATEGORIES, PLACE_CATEGORIES, SECTION_OF_CATEGORY, categoryFromSlug, categoryInfo, getPlaces, subcategoriesOf, toSummary, type PlaceCategory } from '@/lib/data';
-import { LANGS, alternates, href, langOf } from '@/lib/i18n';
+import { CATEGORIES, PLACE_CATEGORIES, SECTION_OF_CATEGORY, SITE_URL, categoryFromSlug, categoryInfo, getPlaces, subcategoriesOf, toSummary, type PlaceCategory } from '@/lib/data';
+import { LANGS, alternates, href, langOf, type Lang } from '@/lib/i18n';
 import { activeTypePages, isNeedPage, typePageByKey } from '@/lib/tipos';
+import { JsonLd } from '@/components/Cards';
 import { CategoryTabs, PlaceGrid } from '@/components/PlaceGrid';
 import PlaceExplorer from '@/components/PlaceExplorer';
 import { PageIntro } from '@/components/Section';
@@ -39,6 +40,13 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/lugares/[c
       };
 }
 
+// El encabezado de la página con las palabras con que se busca: "hoteles en tequisquiapan" y "dónde
+// comer en tequisquiapan" (Search Console, nov 2026), no "Hospedaje" ni "Gastronomía".
+const H1: Record<Lang, Partial<Record<PlaceCategory, string>>> = {
+  es: { hospedaje: 'Hoteles en Tequisquiapan', gastronomia: 'Dónde comer en Tequisquiapan' },
+  en: { hospedaje: 'Hotels in Tequisquiapan', gastronomia: 'Where to eat in Tequisquiapan' },
+};
+
 // Títulos con las palabras con que la gente busca en Google ("dónde comer en tequisquiapan",
 // "restaurantes en tequisquiapan", "balnearios tequisquiapan"; Search Console, nov 2026). Solo
 // nombran tipos de lugar que hay en el listado: si cambia lo que hay, cámbialos (no hay museo
@@ -60,7 +68,8 @@ const SEO: Record<'es' | 'en', Partial<Record<PlaceCategory, Seo>>> = {
     },
     hospedaje: {
       title: 'Hoteles en Tequisquiapan: dónde hospedarse',
-      description: (n) => `${n} hoteles y hoteles boutique en Tequisquiapan, Querétaro, con ubicación en el mapa y cómo llegar.`,
+      // Nombra lo que la gente agrega al buscar hotel (Search Console, nov 2026); cada cosa tiene su página por necesidad en lib/tipos.ts.
+      description: (n) => `${n} hoteles, hoteles boutique y cabañas en Tequisquiapan, Querétaro: con alberca, jacuzzi, spa, pet friendly o en el centro. Con fotos, teléfono, web y mapa.`,
     },
     compras: {
       title: 'Mercados, artesanías y cestería en Tequisquiapan',
@@ -82,7 +91,7 @@ const SEO: Record<'es' | 'en', Partial<Record<PlaceCategory, Seo>>> = {
     },
     hospedaje: {
       title: 'Hotels in Tequisquiapan: where to stay',
-      description: (n) => `${n} hotels and boutique hotels in Tequisquiapan, Querétaro, Mexico, with a map and directions.`,
+      description: (n) => `${n} hotels, boutique hotels and cabins in Tequisquiapan, Querétaro, Mexico: with a pool, hot tub, spa, pet-friendly or downtown. Photos, phone, website and map.`,
     },
     compras: {
       title: 'Markets, crafts and basketry in Tequisquiapan',
@@ -114,9 +123,30 @@ export default async function CategoriaPage({ params }: PageProps<'/[lang]/lugar
     }),
   );
 
+  const title = H1[lang][category] ?? (lang === 'en' ? `${c.label} in Tequisquiapan` : `${c.label} en Tequisquiapan`);
+  // Migas y lista para Google, igual que en las páginas por tipo.
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: lang === 'en' ? 'Places' : 'Lugares', item: `${SITE_URL}${href(lang, '/lugares')}` },
+        { '@type': 'ListItem', position: 2, name: c.label, item: `${SITE_URL}${href(lang, `/lugares/${c.slug}`)}` },
+      ],
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: title,
+      numberOfItems: places.length,
+      itemListElement: places.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.name, url: `${SITE_URL}${href(lang, `/lugar/${x.slug}`)}` })),
+    },
+  ];
+
   return (
     <>
-      <PageIntro title={lang === 'en' ? `${c.label} in Tequisquiapan` : `${c.label} en Tequisquiapan`}>
+      <JsonLd data={jsonLd} />
+      <PageIntro title={title}>
         {c.blurb}
         {types.length > 0 && (
           // Links a las páginas por tipo (lib/tipos.ts): así Google las encuentra desde la categoría.
@@ -152,6 +182,8 @@ export default async function CategoriaPage({ params }: PageProps<'/[lang]/lugar
       <div className="frame">
         <CategoryTabs places={all} active={category} lang={lang} />
         <div className="mt-10">
+          {/* Las tarjetas llevan <h3>: sin este título, saltarían del <h1> al <h3>. */}
+          <h2 className="sr-only">{lang === 'en' ? 'List of places' : 'Lista de lugares'}</h2>
           {places.length > 0 ? (
             <Suspense fallback={<PlaceGrid places={places} lang={lang} reveal={false} className="mt-12" />}>
               <PlaceExplorer places={places} lang={lang} typeLinks={typeLinks} />

@@ -1,6 +1,12 @@
 # Tequisquiapan Mágico - App iOS
 
-## 🎉 Estado Actual: MVP Base Funcional
+## Estado actual (26 nov 2026): lista para el App Store
+
+La app se rediseñó con el diseño de la web y comparte su contenido: lugares y eventos del API del panel, y portada, guías, rutas y créditos de `tequismagico.com/api/app`. Pestañas: Inicio, Explorar (lista o mapa), Eventos, Mi viaje y Más. Se quitó lo que Apple rechazaría (premium de mentira, pantallas vacías, calificaciones inventadas, textos legales con `[placeholders]`) y se agregaron el manifiesto de privacidad, el aviso de cifrado y "solo iPhone". **Pasos para subirla y texto de la ficha: [`app-store.md`](app-store.md).**
+
+Lo de abajo es el historial del MVP; donde choque con este resumen, manda este resumen.
+
+## 🎉 Estado anterior: MVP Base Funcional
 
 ### ✅ Lo que ya está listo:
 
@@ -173,7 +179,7 @@ Tequis Magico/                        # raíz del repo interno (junto al .xcodep
 - [x] Sitio web público a la par de la app: captar turistas desde Google antes del viaje, cubrir Android y darle a cada negocio una página indexable (lo que hace que pague un plan). **En línea en https://tequismagico.com desde el 1 nov 2026** (`web/`). Lee el mismo API que la app. Ver [`../web/plan-sitio-web.md`](../web/plan-sitio-web.md) y [`../web/bitacora.md`](../web/bitacora.md); la propuesta de negocio original está en [`../negocio/propuesta-sitio-web.md`](../negocio/propuesta-sitio-web.md)
 - [ ] Link del App Store en `/app` cuando se publique la app
 - [x] Rediseño de la web (2 nov 2026): buscador, mega menú, "Explora" con lista + mapa, "Mi viaje" (favoritos en el navegador con ruta a Google Maps), pueblos cercanos y diseño con las reglas de tasteskill. Ver [`../web/bitacora.md`](../web/bitacora.md) §8–10
-- [ ] Quitar `rating`/`reviews_count` también de la app (la web no los muestra porque no son reseñas reales)
+- [x] Quitar `rating`/`reviews_count` también de la app (26 nov 2026)
 
 ---
 
@@ -278,10 +284,10 @@ Tequis Magico/                        # raíz del repo interno (junto al .xcodep
 - Convención de trabajo: los cambios de la app iOS se hacen directo en estos archivos de Xcode; los del panel se manejan como cualquier proyecto Next.js normal en `web-admin/`
 
 ### Para Producción:
-1. **Cuenta de Apple Developer** ($99/año)
+1. **Cuenta de Apple Developer** ($99/año) — pasos completos en [`app-store.md`](app-store.md)
 2. **Certificados y provisioning profiles**
 3. **App Store Connect setup**
-4. **Privacy Policy y Terms of Service** — hay borrador (ver Legal), falta que las revise un abogado y llenar los `[placeholders]`
+4. [x] **Privacy Policy y Terms of Service** — el mismo texto que la web (`/privacidad`, `/terminos`), sin placeholders. Conviene que lo revise un abogado
 5. **App Review guidelines compliance**
 6. Revisar que el VPS aguante el tráfico real (hoy es la única fuente de datos de la app)
 7. [x] Ícono de app: el Globo, en sus tres apariencias (ver [`../marca/README.md`](../marca/README.md))
@@ -289,8 +295,8 @@ Tequis Magico/                        # raíz del repo interno (junto al .xcodep
 9. Sin tests ni accesibilidad (VoiceOver/Dynamic Type) — no bloquea un MVP/TestFlight con pocos usuarios, pero sí conviene antes de un lanzamiento público más grande
 
 ### Legal:
-- [x] Términos y condiciones — **borrador** en `ViewsLegalViews.swift` (`LegalTermsView`), visible en Perfil. ⚠️ No es asesoría legal, tiene `[placeholders]` por llenar (nombre del responsable, contacto) y falta que un abogado lo revise antes de publicar.
-- [x] Política de privacidad (LFPDPPP México) — mismo archivo, `LegalPrivacyView`, mismo disclaimer que arriba.
+- [x] Términos de uso — `ViewsLegalViews.swift` (`LegalTermsView`), en Más, con el mismo texto que `/terminos` de la web.
+- [x] Aviso de privacidad (LFPDPPP México) — mismo archivo, `LegalPrivacyView`, con el texto de `/privacidad` de la web.
 - [ ] Contrato de suscripción para negocios — pendiente hasta que exista el cobro real (Fase 2, al final)
 - [ ] Registrar marca "Tequisquiapan Mágico" — esto es un trámite ante el IMPI, no es algo que se resuelva con código; te toca a ti directamente
 

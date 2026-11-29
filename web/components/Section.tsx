@@ -41,7 +41,7 @@ export function PageIntro({ title, lead, children }: { title: string; lead?: Rea
     <div className="frame pb-14 pt-40 sm:pt-48">
       <h1 data-split="lines" className="display max-w-[14ch]">{title}</h1>
       {(lead || children) && (
-        <div data-reveal="up" className="mt-8 max-w-[52ch] text-lead leading-snug">
+        <div data-reveal="up" data-lcp className="mt-8 max-w-[52ch] text-lead leading-snug">
           {lead}
           {children}
         </div>

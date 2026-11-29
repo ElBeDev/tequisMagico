@@ -14,10 +14,16 @@ import { EASE, SPLIT_CLASSES, SPLIT_HIDDEN, ScrollTrigger, SplitText, gsap, pref
  *   data-parallax="0.2"    se desplaza en vertical más lento/rápido que el scroll
  *   data-parallax-x="-0.2" igual pero en horizontal
  *   data-draw              los <path> dentro se dibujan al entrar
+ *   data-lcp               junto a data-reveal, en el elemento más grande de la primera pantalla (el
+ *                          LCP): en la primera carga no se oculta ni se anima, para que se pinte sin
+ *                          esperar a este JS; al navegar dentro del sitio se anima como los demás
  *
  * El CSS los oculta antes del primer pintado solo si hay JS y movimiento (clase `motion`
  * en <html>, puesta por el script de layout.tsx); si algo falla, ese script los muestra.
  */
+// La primera vez que corre es la carga de la página; las siguientes, navegación dentro del sitio.
+let landed = false;
+
 export default function Reveals() {
   const pathname = usePathname();
 
@@ -34,13 +40,18 @@ export default function Reveals() {
       // animar: un ScrollTrigger `once` ahí mide 0, se dispara y se borra a media actualización
       // de ScrollTrigger, que entonces truena con "Cannot read properties of undefined (reading 'end')".
       const rendered = (el: Element) => el.getClientRects().length > 0;
+      const firstLoad = !landed;
+      landed = true;
+      // En la primera carga, lo marcado con data-lcp ya está pintado: no se toca.
+      const settled = (el: Element) => firstLoad && el.hasAttribute('data-lcp');
 
-      // Entrada suave del contenido nuevo al navegar.
-      gsap.fromTo('main', { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.6, ease: 'power1.out' });
+      // Entrada suave del contenido nuevo al navegar. En la primera carga no: ocultaría un momento
+      // lo que ya se veía (el texto y la foto con data-lcp, las pestañas, las tarjetas).
+      if (!firstLoad) gsap.fromTo('main', { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.6, ease: 'power1.out' });
 
       // up / fade: en lotes, para que una cuadrícula entre escalonada.
       for (const kind of ['up', 'fade'] as const) {
-        const all = gsap.utils.toArray<HTMLElement>(`[data-reveal="${kind}"]`);
+        const all = gsap.utils.toArray<HTMLElement>(`[data-reveal="${kind}"]`).filter((el) => !settled(el));
         const els = all.filter(rendered);
         // `fade` solo toca la opacidad: si GSAP anima `y`, borra el `translate` de Tailwind del
         // elemento (p. ej. el contorno desplazado de los marcos en arco).
@@ -65,6 +76,7 @@ export default function Reveals() {
 
       gsap.utils.toArray<HTMLElement>('[data-reveal="image"]').forEach((el) => {
         const img = el.querySelector('img');
+        if (settled(el)) return;
         gsap.set(el, { autoAlpha: 1 });
         if (!rendered(el)) return;
         const tl = gsap.timeline({ scrollTrigger: { trigger: el, start: 'top 90%', once: true } });

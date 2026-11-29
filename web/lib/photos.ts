@@ -62,6 +62,10 @@ export const PHOTOS = {
   mercadoTelesforoTrejo: commons('Mercado_de_artesanías_de_Tequisquapan._-_panoramio.jpg', 'Interior del Mercado Artesanal Telésforo Trejo', 'ArCaRa', 'CC BY 3.0'),
   mercadoMunicipal: commons('InsideMarketTequis.jpg', 'Interior del Mercado Guadalupano Municipal', 'Thelmadatter', 'CC BY-SA 3.0'),
   mercadoMunicipalPuestos: commons('MunicipalMarketTequis.jpg', 'Puestos del Mercado Guadalupano Municipal', 'Thelmadatter', 'CC BY-SA 3.0'),
+  // Parque La Pila (20 nov 2026): las tres fotos de su ficha, tomadas en el parque durante la Feria del Queso y el Vino de 2011.
+  parqueLaPila: commons('FeriaQuesoVino27.jpg', 'Parque La Pila durante la Feria del Queso y el Vino (2011)', 'AlejandroLinaresGarcia', 'CC BY-SA 3.0'),
+  parqueLaPilaJardin: commons('FeriaQuesoVino30.jpg', 'Jardín del Parque La Pila durante la Feria del Queso y el Vino (2011)', 'AlejandroLinaresGarcia', 'CC BY-SA 3.0'),
+  parqueLaPilaAndador: commons('FeriaQuesoVino28.jpg', 'Andador del Parque La Pila durante la Feria del Queso y el Vino (2011)', 'AlejandroLinaresGarcia', 'CC BY-SA 3.0'),
   // Ruta Histórica (19 nov 2026): fotos de la plaza, la parroquia, la Magdalena y el Centro Geográfico.
   plazaJardin: commons('Vista_del_jardin_principal_de_Tequis.jpg', 'Jardín principal de Tequis', 'A00826385 Daniela', 'CC BY-SA 4.0'),
   plazaKiosco: commons('Tequisquiapan_kiosco.jpg', 'Quiosco de la Plaza Miguel Hidalgo', 'Lunita28mx', 'CC BY 4.0'),
@@ -123,6 +127,9 @@ export const PHOTO_TITLES_EN: Record<keyof typeof PHOTOS, string> = {
   mercadoTelesforoTrejo: 'Inside the Telésforo Trejo crafts market',
   mercadoMunicipal: 'Inside the Guadalupano municipal market',
   mercadoMunicipalPuestos: 'Stalls at the Guadalupano municipal market',
+  parqueLaPila: 'Parque La Pila during the Cheese and Wine Fair (2011)',
+  parqueLaPilaJardin: 'Lawn at Parque La Pila during the Cheese and Wine Fair (2011)',
+  parqueLaPilaAndador: 'Walkway at Parque La Pila during the Cheese and Wine Fair (2011)',
   plazaJardin: 'Main garden of Tequis',
   plazaKiosco: 'Bandstand in Plaza Miguel Hidalgo',
   plazaPortales: 'Arches on the main plaza',

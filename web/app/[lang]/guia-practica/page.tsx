@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { PHOTOS } from '@/lib/photos';
-import { alternates, href, langOf } from '@/lib/i18n';
+import { alternates, href, langOf, type Lang } from '@/lib/i18n';
+import { JsonLd } from '@/components/Cards';
 import { Feature, PageHero } from '@/components/PageHero';
 import { SectionTitle } from '@/components/Section';
 
@@ -392,11 +393,63 @@ const COPY = {
   },
 };
 
+// Preguntas para los datos estructurados (FAQPage): las mismas tarjetas de "Cómo llegar" y de
+// "Preguntas antes de ir", con el encabezado escrito como la pregunta que la gente teclea ("cómo
+// llegar a tequisquiapan desde cdmx", Search Console, nov 2026). Las respuestas son el texto visible
+// de cada tarjeta, sin agregar nada. Van en el mismo orden que `routes` y por `id` de `faqs`.
+const SCHEMA_QUESTIONS: Record<Lang, { routes: string[]; faqs: Record<string, string> }> = {
+  es: {
+    routes: [
+      '¿Cómo llegar a Tequisquiapan desde la CDMX en autobús?',
+      '¿Cómo llegar a Tequisquiapan desde la CDMX en auto?',
+      '¿Cómo llegar a Tequisquiapan desde el aeropuerto?',
+      '¿Hay traslado privado de la CDMX a Tequisquiapan?',
+      '¿Cómo llegar a Tequisquiapan desde Querétaro?',
+      '¿Cómo ir de Tequisquiapan a la Peña de Bernal?',
+    ],
+    faqs: {
+      seguridad: '¿Es seguro Tequisquiapan?',
+      'sin-auto': '¿Cómo moverse en Tequisquiapan sin auto?',
+      tren: '¿El tren México–Querétaro llega a Tequisquiapan?',
+      inundaciones: '¿Se inunda Tequisquiapan?',
+    },
+  },
+  en: {
+    routes: [
+      'How do I get from Mexico City to Tequisquiapan by bus?',
+      'How do I drive from Mexico City to Tequisquiapan?',
+      'How do I get to Tequisquiapan from the airport?',
+      'Is there a private transfer from Mexico City to Tequisquiapan?',
+      'How do I get to Tequisquiapan from Querétaro?',
+      'How do I get from Tequisquiapan to the Peña de Bernal?',
+    ],
+    faqs: {
+      seguridad: 'Is Tequisquiapan safe?',
+      'sin-auto': 'How do I get around Tequisquiapan without a car?',
+      tren: 'Does the Mexico City–Querétaro train stop in Tequisquiapan?',
+      inundaciones: 'Does Tequisquiapan flood?',
+    },
+  },
+};
+
 export default async function GuiaPracticaPage({ params }: PageProps<'/[lang]/guia-practica'>) {
   const lang = langOf(await params);
   const c = COPY[lang];
+  const q = SCHEMA_QUESTIONS[lang];
+  const answer = (name: string | undefined, lines: string[]) =>
+    name ? [{ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text: lines.join(' ') } }] : [];
+  const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    inLanguage: lang === 'en' ? 'en' : 'es-MX',
+    mainEntity: [
+      ...c.routes.flatMap((r, i) => answer(q.routes[i], r.lines)),
+      ...c.faqs.flatMap((f) => answer(q.faqs[f.id], f.lines)),
+    ],
+  };
   return (
     <>
+      <JsonLd data={faqJsonLd} />
       <PageHero photo={PHOTOS.calleNinosHeroes} alt={c.heroAlt} title={c.title} lead={c.lead} />
 
       <section data-cursor-dark className="on-dark bg-green py-20 text-white" aria-label={c.jump}>

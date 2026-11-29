@@ -36,9 +36,10 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/lugares/[c
   if (!data) return {};
   const { lang, type, places } = data;
   const path = `/lugares/${CATEGORIES[type.category].slug}/${type.slug}`;
-  const description = type.description[lang](places.length);
+  const has = (feature: string) => places.filter((pl) => pl.featureKeys.includes(feature)).length;
+  const description = type.description[lang](places.length, has);
   return {
-    title: type.title[lang],
+    title: type.metaTitle?.[lang](places.length) ?? type.title[lang],
     description,
     alternates: alternates(lang, path),
     // Sin `openGraph` propio: uno aquí reemplaza al del layout y la página se queda sin og:image.
@@ -100,6 +101,8 @@ export default async function TipoPage({ params }: PageProps<'/[lang]/lugares/[c
       <div className="frame">
         <TypeTabs types={siblings} category={category} active={type.slug} lang={lang} />
         <div className="mt-10">
+          {/* Las tarjetas llevan <h3>: sin este título, saltarían del <h1> al <h3>. */}
+          <h2 className="sr-only">{lang === 'en' ? 'List of places' : 'Lista de lugares'}</h2>
           <Suspense fallback={<PlaceGrid places={places} lang={lang} reveal={false} className="mt-12" />}>
             <PlaceExplorer places={places} lang={lang} subfilters={type.keys.length !== 1} typeLinks={typeLinks} />
           </Suspense>

@@ -217,8 +217,10 @@ html.has-cursor .maplibregl-canvas-container, html.has-cursor .maplibregl-canvas
 
 /* ---------- Movimiento ---------- */
 
-/* Antes de que GSAP los tome, ocultar lo que va a entrar animado (solo con JS y movimiento). */
-html.motion:not(.motion-ready) [data-reveal],
+/* Antes de que GSAP los tome, ocultar lo que va a entrar animado (solo con JS y movimiento).
+   `data-lcp` marca el elemento más grande de la primera pantalla (el que Google mide como LCP): ese
+   no se oculta, porque entonces su pintado esperaría a que baje y corra el JavaScript. */
+html.motion:not(.motion-ready) [data-reveal]:not([data-lcp]),
 html.motion:not(.motion-ready) [data-split] {
   visibility: hidden;
 }

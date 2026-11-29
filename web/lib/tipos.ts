@@ -26,7 +26,10 @@ export type TypePage = {
   features?: string[];
   label: Record<Lang, string>;
   title: Record<Lang, string>;
-  description: Record<Lang, (n: number) => string>;
+  /** Título para Google (`<title>`), si conviene que lleve el número de lugares; el `<h1>` sigue siendo `title`. */
+  metaTitle?: Record<Lang, (n: number) => string>;
+  /** `has(amenidad)` cuenta los lugares del listado con esa amenidad o etiqueta (en español). */
+  description: Record<Lang, (n: number, has: (feature: string) => number) => string>;
   intro: Record<Lang, string>;
 };
 
@@ -157,6 +160,11 @@ export const TYPE_PAGES: TypePage[] = [
     keys: ['Mercado'],
     label: { es: 'Mercados', en: 'Markets' },
     title: { es: 'Mercados de artesanías en Tequisquiapan', en: 'Craft markets in Tequisquiapan' },
+    // Se busca "mercado de artesanías tequisquiapan horario" (Search Console, nov 2026). Los tres tienen horario.
+    metaTitle: {
+      es: () => 'Mercados de artesanías en Tequisquiapan: horarios y cómo llegar',
+      en: () => 'Craft markets in Tequisquiapan: opening hours and directions',
+    },
     description: {
       es: (n) => `${n} mercados de Tequisquiapan: artesanías, cestería y comida regional, con horarios y cómo llegar.`,
       en: (n) => `${n} markets in Tequisquiapan: crafts, basketry and regional food, with opening hours and directions.`,
@@ -291,13 +299,37 @@ export const TYPE_PAGES: TypePage[] = [
     features: ['Alberca', 'Alberca techada', 'Alberca climatizada'],
     label: { es: 'Con alberca', en: 'With a pool' },
     title: { es: 'Hoteles con alberca en Tequisquiapan', en: 'Hotels with a pool in Tequisquiapan' },
+    // Es la página con más apariciones en Google y sin un solo clic (231 en 28 días, posición 10.5;
+    // Search Console, 20 nov 2026). El número y lo que la gente agrega al buscar ("climatizada",
+    // "cabañas con alberca") van en el título y la descripción, contados del listado.
+    metaTitle: { es: (n) => `${n} hoteles con alberca en Tequisquiapan`, en: (n) => `${n} hotels with a pool in Tequisquiapan` },
     description: {
-      es: (n) => `${n} hoteles y cabañas con alberca en Tequisquiapan, Querétaro, con mapa, teléfono y web.`,
-      en: (n) => `${n} hotels and cabins with a pool in Tequisquiapan, Querétaro, with a map, phone and website.`,
+      es: (n, has) => `${n} hoteles y cabañas con alberca en Tequisquiapan, Querétaro: ${has('Alberca climatizada')} con alberca climatizada y ${has('Alberca techada')} techada. Con fotos, teléfono, web y mapa.`,
+      en: (n, has) => `${n} hotels and cabins with a pool in Tequisquiapan, Querétaro: ${has('Alberca climatizada')} with a heated pool and ${has('Alberca techada')} with an indoor one. Photos, phone, website and map.`,
     },
     intro: {
-      es: 'Hoteles con alberca en Tequis. Solo los marcamos cuando el hotel lo dice en su propia web.',
-      en: 'Hotels with a pool in Tequis. We only list a pool when the hotel says so on its own website.',
+      es: 'Hoteles con alberca en Tequis. Solo los marcamos cuando el hotel lo dice en su propia web. Si la quieres templada, ve los [hoteles con alberca climatizada](/lugares/hospedaje/con-alberca-climatizada).',
+      en: 'Hotels with a pool in Tequis. We only list a pool when the hotel says so on its own website. If you want warm water, see the [hotels with a heated pool](/lugares/hospedaje/con-alberca-climatizada).',
+    },
+  },
+  {
+    // "hotel con alberca climatizada en tequisquiapan" y variantes: unas 80 apariciones en 28 días en la
+    // posición 8 a 11, todas en la página general de alberca (Search Console, 20 nov 2026).
+    slug: 'con-alberca-climatizada',
+    slugEn: 'with-heated-pool',
+    category: 'hospedaje',
+    keys: [],
+    features: ['Alberca climatizada'],
+    label: { es: 'Con alberca climatizada', en: 'With a heated pool' },
+    title: { es: 'Hoteles con alberca climatizada en Tequisquiapan', en: 'Hotels with a heated pool in Tequisquiapan' },
+    metaTitle: { es: (n) => `${n} hoteles con alberca climatizada en Tequisquiapan`, en: (n) => `${n} hotels with a heated pool in Tequisquiapan` },
+    description: {
+      es: (n) => `${n} hoteles y cabañas de Tequisquiapan, Querétaro, que anuncian alberca climatizada en su propia web. Con fotos, teléfono, web y mapa.`,
+      en: (n) => `${n} hotels and cabins in Tequisquiapan, Querétaro, that advertise a heated pool on their own website. Photos, phone, website and map.`,
+    },
+    intro: {
+      es: 'Hoteles que anuncian alberca climatizada en su propia web. Pregunta al reservar si la calientan todo el año: algunos solo lo hacen en temporada. Aquí están todos los [hoteles con alberca](/lugares/hospedaje/con-alberca).',
+      en: 'Hotels that advertise a heated pool on their own website. Ask when you book whether it is heated all year: some only heat it in season. Here are all the [hotels with a pool](/lugares/hospedaje/con-alberca).',
     },
   },
   {
@@ -308,6 +340,7 @@ export const TYPE_PAGES: TypePage[] = [
     features: ['Centro'],
     label: { es: 'En el centro', en: 'Downtown' },
     title: { es: 'Hoteles en el centro de Tequisquiapan', en: 'Hotels in downtown Tequisquiapan' },
+    metaTitle: { es: (n) => `${n} hoteles en el centro de Tequisquiapan`, en: (n) => `${n} hotels in downtown Tequisquiapan` },
     description: {
       es: (n) => `${n} hoteles en el centro de Tequisquiapan, a pie de la Plaza Miguel Hidalgo, con mapa y cómo llegar.`,
       en: (n) => `${n} hotels in downtown Tequisquiapan, within walking distance of Plaza Miguel Hidalgo, with a map and directions.`,
@@ -325,13 +358,33 @@ export const TYPE_PAGES: TypePage[] = [
     features: ['Jacuzzi', 'Jacuzzi privado', 'Pozas privadas'],
     label: { es: 'Con jacuzzi', en: 'With a hot tub' },
     title: { es: 'Hoteles con jacuzzi en Tequisquiapan', en: 'Hotels with a hot tub in Tequisquiapan' },
+    metaTitle: { es: (n) => `${n} hoteles con jacuzzi en Tequisquiapan`, en: (n) => `${n} hotels with a hot tub in Tequisquiapan` },
     description: {
-      es: (n) => `${n} hoteles de Tequisquiapan con jacuzzi o pozas, algunos privados en la habitación, con mapa y web.`,
-      en: (n) => `${n} hotels in Tequisquiapan with a hot tub or plunge pools, some private in the room, with a map and website.`,
+      es: (n, has) => `${n} hoteles y cabañas de Tequisquiapan con jacuzzi o pozas: ${has('Jacuzzi privado')} con jacuzzi privado en la habitación y ${has('Pozas privadas')} con pozas privadas. Con fotos, web y mapa.`,
+      en: (n, has) => `${n} hotels and cabins in Tequisquiapan with a hot tub or plunge pools: ${has('Jacuzzi privado')} with a private in-room hot tub and ${has('Pozas privadas')} with private plunge pools. Photos, website and map.`,
     },
     intro: {
-      es: 'Hoteles con jacuzzi o pozas. En cada ficha dice si es privado o compartido, según la web del hotel.',
-      en: 'Hotels with a hot tub or plunge pools. Each listing says whether it is private or shared, according to the hotel’s website.',
+      es: 'Hoteles con jacuzzi o pozas. En cada ficha dice si es privado o compartido, según la web del hotel. Si buscas una poza solo para ti, ve los [hoteles con pozas privadas](/lugares/hospedaje/con-pozas-privadas).',
+      en: 'Hotels with a hot tub or plunge pools. Each listing says whether it is private or shared, according to the hotel’s website. If you want a plunge pool to yourself, see the [hotels with private plunge pools](/lugares/hospedaje/con-pozas-privadas).',
+    },
+  },
+  {
+    // "hoteles en tequisquiapan con pozas privadas": posición 15.7, caía en la ficha de un hotel
+    // (Search Console, 20 nov 2026).
+    slug: 'con-pozas-privadas',
+    slugEn: 'with-private-plunge-pools',
+    category: 'hospedaje',
+    keys: [],
+    features: ['Pozas privadas'],
+    label: { es: 'Con pozas privadas', en: 'With private plunge pools' },
+    title: { es: 'Hoteles con pozas privadas en Tequisquiapan', en: 'Hotels with private plunge pools in Tequisquiapan' },
+    description: {
+      es: (n) => `${n} hoteles de Tequisquiapan, Querétaro, con pozas privadas, según su propia web. Con fotos, teléfono, web y mapa.`,
+      en: (n) => `${n} hotels in Tequisquiapan, Querétaro, with private plunge pools, according to their own websites. Photos, phone, website and map.`,
+    },
+    intro: {
+      es: 'Hoteles que anuncian pozas privadas en su propia web. Cómo es cada una (tamaño, si está en la habitación) lo dice su ficha.',
+      en: 'Hotels that advertise private plunge pools on their own website. Each listing says what theirs is like (size, whether it is in the room).',
     },
   },
   {
@@ -342,6 +395,7 @@ export const TYPE_PAGES: TypePage[] = [
     features: ['Spa', 'Temazcal'],
     label: { es: 'Con spa', en: 'With a spa' },
     title: { es: 'Hoteles con spa en Tequisquiapan', en: 'Hotels with a spa in Tequisquiapan' },
+    metaTitle: { es: (n) => `${n} hoteles con spa en Tequisquiapan`, en: (n) => `${n} hotels with a spa in Tequisquiapan` },
     description: {
       es: (n) => `${n} hoteles con spa o temazcal en Tequisquiapan, Querétaro, con mapa y web.`,
       en: (n) => `${n} hotels with a spa or temazcal in Tequisquiapan, Querétaro, with a map and website.`,

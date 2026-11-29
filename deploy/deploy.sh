@@ -26,3 +26,9 @@ systemctl restart $SVC
 sleep 5
 systemctl is-active $SVC
 EOF
+
+# Tras desplegar el sitio, avisar a Bing y compañía de las URLs del sitemap (IndexNow). Si falla, no
+# importa: el despliegue ya quedó.
+if [ "$DIR" = web ]; then
+  node "$ROOT/deploy/indexnow.mjs" || echo "IndexNow no respondió; córrelo luego con: node deploy/indexnow.mjs"
+fi

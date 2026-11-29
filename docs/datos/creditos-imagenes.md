@@ -953,6 +953,18 @@ Lugares públicos, no negocios: fotos de Wikimedia Commons del propio lugar, acr
 | Plaza Miguel Hidalgo | [Tequisquiapan kiosco](https://commons.wikimedia.org/wiki/File:Tequisquiapan_kiosco.jpg) | Lunita28mx | CC BY 4.0 |
 | Plaza Miguel Hidalgo | [TequisquiapanCentro](https://commons.wikimedia.org/wiki/File:TequisquiapanCentro.jpg) | Susan Mendoza | CC BY-SA 4.0 |
 
+## Parque La Pila (20 nov 2026)
+
+Lugar público. Se reactivó (`database/databasefix_reactiva_parque_la_pila_2026-11-20.sql`) con tres fotos de Wikimedia Commons tomadas en el propio parque, cuya descripción en Commons dice "Scene at the Feria del Queso y el Vino at La Pila Park in Tequisquiapan". Son del 4 de junio de 2011, durante la feria; el título en `web/lib/photos.ts` (y en /creditos) lo dice.
+
+| Lugar | Foto | Autor | Licencia |
+|---|---|---|---|
+| Parque La Pila | [FeriaQuesoVino27](https://commons.wikimedia.org/wiki/File:FeriaQuesoVino27.jpg) (principal) | AlejandroLinaresGarcia | CC BY-SA 3.0 |
+| Parque La Pila | [FeriaQuesoVino30](https://commons.wikimedia.org/wiki/File:FeriaQuesoVino30.jpg) | AlejandroLinaresGarcia | CC BY-SA 3.0 |
+| Parque La Pila | [FeriaQuesoVino28](https://commons.wikimedia.org/wiki/File:FeriaQuesoVino28.jpg) | AlejandroLinaresGarcia | CC BY-SA 3.0 |
+
+**Sin foto, siguen dados de baja:** Presa Centenario y Parador Artesanal Luis Donaldo Colosio. Se buscó el 20 nov 2026 en Commons (por nombre y por coordenadas, 3 km alrededor de la presa y 600 m alrededor del Parador), en Openverse y en Flickr con licencia CC: no hay ninguna foto suya. El Facebook del Parador solo tiene un cartel, una foto de manos tejiendo que parece de banco y una foto antigua de la parroquia. Se reactivan en cuanto haya una foto propia (tomada por nosotros sirve).
+
 ## Historial anterior
 
 ### Fotos reales de negocios específicos (hasta oct 2026; ya no aplica a Freixenet ni Globos)

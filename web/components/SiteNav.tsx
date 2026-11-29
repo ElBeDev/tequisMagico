@@ -34,7 +34,8 @@ function LangSwitch({ lang, pathname, className = '' }: { lang: Lang; pathname: 
       href={other.path}
       hrefLang={other.lang}
       lang={other.lang}
-      aria-label={t.otherLangLabel}
+      // El nombre accesible empieza con el texto visible ("EN"): quien usa control por voz dice lo que ve.
+      aria-label={`${t.otherLangShort}: ${t.otherLangLabel}`}
       title={t.otherLang}
       className={`flex h-11 items-center rounded-full px-3 font-semibold tracking-wide transition-opacity hover:opacity-70 ${className}`}
     >

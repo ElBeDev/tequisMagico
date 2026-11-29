@@ -29,10 +29,11 @@ const KEY_URLS = [
   '/', '/lugares', '/eventos', '/guia-practica', '/guias',
   '/lugares/gastronomia', '/lugares/gastronomia/restaurantes', '/lugares/hospedaje',
   '/lugares/hospedaje/con-alberca', '/lugares/hospedaje/pet-friendly', '/lugares/hospedaje/en-el-centro',
+  '/lugares/hospedaje/con-alberca-climatizada', '/lugares/hospedaje/con-jacuzzi', '/lugares/hospedaje/con-pozas-privadas',
   '/lugares/experiencias/balnearios', '/lugares/experiencias/vinedos',
   '/guias/vinedos-y-quesos', '/guias/balnearios', '/guias/navidad', '/guias/que-comer',
   '/lugar/parque-la-pila', '/lugar/plaza-miguel-hidalgo', '/lugar/balneario-la-vega',
-  '/lugar/mercado-guadalupano-municipal', '/lugar/parador-artesanal-luis-donaldo-colosio',
+  '/lugar/mercado-guadalupano-municipal',
   '/evento/feria-nacional-del-queso-y-vino', '/en',
 ];
 

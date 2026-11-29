@@ -27,6 +27,7 @@ export default async function PrivacidadPage({ params }: PageProps<'/[lang]/priv
         </LegalSection>
         <LegalSection title="Data we collect">
           <p>You can use this site without creating an account or giving us personal data. We don’t use advertising or tracking cookies.</p>
+          <p>The iPhone app doesn’t ask for an account either. If you use “Near me”, your location is used only on your phone to sort places by distance: it never reaches us and isn’t stored. What you save in “My trip” and your recent searches also stay on your phone.</p>
           <p>If you write to us, or if a business signs up with us, we receive the data you share: name, email and phone number.</p>
           <p>Our server logs technical data about each visit, such as IP address and browser, to run and protect the site.</p>
         </LegalSection>
@@ -58,6 +59,7 @@ export default async function PrivacidadPage({ params }: PageProps<'/[lang]/priv
       </LegalSection>
       <LegalSection title="Datos que recopilamos">
         <p>Este sitio se puede usar sin crear una cuenta ni darnos datos personales. No usamos cookies de publicidad ni de seguimiento.</p>
+        <p>La app para iPhone tampoco pide cuenta. Si usas “Cerca de mí”, tu ubicación se usa solo dentro del teléfono para ordenar los lugares por distancia: no nos llega ni se guarda. Lo que guardas en “Mi viaje” y tus búsquedas recientes también se quedan solo en tu teléfono.</p>
         <p>Si nos escribes, o si un negocio se registra con nosotros, recibimos los datos que nos compartas: nombre, correo y teléfono.</p>
         <p>Nuestro servidor registra datos técnicos de cada visita, como la dirección IP y el navegador, para operar y proteger el sitio.</p>
       </LegalSection>

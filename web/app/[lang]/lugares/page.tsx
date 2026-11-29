@@ -36,6 +36,8 @@ export default async function LugaresPage({ params }: PageProps<'/[lang]/lugares
       <div className="frame">
         <CategoryTabs places={places} active={null} lang={lang} />
         <div className="mt-10">
+          {/* Las tarjetas llevan <h3>: sin este título, saltarían del <h1> al <h3>. */}
+          <h2 className="sr-only">{lang === 'en' ? 'List of places' : 'Lista de lugares'}</h2>
           <Suspense fallback={<PlaceGrid places={places} lang={lang} reveal={false} className="mt-12" />}>
             <PlaceExplorer places={places} lang={lang} subfilters={false} />
           </Suspense>
