@@ -8,7 +8,7 @@
 import Foundation
 
 /// Niveles de suscripción para negocios
-enum BusinessTier: String, Codable, CaseIterable {
+nonisolated enum BusinessTier: String, Codable, CaseIterable {
     case none = "Sin Suscripción"
     case basic = "Básico"
     case premium = "Premium"
@@ -52,7 +52,7 @@ enum BusinessTier: String, Codable, CaseIterable {
 
 extension BusinessTier {
     /// El API guarda el código corto (p.ej. "premium"), no el rawValue de despliegue.
-    init?(dbValue: String) {
+    nonisolated init?(dbValue: String) {
         switch dbValue {
         case "none": self = .none
         case "basic": self = .basic

@@ -7,7 +7,7 @@
 
 import Foundation
 
-/// Representa una fila de `places` tal como la devuelve el API en Vercel/Neon.
+/// Representa una fila de `places` tal como la devuelve `GET /api/places` del panel.
 struct PlaceDTO: Decodable {
     let id: UUID
     let name: String
@@ -26,6 +26,9 @@ struct PlaceDTO: Decodable {
     let email: String?
     let website: String?
     let whatsappNumber: String?
+    let instagramURL: String?
+    let facebookURL: String?
+    let contentVerified: Bool
     let amenities: [String]
     let tags: [String]
     let rating: Double
@@ -35,9 +38,13 @@ struct PlaceDTO: Decodable {
     let isVerified: Bool
     let viewsCount: Int
     let favoritesCount: Int
-    /// JSON crudo tal como lo captura el panel, ej. {"lunes":"9:00-18:00",...}. Casi siempre nil hoy
-    /// (0 de 50 lugares lo tienen cargado en Neon) — el panel de admin ya permite capturarlo.
+    /// JSON crudo tal como lo captura el panel, ej. {"lunes":"9:00-18:00",...}.
     let scheduleJSON: String?
+    /// Plataformas de reserva del lugar (Booking, Airbnb…), sin URL: el botón va a
+    /// tequismagico.com/go/<id>/<plataforma>, que la resuelve y mide el clic.
+    let bookingPlatforms: [String]
+
+    private struct BookingLinkDTO: Decodable { let platform: String }
 
     private enum CodingKeys: String, CodingKey {
         case id, name, category, subcategory, latitude, longitude, address
@@ -50,6 +57,9 @@ struct PlaceDTO: Decodable {
         case phoneNumber = "phone_number"
         case email, website
         case whatsappNumber = "whatsapp_number"
+        case instagramURL = "instagram_url"
+        case facebookURL = "facebook_url"
+        case contentVerified = "content_verified"
         case amenities, tags, rating
         case reviewsCount = "reviews_count"
         case businessTier = "business_tier"
@@ -58,6 +68,7 @@ struct PlaceDTO: Decodable {
         case viewsCount = "views_count"
         case favoritesCount = "favorites_count"
         case scheduleJSON = "schedule_json"
+        case bookingLinks = "booking_links"
     }
 
     init(from decoder: Decoder) throws {
@@ -75,11 +86,14 @@ struct PlaceDTO: Decodable {
         priceRange = try c.decode(String.self, forKey: .priceRange)
         imageURLs = try c.decodeIfPresent([String].self, forKey: .imageURLs) ?? []
         videoURLs = try c.decodeIfPresent([String].self, forKey: .videoURLs) ?? []
-        thumbnailURL = try c.decodeIfPresent(String.self, forKey: .thumbnailURL)
-        phoneNumber = try c.decodeIfPresent(String.self, forKey: .phoneNumber)
-        email = try c.decodeIfPresent(String.self, forKey: .email)
-        website = try c.decodeIfPresent(String.self, forKey: .website)
-        whatsappNumber = try c.decodeIfPresent(String.self, forKey: .whatsappNumber)
+        thumbnailURL = try c.decodeIfPresent(String.self, forKey: .thumbnailURL).nonEmpty ?? imageURLs.first
+        phoneNumber = try c.decodeIfPresent(String.self, forKey: .phoneNumber).nonEmpty
+        email = try c.decodeIfPresent(String.self, forKey: .email).nonEmpty
+        website = try c.decodeIfPresent(String.self, forKey: .website).nonEmpty
+        whatsappNumber = try c.decodeIfPresent(String.self, forKey: .whatsappNumber).nonEmpty
+        instagramURL = try c.decodeIfPresent(String.self, forKey: .instagramURL).nonEmpty
+        facebookURL = try c.decodeIfPresent(String.self, forKey: .facebookURL).nonEmpty
+        contentVerified = try c.decodeIfPresent(Bool.self, forKey: .contentVerified) ?? false
         amenities = try c.decodeIfPresent([String].self, forKey: .amenities) ?? []
         tags = try c.decodeIfPresent([String].self, forKey: .tags) ?? []
         rating = (try? Self.decodeFlexibleDouble(c, .rating)) ?? 0
@@ -90,9 +104,10 @@ struct PlaceDTO: Decodable {
         viewsCount = try c.decodeIfPresent(Int.self, forKey: .viewsCount) ?? 0
         favoritesCount = try c.decodeIfPresent(Int.self, forKey: .favoritesCount) ?? 0
         scheduleJSON = Self.decodeScheduleJSON(c, .scheduleJSON)
+        bookingPlatforms = ((try? c.decodeIfPresent([BookingLinkDTO].self, forKey: .bookingLinks)) ?? nil)?.map(\.platform) ?? []
     }
 
-    /// Neon/Postgres devuelve la columna JSONB ya como objeto anidado, no como string escapado —
+    /// Postgres devuelve la columna JSONB ya como objeto anidado, no como string escapado —
     /// lo volvemos a codificar a texto porque así lo espera `Place.scheduleJSON` (ver ModelsPlace.swift).
     private static func decodeScheduleJSON(
         _ container: KeyedDecodingContainer<CodingKeys>,
@@ -122,7 +137,7 @@ struct PlaceDTO: Decodable {
     }
 }
 
-private struct PlacesResponse: Decodable {
+struct PlacesResponse: Decodable {
     let success: Bool
     let places: [PlaceDTO]
 }
@@ -132,16 +147,40 @@ enum PlaceAPIError: Error {
     case server(status: Int)
 }
 
+extension Optional where Wrapped == String {
+    /// El panel a veces guarda "" en vez de null: se trata igual que vacío.
+    var nonEmpty: String? {
+        guard let value = self?.trimmingCharacters(in: .whitespacesAndNewlines), !value.isEmpty else { return nil }
+        return value
+    }
+}
+
 enum PlaceAPIService {
-    /// Panel de administración en Vercel (ver web-admin/ en la raíz del repo).
+    /// API público del panel (web-admin/ en el VPS). Las lecturas no piden contraseña a propósito.
     static let baseURL = URL(string: "https://panel.tequismagico.com/api")!
 
-    static func fetchPlaces() async throws -> [PlaceDTO] {
-        let url = baseURL.appendingPathComponent("places")
-        let (data, response) = try await URLSession.shared.data(from: url)
+    static let session: URLSession = {
+        let config = URLSessionConfiguration.default
+        config.timeoutIntervalForRequest = 20
+        config.requestCachePolicy = .reloadIgnoringLocalCacheData
+        return URLSession(configuration: config)
+    }()
+
+    static func get(_ url: URL) async throws -> Data {
+        let (data, response) = try await session.data(from: url)
         guard let http = response as? HTTPURLResponse else { throw PlaceAPIError.badResponse }
         guard (200..<300).contains(http.statusCode) else { throw PlaceAPIError.server(status: http.statusCode) }
-        let decoded = try JSONDecoder().decode(PlacesResponse.self, from: data)
-        return decoded.places
+        return data
+    }
+
+    static func fetchPlaces() async throws -> [PlaceDTO] {
+        var components = URLComponents(url: baseURL.appendingPathComponent("places"), resolvingAgainstBaseURL: false)!
+        components.queryItems = [URLQueryItem(name: "limit", value: "1000")]
+        let data = try await get(components.url!)
+        return try decodePlaces(data)
+    }
+
+    static func decodePlaces(_ data: Data) throws -> [PlaceDTO] {
+        try JSONDecoder().decode(PlacesResponse.self, from: data).places
     }
 }

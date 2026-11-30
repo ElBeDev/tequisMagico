@@ -7,6 +7,7 @@
 
 import Foundation
 import SwiftData
+import CoreLocation
 
 /// Modelo para eventos en Tequisquiapan
 @Model
@@ -52,7 +53,13 @@ final class Event {
     // MARK: - Organizer
     var organizerName: String?
     var organizerContact: String?
-    
+
+    /// El mismo slug que la web (`/evento/<slug>`), asignado en `SyncService`.
+    var slug: String = ""
+    /// Guardado en "Mi viaje" (como en la web, se pueden guardar eventos). Solo en el teléfono.
+    var isFavorite: Bool = false
+    var savedAt: Date?
+
     init(
         id: UUID = UUID(),
         title: String,
@@ -111,22 +118,81 @@ final class Event {
         self.organizerContact = organizerContact
     }
     
-    // MARK: - Computed Properties
-    var isUpcoming: Bool {
-        startDate > Date()
+    // MARK: - Fechas como días
+    // El API guarda cada fecha como medianoche UTC del día del evento (2026-05-07T00:00:00Z): igual que la
+    // web, se toma solo el día (YYYY-MM-DD) y se compara contra "hoy" en Tequisquiapan. Con la hora local
+    // del teléfono, el 7 de mayo salía como 6 de mayo en México.
+    var startDay: String { EventDates.day(startDate) }
+    var endDay: String { EventDates.day(endDate) }
+
+    var status: EventStatus {
+        let today = EventDates.today()
+        if endDay < today { return .past }
+        if startDay > today { return .upcoming }
+        return .happening
     }
-    
-    var isHappening: Bool {
-        let now = Date()
-        return now >= startDate && now <= endDate
+
+    var isUpcoming: Bool { status == .upcoming }
+    var isHappening: Bool { status == .happening }
+    var isPast: Bool { status == .past }
+
+    /// "7 al 24 de mayo de 2026", como `formatDateRange` de la web.
+    var dateRangeText: String { EventDates.range(startDay, endDay) }
+
+    var coordinate: CLLocationCoordinate2D? {
+        guard let latitude, let longitude else { return nil }
+        return CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
     }
-    
-    var isPast: Bool {
-        endDate < Date()
+
+    var webURL: URL {
+        URL(string: "https://tequismagico.com/evento/\(slug.isEmpty ? Slug.make(title) : slug)")!
     }
-    
-    var durationInDays: Int {
-        Calendar.current.dateComponents([.day], from: startDate, to: endDate).day ?? 0
+}
+
+nonisolated enum EventStatus {
+    case upcoming, happening, past
+
+    var label: String {
+        switch self {
+        case .upcoming: "Próximamente"
+        case .happening: "Está pasando"
+        case .past: "Ya pasó"
+        }
+    }
+}
+
+nonisolated enum EventDates {
+    private static let utc = TimeZone(identifier: "UTC")!
+    private static let tequis = TimeZone(identifier: "America/Mexico_City")!
+    private static let mx = Locale(identifier: "es_MX")
+
+    private static func formatter(_ tz: TimeZone, _ format: String) -> DateFormatter {
+        let f = DateFormatter()
+        f.locale = mx
+        f.timeZone = tz
+        f.dateFormat = format
+        return f
+    }
+
+    private static let dayUTC = formatter(utc, "yyyy-MM-dd")
+    private static let dayTequis = formatter(tequis, "yyyy-MM-dd")
+
+    static func day(_ date: Date) -> String { dayUTC.string(from: date) }
+    static func today(_ now: Date = Date()) -> String { dayTequis.string(from: now) }
+    static func date(_ day: String) -> Date { dayUTC.date(from: day) ?? Date() }
+
+    /// Número del día y nombre del mes ("7", "mayo"), para la fecha grande de los renglones.
+    static func dayNumber(_ day: String) -> String { String(Int(day.suffix(2)) ?? 0) }
+    static func monthName(_ day: String) -> String { formatter(utc, "LLLL").string(from: date(day)) }
+
+    static func range(_ start: String, _ end: String) -> String {
+        let full = formatter(utc, "d 'de' MMMM 'de' yyyy")
+        if start == end { return full.string(from: date(start)) }
+        let sameYear = start.prefix(4) == end.prefix(4)
+        let sameMonth = sameYear && start.dropFirst(5).prefix(2) == end.dropFirst(5).prefix(2)
+        if sameMonth { return "\(dayNumber(start)) al \(full.string(from: date(end)))" }
+        if sameYear { return "\(formatter(utc, "d 'de' MMMM").string(from: date(start))) al \(full.string(from: date(end)))" }
+        return "\(full.string(from: date(start))) al \(full.string(from: date(end)))"
     }
 }
 
@@ -186,11 +252,12 @@ extension Event {
         viewsCount = dto.viewsCount
         organizerName = dto.organizerName
         organizerContact = dto.organizerContact
+        isActive = true
         updatedAt = Date()
     }
 }
 
-// MARK: - Sample Data
+// MARK: - Sample Data (solo para las vistas previas de Xcode)
 extension Event {
     static var sample: Event {
         Event(
@@ -209,40 +276,5 @@ extension Event {
             isFeatured: true,
             organizerName: "Gobierno Municipal de Tequisquiapan"
         )
-    }
-    
-    static var samples: [Event] {
-        [
-            Event(
-                title: "Feria Nacional del Queso y Vino",
-                shortDescription: "La feria más importante",
-                fullDescription: "Disfruta de quesos y vinos de la región.",
-                startDate: Date().addingTimeInterval(86400 * 30),
-                endDate: Date().addingTimeInterval(86400 * 45),
-                category: "Feria",
-                isFree: true,
-                isFeatured: true
-            ),
-            Event(
-                title: "Concierto en la Plaza",
-                shortDescription: "Música en vivo",
-                fullDescription: "Concierto de música tradicional mexicana.",
-                startDate: Date().addingTimeInterval(86400 * 7),
-                endDate: Date().addingTimeInterval(86400 * 7 + 3600 * 3),
-                category: "Concierto",
-                isFree: true
-            ),
-            Event(
-                title: "Taller de Cestería",
-                shortDescription: "Aprende cestería tradicional",
-                fullDescription: "Taller práctico de cestería con artesanos locales.",
-                startDate: Date().addingTimeInterval(86400 * 14),
-                endDate: Date().addingTimeInterval(86400 * 14 + 3600 * 4),
-                category: "Taller",
-                isFree: false,
-                ticketPrice: "$250",
-                requiresReservation: true
-            )
-        ]
     }
 }

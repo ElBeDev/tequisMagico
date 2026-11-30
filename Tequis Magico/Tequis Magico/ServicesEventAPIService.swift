@@ -7,7 +7,7 @@
 
 import Foundation
 
-/// Representa una fila de `events` tal como la devuelve el API en Vercel/Neon.
+/// Representa una fila de `events` tal como la devuelve `GET /api/events` del panel.
 struct EventDTO: Decodable {
     let id: UUID
     let title: String
@@ -72,10 +72,10 @@ struct EventDTO: Decodable {
         category = try c.decode(String.self, forKey: .category)
         tags = try c.decodeIfPresent([String].self, forKey: .tags) ?? []
         imageURLs = try c.decodeIfPresent([String].self, forKey: .imageURLs) ?? []
-        thumbnailURL = try c.decodeIfPresent(String.self, forKey: .thumbnailURL)
+        thumbnailURL = try c.decodeIfPresent(String.self, forKey: .thumbnailURL).nonEmpty ?? imageURLs.first
         isFree = try c.decodeIfPresent(Bool.self, forKey: .isFree) ?? false
         ticketPrice = try c.decodeIfPresent(String.self, forKey: .ticketPrice)
-        ticketURL = try c.decodeIfPresent(String.self, forKey: .ticketURL)
+        ticketURL = try c.decodeIfPresent(String.self, forKey: .ticketURL).nonEmpty
         requiresReservation = try c.decodeIfPresent(Bool.self, forKey: .requiresReservation) ?? false
         isFeatured = try c.decodeIfPresent(Bool.self, forKey: .isFeatured) ?? false
         viewsCount = try c.decodeIfPresent(Int.self, forKey: .viewsCount) ?? 0
@@ -89,12 +89,18 @@ struct EventDTO: Decodable {
         return formatter
     }()
 
+    private static let isoFormatterNoFraction: ISO8601DateFormatter = {
+        let formatter = ISO8601DateFormatter()
+        formatter.formatOptions = [.withInternetDateTime]
+        return formatter
+    }()
+
     private static func decodeISO8601Date(
         _ container: KeyedDecodingContainer<CodingKeys>,
         _ key: CodingKeys
     ) throws -> Date {
         let text = try container.decode(String.self, forKey: key)
-        guard let date = isoFormatter.date(from: text) else {
+        guard let date = isoFormatter.date(from: text) ?? isoFormatterNoFraction.date(from: text) else {
             throw DecodingError.dataCorruptedError(
                 forKey: key, in: container, debugDescription: "Fecha ISO8601 inválida: \(text)"
             )
@@ -119,18 +125,19 @@ struct EventDTO: Decodable {
     }
 }
 
-private struct EventsResponse: Decodable {
+struct EventsResponse: Decodable {
     let success: Bool
     let events: [EventDTO]
 }
 
 enum EventAPIService {
     static func fetchEvents() async throws -> [EventDTO] {
-        let url = PlaceAPIService.baseURL.appendingPathComponent("events")
-        let (data, response) = try await URLSession.shared.data(from: url)
-        guard let http = response as? HTTPURLResponse else { throw PlaceAPIError.badResponse }
-        guard (200..<300).contains(http.statusCode) else { throw PlaceAPIError.server(status: http.statusCode) }
-        let decoded = try JSONDecoder().decode(EventsResponse.self, from: data)
-        return decoded.events
+        var components = URLComponents(url: PlaceAPIService.baseURL.appendingPathComponent("events"), resolvingAgainstBaseURL: false)!
+        components.queryItems = [URLQueryItem(name: "limit", value: "1000")]
+        return try decodeEvents(try await PlaceAPIService.get(components.url!))
+    }
+
+    static func decodeEvents(_ data: Data) throws -> [EventDTO] {
+        try JSONDecoder().decode(EventsResponse.self, from: data).events
     }
 }

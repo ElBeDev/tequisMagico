@@ -17,7 +17,29 @@
 			</array>
 		</dict>
 	</array>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>es-MX</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>Se usa para mostrarte los lugares más cercanos y centrar el mapa en tu ubicación cuando estés en Tequisquiapan.</string>
+	<string>Para ordenar los lugares por distancia y mostrarte en el mapa cuando estés en Tequisquiapan. Tu ubicación no sale de tu teléfono.</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>GildaDisplay-Regular.ttf</string>
+		<string>Outfit-Regular.ttf</string>
+		<string>Outfit-Medium.ttf</string>
+		<string>Outfit-SemiBold.ttf</string>
+	</array>
+	<key>UIUserInterfaceStyle</key>
+	<string>Light</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+		<key>UIImageName</key>
+		<string>Globo</string>
+		<key>UIImageRespectsSafeAreaInsets</key>
+		<true/>
+	</dict>
 </dict>
 </plist>

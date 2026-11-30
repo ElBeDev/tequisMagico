@@ -8,7 +8,7 @@
 import Foundation
 
 /// Rango de precios para lugares
-enum PriceRange: String, Codable, CaseIterable {
+nonisolated enum PriceRange: String, Codable, CaseIterable {
     case free = "Gratis"
     case budget = "$"
     case moderate = "$$"
@@ -28,7 +28,7 @@ enum PriceRange: String, Codable, CaseIterable {
 
 extension PriceRange {
     /// El API guarda el código corto (p.ej. "moderate"), no el rawValue de despliegue.
-    init?(dbValue: String) {
+    nonisolated init?(dbValue: String) {
         switch dbValue {
         case "free": self = .free
         case "budget": self = .budget

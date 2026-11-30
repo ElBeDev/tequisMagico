@@ -4,137 +4,109 @@
 //
 //  Created by Bernardo Ramírez on 02/09/2026.
 //
+//  El mismo texto que /privacidad y /terminos de la web (web/app/[lang]/privacidad y terminos). Si
+//  cambias uno, cambia el otro: la ficha del App Store apunta a https://tequismagico.com/privacidad.
+//
 
 import SwiftUI
 
-/// Borrador de Términos y Condiciones y Aviso de Privacidad.
-/// ⚠️ Esto NO es asesoría legal — hay que reemplazar los [placeholders] con los datos reales
-/// del responsable del proyecto y que un abogado lo revise antes de publicar la app.
+struct LegalPrivacyView: View {
+    var body: some View {
+        LegalPage(
+            title: "Aviso de privacidad",
+            subtitle: "Conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP). Última actualización: noviembre de 2026."
+        ) {
+            LegalSection(title: "Responsable") {
+                "Tequisquiapan Mágico es responsable del tratamiento de los datos personales que se recaben a través de este sitio y de su app."
+            }
+            LegalSection(title: "Datos que recopilamos") {
+                "Este sitio se puede usar sin crear una cuenta ni darnos datos personales. No usamos cookies de publicidad ni de seguimiento."
+                "La app para iPhone tampoco pide cuenta. Si usas “Cerca de mí”, tu ubicación se usa solo dentro del teléfono para ordenar los lugares por distancia: no nos llega ni se guarda. Lo que guardas en “Mi viaje” y tus búsquedas recientes también se quedan solo en tu teléfono."
+                "Si nos escribes, o si un negocio se registra con nosotros, recibimos los datos que nos compartas: nombre, correo y teléfono."
+                "Nuestro servidor registra datos técnicos de cada visita, como la dirección IP y el navegador, para operar y proteger el sitio."
+            }
+            LegalSection(title: "Para qué usamos tus datos") {
+                "Para operar y mejorar el sitio y la app, responder tus mensajes y gestionar la información que publican los negocios."
+            }
+            LegalSection(title: "Con quién compartimos datos") {
+                "No vendemos datos personales. Usamos un proveedor de hospedaje para operar el servicio, bajo sus propias políticas de privacidad."
+            }
+            LegalSection(title: "Derechos ARCO") {
+                "Puedes Acceder, Rectificar, Cancelar u Oponerte al tratamiento de tus datos escribiendo a [hola@tequismagico.com](mailto:hola@tequismagico.com). Responderemos en los plazos que marca la LFPDPPP."
+            }
+            LegalSection(title: "Cambios a este aviso") {
+                "Publicaremos cualquier cambio relevante en tequismagico.com/privacidad."
+            }
+        }
+    }
+}
 
 struct LegalTermsView: View {
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 16) {
-                Text("Términos y Condiciones de Uso")
-                    .font(.title2).fontWeight(.bold)
-                Text("Última actualización: [fecha]")
-                    .font(.caption).foregroundStyle(.secondary)
-
-                LegalSection(title: "1. Aceptación de los términos") {
-                    Text("Al descargar, instalar o usar la aplicación \"Tequisquiapan Mágico\" (la \"App\"), aceptas estos Términos y Condiciones. Si no estás de acuerdo, no uses la App.")
-                }
-
-                LegalSection(title: "2. Qué es la App") {
-                    Text("Tequisquiapan Mágico es un directorio turístico de Tequisquiapan, Querétaro: lugares de interés, negocios locales y eventos. La información de lugares y eventos es proporcionada por sus dueños o recopilada de fuentes públicas, y puede cambiar sin previo aviso (horarios, precios, disponibilidad).")
-                }
-
-                LegalSection(title: "3. No somos responsables de terceros") {
-                    Text("La App muestra información de negocios y organizadores de eventos independientes. No somos parte de ninguna transacción, reservación o servicio contratado directamente con esos negocios, y no respondemos por la calidad, seguridad o cumplimiento de lo que ofrezcan.")
-                }
-
-                LegalSection(title: "4. Cuentas y contenido de negocios") {
-                    Text("Los negocios que administren su propio listado son responsables de que la información y fotos que publiquen sean veraces y de su propiedad o cuenten con licencia para usarlas. Nos reservamos el derecho de remover contenido falso, ofensivo o que infrinja derechos de terceros.")
-                }
-
-                LegalSection(title: "5. Suscripciones y pagos") {
-                    Text("Las funciones premium para usuarios (si aplican) se cobran a través de App Store conforme a las políticas de Apple. Las suscripciones de negocios se rigen por el contrato de suscripción correspondiente. [Completar cuando esté activo el cobro.]")
-                }
-
-                LegalSection(title: "6. Propiedad intelectual") {
-                    Text("El diseño, marca y código de la App son propiedad de [nombre del responsable/empresa]. Las fotos de lugares y eventos usan licencias Creative Commons con atribución (ver Perfil → Créditos de fotos) o son proporcionadas por el negocio correspondiente.")
-                }
-
-                LegalSection(title: "7. Limitación de responsabilidad") {
-                    Text("La App se proporciona \"tal cual\". No garantizamos que la información esté siempre actualizada o libre de errores. El uso de rutas, direcciones o recomendaciones es bajo tu propio riesgo.")
-                }
-
-                LegalSection(title: "8. Cambios a estos términos") {
-                    Text("Podemos actualizar estos términos; los cambios importantes se notificarán dentro de la App.")
-                }
-
-                LegalSection(title: "9. Contacto") {
-                    Text("Dudas sobre estos términos: hola@tequismagico.com")
-                }
+        LegalPage(title: "Términos de uso", subtitle: "Última actualización: noviembre de 2026.") {
+            LegalSection(title: "1. Qué es Tequisquiapan Mágico") {
+                "Es una guía turística de Tequisquiapan, Querétaro, con lugares de interés, negocios locales y eventos. La información la proporcionan los negocios o se recopila de fuentes públicas, y puede cambiar sin previo aviso (horarios, precios, disponibilidad)."
             }
-            .padding()
+            LegalSection(title: "2. Información de terceros") {
+                "Mostramos información de negocios y organizadores independientes. No somos parte de ninguna compra, reservación o servicio que contrates con ellos y no respondemos por lo que ofrezcan. Te recomendamos confirmar horarios y precios directamente con cada lugar."
+            }
+            LegalSection(title: "3. Contenido de negocios") {
+                "Los negocios que administren su información son responsables de que sea veraz y de tener los derechos de las fotos que publiquen. Podemos retirar contenido falso, ofensivo o que infrinja derechos de terceros."
+            }
+            LegalSection(title: "4. Propiedad intelectual") {
+                "El diseño, la marca y el código son de Tequisquiapan Mágico. Las fotos usan licencias Creative Commons con atribución (ver Créditos de fotos) o son del negocio correspondiente."
+            }
+            LegalSection(title: "5. Limitación de responsabilidad") {
+                "La app y el sitio se ofrecen “tal cual”. No garantizamos que la información esté siempre actualizada o libre de errores. El uso de rutas y direcciones es bajo tu propio riesgo."
+            }
+            LegalSection(title: "6. Contacto") {
+                "Dudas o correcciones: [hola@tequismagico.com](mailto:hola@tequismagico.com)."
+            }
         }
-        .navigationTitle("Términos")
-        .navigationBarTitleDisplayMode(.inline)
     }
 }
 
-struct LegalPrivacyView: View {
-    var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 16) {
-                Text("Aviso de Privacidad")
-                    .font(.title2).fontWeight(.bold)
-                Text("Última actualización: [fecha] — conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)")
-                    .font(.caption).foregroundStyle(.secondary)
-
-                LegalSection(title: "Responsable") {
-                    Text("[Nombre del responsable / razón social], con domicilio en [domicilio], es responsable del tratamiento de tus datos personales conforme a este aviso.")
-                }
-
-                LegalSection(title: "Datos que recopilamos") {
-                    Text("• Datos que tú nos das directamente (si contactas soporte, o si un negocio se registra en el panel): nombre, correo, teléfono.\n• Datos de uso local del dispositivo: tus favoritos y búsquedas recientes se guardan solo en tu teléfono, no los recibimos.\n• No recopilamos ubicación en tiempo real ni datos de otras apps.")
-                }
-
-                LegalSection(title: "Para qué usamos tus datos") {
-                    Text("• Operar y mejorar la App.\n• Responder dudas o solicitudes de soporte.\n• Gestionar cuentas de negocios en el panel administrativo (nombre, contacto, información del lugar que publican).\n• En caso de cobros futuros (suscripciones), procesarlos a través de Apple/procesador de pagos — nosotros no almacenamos datos de tarjetas.")
-                }
-
-                LegalSection(title: "Con quién compartimos datos") {
-                    Text("No vendemos datos personales. Usamos un proveedor de hospedaje para operar el backend, y Apple para distribución de la App y pagos — cada uno bajo sus propias políticas de privacidad.")
-                }
-
-                LegalSection(title: "Derechos ARCO") {
-                    Text("Tienes derecho a Acceder, Rectificar, Cancelar u Oponerte al tratamiento de tus datos personales. Para ejercerlos, escribe a hola@tequismagico.com indicando tu solicitud; responderemos en los plazos que marca la LFPDPPP.")
-                }
-
-                LegalSection(title: "Menores de edad") {
-                    Text("La App no está dirigida a menores de 13 años y no recopila intencionalmente datos de menores.")
-                }
-
-                LegalSection(title: "Cambios a este aviso") {
-                    Text("Cualquier cambio relevante se notificará dentro de la App antes de que entre en vigor.")
-                }
-            }
-            .padding()
-        }
-        .navigationTitle("Privacidad")
-        .navigationBarTitleDisplayMode(.inline)
-    }
-}
-
-struct ContactView: View {
-    var body: some View {
-        List {
-            Section {
-                Label("hola@tequismagico.com", systemImage: "envelope")
-                Label("[teléfono de contacto]", systemImage: "phone")
-            } footer: {
-                Text("Reemplaza el teléfono con el real antes de publicar — por ahora es un marcador de posición.")
-            }
-        }
-        .navigationTitle("Contacto")
-        .navigationBarTitleDisplayMode(.inline)
-    }
-}
-
-private struct LegalSection<Content: View>: View {
+private struct LegalPage<Content: View>: View {
     let title: String
+    let subtitle: String
     @ViewBuilder let content: Content
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text(title)
-                .font(.headline)
-            content
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
+        ScrollView {
+            VStack(alignment: .leading, spacing: 32) {
+                VStack(alignment: .leading, spacing: 12) {
+                    Text(title).tmDisplay().fixedSize(horizontal: false, vertical: true)
+                    Text(subtitle).tmBody().foregroundStyle(.tmMuted).fixedSize(horizontal: false, vertical: true)
+                }
+                content
+            }
+            .padding(TMSpacing.margin)
+        }
+        .tmScreen()
+        .tmInlineTitle(title)
+    }
+}
+
+private struct LegalSection: View {
+    let title: String
+    let paragraphs: [String]
+
+    init(title: String, @ParagraphsBuilder _ paragraphs: () -> [String]) {
+        self.title = title
+        self.paragraphs = paragraphs()
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text(title).font(TMFont.serif(.lead)).accessibilityAddTraits(.isHeader)
+            ForEach(paragraphs, id: \.self) { GuideParagraph(text: $0) }
         }
     }
+}
+
+@resultBuilder
+private enum ParagraphsBuilder {
+    static func buildBlock(_ parts: String...) -> [String] { parts }
 }
 
 #Preview {

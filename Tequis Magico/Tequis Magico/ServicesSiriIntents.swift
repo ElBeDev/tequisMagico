@@ -9,7 +9,7 @@ import AppIntents
 
 /// Categoría como parámetro de Siri — usa los mismos códigos cortos que el API (ver dbValue en ModelsPlaceCategory.swift).
 enum PlaceCategoryOption: String, AppEnum {
-    case turistico, experiencias, gastronomia, hospedaje, eventos, compras, rutas
+    case turistico, experiencias, gastronomia, hospedaje, compras
 
     static var typeDisplayRepresentation: TypeDisplayRepresentation = "Categoría"
     static var caseDisplayRepresentations: [PlaceCategoryOption: DisplayRepresentation] = [
@@ -17,15 +17,13 @@ enum PlaceCategoryOption: String, AppEnum {
         .experiencias: "Experiencias",
         .gastronomia: "Gastronomía",
         .hospedaje: "Hospedaje",
-        .eventos: "Eventos",
         .compras: "Compras",
-        .rutas: "Rutas",
     ]
 }
 
 struct SearchPlacesIntent: AppIntent {
     static var title: LocalizedStringResource = "Buscar lugares en Tequisquiapan Mágico"
-    static var description = IntentDescription("Busca los mejor calificados de una categoría en Tequisquiapan.")
+    static var description = IntentDescription("Recomienda lugares destacados de una categoría en Tequisquiapan.")
 
     @Parameter(title: "Categoría")
     var category: PlaceCategoryOption?
@@ -36,11 +34,19 @@ struct SearchPlacesIntent: AppIntent {
 
     func perform() async throws -> some IntentResult & ProvidesDialog {
         guard let places = try? await PlaceAPIService.fetchPlaces() else {
-            return .result(dialog: "No pude conectarme al panel de Tequisquiapan Mágico. Intenta de nuevo con conexión a internet.")
+            return .result(dialog: "No pude conectarme con Tequisquiapan Mágico. Intenta de nuevo con conexión a internet.")
         }
 
         let filtered = category.map { cat in places.filter { $0.category == cat.rawValue } } ?? places
-        let top = filtered.sorted { $0.rating > $1.rating }.prefix(3).map(\.name)
+        // Primero los destacados con datos confirmados; las calificaciones de la base no son reales.
+        let top = filtered
+            .sorted { lhs, rhs in
+                let l = (lhs.isFeatured ? 2 : 0) + (lhs.contentVerified ? 1 : 0)
+                let r = (rhs.isFeatured ? 2 : 0) + (rhs.contentVerified ? 1 : 0)
+                return l != r ? l > r : lhs.name < rhs.name
+            }
+            .prefix(3)
+            .map(\.name)
 
         if top.isEmpty {
             return .result(dialog: "No encontré lugares de esa categoría en Tequisquiapan.")
@@ -55,16 +61,17 @@ struct TodayEventsIntent: AppIntent {
 
     func perform() async throws -> some IntentResult & ProvidesDialog {
         guard let events = try? await EventAPIService.fetchEvents() else {
-            return .result(dialog: "No pude conectarme al panel de Tequisquiapan Mágico. Intenta de nuevo con conexión a internet.")
+            return .result(dialog: "No pude conectarme con Tequisquiapan Mágico. Intenta de nuevo con conexión a internet.")
         }
 
-        let now = Date()
-        let today = events.filter { $0.startDate <= now && $0.endDate >= now }.map(\.title)
+        // Las fechas del API son días (medianoche UTC): se comparan como días, igual que la agenda.
+        let today = EventDates.today()
+        let happening = events.filter { EventDates.day($0.startDate) <= today && EventDates.day($0.endDate) >= today }.map(\.title)
 
-        if today.isEmpty {
+        if happening.isEmpty {
             return .result(dialog: "No hay eventos en curso hoy en Tequisquiapan.")
         }
-        return .result(dialog: "Hoy hay: \(today.joined(separator: ", ")).")
+        return .result(dialog: "Hoy hay: \(happening.joined(separator: ", ")).")
     }
 }
 

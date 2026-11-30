@@ -36,12 +36,18 @@ enum SpotlightIndexer {
         let attributeSet = CSSearchableItemAttributeSet(contentType: .item)
         attributeSet.title = place.name
         attributeSet.contentDescription = place.shortDescription
-        attributeSet.keywords = ([place.category.rawValue, place.subcategory] + place.tags).filter { !$0.isEmpty }
-        attributeSet.namedLocation = place.address
+        attributeSet.keywords = ([place.category.label, place.subcategory] + place.tags).filter { !$0.isEmpty }
+        attributeSet.namedLocation = place.fullAddress
+        attributeSet.latitude = NSNumber(value: place.latitude)
+        attributeSet.longitude = NSNumber(value: place.longitude)
+        attributeSet.supportsNavigation = true
 
-        if let thumbnailURL = place.thumbnailURL,
-           let image = await ImageCache.shared.load(thumbnailURL) {
-            attributeSet.thumbnailData = image.jpegData(compressionQuality: 0.8)
+        // Solo la miniatura que ya esté en memoria: descargar las ~170 fotos en cada sync cargaba de
+        // más al servidor (cada foto nueva la genera el optimizador de la web).
+        if let thumbnailURL = place.thumbnailURL {
+            var image = await ImageCache.shared.cachedImage(for: thumbnailURL, width: .thumb)
+            if image == nil { image = await ImageCache.shared.cachedImage(for: thumbnailURL, width: .card) }
+            attributeSet.thumbnailData = image?.jpegData(compressionQuality: 0.7)
         }
 
         let item = CSSearchableItem(

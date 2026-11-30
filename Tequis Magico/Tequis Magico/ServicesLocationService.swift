@@ -22,6 +22,8 @@ final class LocationService: NSObject, CLLocationManagerDelegate {
     /// Se pone en true justo después de un requestLocation() que resultó lejos de Tequisquiapan,
     /// para que la vista muestre el aviso una sola vez por intento.
     var didRequestButIsFar = false
+    /// Se pidió la ubicación pero el permiso está negado: la vista ofrece ir a Ajustes.
+    var showDeniedAlert = false
 
     var isNearTequisquiapan: Bool {
         guard let userLocation else { return false }
@@ -32,16 +34,23 @@ final class LocationService: NSObject, CLLocationManagerDelegate {
         authorizationStatus = manager.authorizationStatus
         super.init()
         manager.delegate = self
+        manager.desiredAccuracy = kCLLocationAccuracyHundredMeters
     }
 
+    /// Solo se pide la ubicación después de que la persona toca "Cerca de mí" (o el botón del mapa).
+    private var wantsLocation = false
+
     func requestLocation() {
+        wantsLocation = true
         didRequestButIsFar = false
         switch manager.authorizationStatus {
         case .notDetermined:
             manager.requestWhenInUseAuthorization()
         case .authorizedWhenInUse, .authorizedAlways:
             manager.requestLocation()
-        default:
+        case .denied, .restricted:
+            showDeniedAlert = true
+        @unknown default:
             break
         }
     }
@@ -54,7 +63,7 @@ final class LocationService: NSObject, CLLocationManagerDelegate {
 
     func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
         authorizationStatus = manager.authorizationStatus
-        if authorizationStatus == .authorizedWhenInUse || authorizationStatus == .authorizedAlways {
+        if wantsLocation && (authorizationStatus == .authorizedWhenInUse || authorizationStatus == .authorizedAlways) {
             manager.requestLocation()
         }
     }

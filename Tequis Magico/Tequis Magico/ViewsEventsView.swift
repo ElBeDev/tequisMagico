@@ -4,171 +4,205 @@
 //
 //  Created by Bernardo Ramírez on 02/09/2026.
 //
+//  La agenda de la web (/eventos): lo que está pasando, lo que viene y, abajo, lo que ya pasó.
+//
 
 import SwiftUI
 import SwiftData
+import MapKit
 
 struct EventsView: View {
     @Environment(\.modelContext) private var modelContext
-    @Query(sort: \Event.startDate) private var events: [Event]
-    
-    @State private var selectedSegment = 0
-    
-    var upcomingEvents: [Event] {
-        events.filter { $0.isUpcoming && $0.isActive }
-    }
-    
-    var happeningNow: [Event] {
-        events.filter { $0.isHappening && $0.isActive }
-    }
-    
-    var pastEvents: [Event] {
-        events.filter { $0.isPast && $0.isActive }
-    }
-    
+    @Query(filter: #Predicate<Event> { $0.isActive }, sort: \Event.startDate) private var events: [Event]
+    @State private var showsPast = false
+
     var body: some View {
         NavigationStack {
-            VStack {
-                // MARK: - Segmented Control
-                Picker("", selection: $selectedSegment) {
-                    Text("Próximos").tag(0)
-                    Text("En Curso").tag(1)
-                    Text("Pasados").tag(2)
-                }
-                .pickerStyle(.segmented)
-                .padding()
-                
-                // MARK: - Lista de Eventos
-                ScrollView {
-                    LazyVStack(spacing: 16) {
-                        let displayEvents: [Event] = {
-                            switch selectedSegment {
-                            case 0: return upcomingEvents
-                            case 1: return happeningNow
-                            default: return pastEvents
+            ScrollView {
+                VStack(alignment: .leading, spacing: 40) {
+                    TMPageHeader(title: "Eventos", lead: "Fiestas patronales, ferias y celebraciones de Tequisquiapan. Las fechas las confirma cada organizador: revísalas antes de viajar.")
+
+                    let happening = events.filter(\.isHappening)
+                    let upcoming = events.filter(\.isUpcoming)
+                    let past = events.filter(\.isPast).reversed()
+
+                    if happening.isEmpty && upcoming.isEmpty {
+                        Text("No hay eventos próximos por ahora.")
+                            .tmBody()
+                            .foregroundStyle(.tmMuted)
+                            .padding(.horizontal, TMSpacing.margin)
+                    }
+                    section("Está pasando", happening)
+                    section("Próximamente", upcoming)
+
+                    if !past.isEmpty {
+                        VStack(alignment: .leading, spacing: 12) {
+                            Button {
+                                withAnimation(.snappy) { showsPast.toggle() }
+                            } label: {
+                                Label(showsPast ? "Ocultar los que ya pasaron" : "Ver los que ya pasaron (\(past.count))",
+                                      systemImage: showsPast ? "chevron.up" : "chevron.down")
                             }
-                        }()
-                        
-                        if displayEvents.isEmpty {
-                            ContentUnavailableView(
-                                "No hay eventos",
-                                systemImage: "calendar",
-                                description: Text(selectedSegment == 0 ? "No hay eventos próximos" : selectedSegment == 1 ? "No hay eventos en curso" : "No hay eventos pasados")
-                            )
-                            .padding(.top, 100)
-                        } else {
-                            ForEach(displayEvents, id: \.id) { event in
-                                EventCard(event: event)
+                            .buttonStyle(.tmSecondary)
+                            .padding(.horizontal, TMSpacing.margin)
+                            if showsPast {
+                                VStack(spacing: 0) {
+                                    ForEach(Array(past)) { EventRow(event: $0) }
+                                }
+                                .padding(.horizontal, TMSpacing.margin)
                             }
                         }
                     }
-                    .padding()
                 }
-                .refreshable {
-                    await SyncService.syncEvents(existing: events, into: modelContext)
-                }
+                .padding(.vertical, 12)
             }
-            .navigationTitle("Eventos")
+            .refreshable {
+                await SyncService.syncEvents(into: modelContext)
+            }
+            .tmScreen()
+            .tmRootTitle("Eventos")
+            .tmDestinations()
+        }
+    }
+
+    @ViewBuilder
+    private func section(_ title: String, _ list: [Event]) -> some View {
+        if !list.isEmpty {
+            VStack(alignment: .leading, spacing: 8) {
+                TMSectionTitle(title)
+                VStack(spacing: 0) {
+                    ForEach(list) { EventRow(event: $0) }
+                }
+                .padding(.horizontal, TMSpacing.margin)
+            }
         }
     }
 }
 
-// MARK: - Event Card
-struct EventCard: View {
-    let event: Event
-    
+// MARK: - Ficha de evento
+
+struct EventDetailView: View {
+    @Bindable var event: Event
+    @State private var showingMapsChoice = false
+
     var body: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            // Imagen
-            Group {
-                if let thumbnailURL = event.thumbnailURL {
-                    RetryableAsyncImage(urlString: thumbnailURL) { image in
-                        image
-                            .resizable()
-                            .aspectRatio(contentMode: .fill)
-                    } placeholder: {
-                        Rectangle()
-                            .fill(.orange.opacity(0.3))
-                            .overlay {
-                                ProgressView()
-                            }
-                    }
-                } else {
-                    Rectangle()
-                        .fill(.orange.gradient)
-                        .overlay {
-                            Image(systemName: "calendar")
-                                .font(.system(size: 40))
-                                .foregroundStyle(.white.opacity(0.5))
+        ScrollView {
+            VStack(alignment: .leading, spacing: 0) {
+                VStack(alignment: .leading, spacing: 14) {
+                    (Text(event.status.label).foregroundStyle(event.isHappening ? Color.tmOk : Color.tmMuted)
+                     + Text(" · \(event.category)").foregroundStyle(.tmMuted))
+                        .tmMeta()
+                    Text(event.title)
+                        .tmDisplay()
+                        .fixedSize(horizontal: false, vertical: true)
+                        .accessibilityAddTraits(.isHeader)
+                    Text(event.dateRangeText)
+                        .tmLead()
+                    let saved = event.savedBinding
+                    SaveButton(isSaved: saved.0, savedAt: saved.1, name: event.title, full: true)
+                        .padding(.top, 4)
+                }
+                .padding(.horizontal, TMSpacing.margin)
+                .padding(.top, 8)
+                .padding(.bottom, 28)
+
+                TMPhoto(url: event.thumbnailURL, label: event.category, width: .hero)
+                    .aspectRatio(4 / 3, contentMode: .fit)
+
+                VStack(alignment: .leading, spacing: 40) {
+                    VStack(alignment: .leading, spacing: 18) {
+                        if !event.shortDescription.isEmpty {
+                            Text(event.shortDescription)
+                                .tmTitle()
+                                .fixedSize(horizontal: false, vertical: true)
                         }
-                }
-            }
-            .frame(height: 180)
-            .clipped()
-            
-            // Info
-            VStack(alignment: .leading, spacing: 12) {
-                // Fecha
-                HStack {
-                    Image(systemName: "calendar")
-                        .foregroundStyle(.orange)
-                    Text(event.startDate, style: .date)
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
-                    
-                    Spacer()
-                    
-                    if event.isFeatured {
-                        Image(systemName: "star.fill")
-                            .font(.caption)
-                            .foregroundStyle(.yellow)
+                        if !event.fullDescription.isEmpty, event.fullDescription != event.shortDescription {
+                            Text(event.fullDescription)
+                                .tmBody()
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                    }
+                    details
+                    if let coordinate = event.coordinate {
+                        Map(initialPosition: .region(MKCoordinateRegion(center: coordinate, span: MKCoordinateSpan(latitudeDelta: 0.008, longitudeDelta: 0.008)))) {
+                            Annotation(event.locationName ?? event.title, coordinate: coordinate) {
+                                Circle()
+                                    .fill(Color.tmGreen)
+                                    .frame(width: 20, height: 20)
+                                    .overlay(Circle().strokeBorder(Color.tmBg, lineWidth: 2))
+                            }
+                        }
+                        .mapStyle(.standard(emphasis: .muted, pointsOfInterest: .excludingAll))
+                        .frame(height: 220)
+                        .allowsHitTesting(false)
+                        .accessibilityLabel("Mapa del lugar del evento")
                     }
                 }
-                
-                Text(event.title)
-                    .font(.headline)
-                    .foregroundStyle(.primary)
-                
-                Text(event.shortDescription)
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
-                    .lineLimit(2)
-                
-                HStack {
-                    // Categoría
-                    Text(event.category)
-                        .font(.caption)
-                        .padding(.horizontal, 8)
-                        .padding(.vertical, 4)
-                        .background(Color.orange.opacity(0.2))
-                        .foregroundStyle(.orange)
-                        .clipShape(Capsule())
-                    
-                    Spacer()
-                    
-                    // Precio
-                    if event.isFree {
-                        Text("Gratis")
-                            .font(.caption)
-                            .fontWeight(.semibold)
-                            .foregroundStyle(.green)
-                    } else if let price = event.ticketPrice {
-                        Text(price)
-                            .font(.caption)
-                            .fontWeight(.semibold)
-                            .foregroundStyle(.secondary)
-                    }
-                }
+                .padding(.horizontal, TMSpacing.margin)
+                .padding(.vertical, 32)
             }
-            .padding()
         }
-        .background(Color(.systemBackground))
-        .clipShape(RoundedRectangle(cornerRadius: 16))
-        .shadow(color: .black.opacity(0.05), radius: 8, x: 0, y: 2)
+        .tmScreen()
+        .tmInlineTitle(event.title)
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                ShareLink(item: event.webURL, subject: Text(event.title), message: Text(event.dateRangeText)) {
+                    Image(systemName: "square.and.arrow.up")
+                }
+                .accessibilityLabel("Compartir")
+            }
+        }
+    }
+
+    private var details: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            if let location = event.locationName ?? event.address {
+                row("mappin.and.ellipse", [location, event.locationName != nil ? event.address : nil].compactMap { $0 }.joined(separator: "\n"))
+            }
+            row("ticket", event.isFree ? "Entrada libre" : (event.ticketPrice ?? "Con costo"))
+            if event.requiresReservation {
+                row("calendar.badge.checkmark", "Requiere reservación")
+            }
+            if let organizer = event.organizerName {
+                row("person", "Organiza: \(organizer)")
+            }
+            if let ticketURL = event.ticketURL, let url = URL(string: ticketURL) {
+                Link(destination: url) { Label("Boletos e información", systemImage: "arrow.up.right") }
+                    .buttonStyle(.tmSecondaryWide)
+            }
+            if let coordinate = event.coordinate {
+                Button {
+                    if MapsOpener.isGoogleMapsInstalled() {
+                        showingMapsChoice = true
+                    } else {
+                        MapsOpener.openAppleMaps(coordinate: coordinate, name: event.locationName ?? event.title)
+                    }
+                } label: {
+                    Label("Cómo llegar", systemImage: "location.north.line")
+                }
+                .buttonStyle(.tmPrimaryWide)
+                .confirmationDialog("Abrir indicaciones en…", isPresented: $showingMapsChoice, titleVisibility: .visible) {
+                    Button("Apple Maps") { MapsOpener.openAppleMaps(coordinate: coordinate, name: event.locationName ?? event.title) }
+                    Button("Google Maps") { MapsOpener.openGoogleMaps(coordinate: coordinate, name: event.locationName ?? event.title) }
+                    Button("Cancelar", role: .cancel) {}
+                }
+            }
+        }
+        .padding(24)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(.tmSurface)
+    }
+
+    private func row(_ icon: String, _ text: String) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 12) {
+            Image(systemName: icon).frame(width: 20)
+            Text(text).tmBody().fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 0)
+        }
     }
 }
 
 #Preview {
     EventsView()
-        .modelContainer(for: [Event.self], inMemory: true)
+        .modelContainer(for: [Event.self, Place.self], inMemory: true)
 }
