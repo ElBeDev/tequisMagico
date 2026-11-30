@@ -20,7 +20,10 @@ Todo lo del proyecto en un solo lugar. Empieza por "El proyecto hoy" y luego ve 
 | [`negocio/plan-monetizacion-hoteles.md`](negocio/plan-monetizacion-hoteles.md) | Plan para ganar con el tráfico de "Dónde dormir": botón de reservar con afiliados (Booking, Expedia, Vrbo…), medición de cada clic con `/go/`, negocios que llegan solos y fases |
 | [`negocio/fase1-monetizacion-avance.md`](negocio/fase1-monetizacion-avance.md) | Avance de la fase 1 de monetización: qué está hecho, cómo quedó armado `/go/`, pruebas, pasos de despliegue y hallazgos |
 | [`datos/hospedaje-plataformas-2026-11.md`](datos/hospedaje-plataformas-2026-11.md) | En qué plataformas de reserva (Booking, Airbnb, Expedia…) está cada alojamiento, con su comprobación |
+| [`datos/hospedaje-altas-propuestas-2026-11-29.md`](datos/hospedaje-altas-propuestas-2026-11-29.md) | Alojamientos que están en Booking y no en el panel: fuentes, datos y si conviene darlos de alta |
+| [`negocio/plan-transporte-y-afiliados.md`](negocio/plan-transporte-y-afiliados.md) | **Documento maestro** de transporte, tours y afiliados: qué está hecho, qué falta subir, qué investigar, qué páginas hacer y en qué orden, con referencias |
 | [`negocio/afiliados/`](negocio/afiliados/README.md) | Redes y programas de afiliados: estado del registro de cada una, lo que dice su contrato y las reglas que salen de ellos |
+| [`negocio/afiliados/investigacion-2026-11-29/`](negocio/afiliados/investigacion-2026-11-29/) | Segunda ronda de investigación de afiliados (29 nov 2026): traslados, autos y autobuses, tours concretos, redes y extras (eSIM, seguro) |
 | [`negocio/redes-sociales-meta.md`](negocio/redes-sociales-meta.md) | Facebook e Instagram de Tequis Mágico: estado de la configuración en Meta, pasos que faltan, cómo se publica y cómo se les escribe a los negocios |
 | [`negocio/precios-servicios-2026-11.md`](negocio/precios-servicios-2026-11.md) | Precios de páginas web, arreglos y fotos para negocios, en pago único o mensual. Aprobados el 24 nov 2026, sin IVA |
 | [`negocio/propuesta-sitio-web.md`](negocio/propuesta-sitio-web.md) | Propuesta del sitio web público: mercado, competencia, modelo de negocio, arquitectura y plan por fases |
@@ -30,6 +33,8 @@ Todo lo del proyecto en un solo lugar. Empieza por "El proyecto hoy" y luego ve 
 | [`datos/base-de-datos.md`](datos/base-de-datos.md) | La base PostgreSQL: archivos SQL, qué datos están verificados y cuáles no |
 | [`datos/creditos-imagenes.md`](datos/creditos-imagenes.md) | Origen y licencia de cada foto (atribución obligatoria) |
 | [`datos/investigacion-guias-2026-11.md`](datos/investigacion-guias-2026-11.md) | Investigación con fuentes de las guías de la web: viñedos, queserías, familia, Bernal; lugares de la base que no existen |
+| [`datos/investigacion-moverse-2026-11.md`](datos/investigacion-moverse-2026-11.md) | Investigación con fuentes para "Moverse en Tequis" y "Querétaro ↔ Tequis": terminal, Flecha Azul y último autobús, taxi del AIQ, QroVan a San Juan del Río, taxis, tranvía, estacionamientos |
+| [`datos/investigacion-paseos-2026-11.md`](datos/investigacion-paseos-2026-11.md) | Destinos de paseo desde Tequis con coordenadas de OpenStreetMap y transporte público; las distancias de `/distancias` salen de [`datos/distancias-osrm-2026-11.json`](datos/distancias-osrm-2026-11.json) (`node deploy/distancias-osrm.mjs`) |
 | [`historico/`](historico/) | Documentos viejos (catálogo original de los 50 lugares y setup inicial). **No reflejan el estado actual** |
 
 Fuera de esta carpeta, a propósito:

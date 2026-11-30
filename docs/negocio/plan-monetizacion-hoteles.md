@@ -173,13 +173,22 @@ Avance, pruebas y pasos de despliegue: [`fase1-monetizacion-avance.md`](fase1-mo
 - Registrarse en Booking (afiliados), el Travel Creator Program de Expedia Group, Agoda y Trip.com, y revisar Travelpayouts y Despegar.
 - Pasar los identificadores de afiliado. Van al `.env` del panel en el VPS, no al repo.
 
+### Hecho fuera de fase (29 nov 2026)
+
+- **"Dónde dormir cerca"** (`web/components/StayNearby.tsx`): alojamientos confirmados con plataforma, del más cercano al más lejano, en las páginas de eventos (Villa Navideña, Festival del Globo…) y en las fichas que no son de hospedaje. **Nunca** en eventos o fichas de vino, cerveza o bares (`isAlcoholRelated`).
+- **"Se reservan en línea"** al pie de `/lugares/hospedaje` y de cada página por tipo de hospedaje, con preguntas frecuentes armadas con los datos del listado y el año en el `<title>` (las búsquedas de "hoteles con alberca / pet friendly / centro" estaban en la posición 9–13 con 0 clics).
+- **"Visítalo con un tour"** en las fichas que salen en el itinerario de un tour en línea (globo, Freixenet, Viñedos Azteca, San Patricio, Bocanegra, La Mexicana Olé): `web/lib/placeTours.ts`.
+
+- **Más hoteles con botón** (29 nov 2026): 27 fichas de plataforma comprobadas en Chrome (nombre y dirección) para 9 alojamientos que no tenían ninguna (`database/databaseseed_plataformas_2026-11-29.sql`, cargado). Ahora **39 de 58** alojamientos tienen botón de plataforma. Casi todas son de Expedia, Hotels.com, Agoda y Trip.com, que todavía no tienen afiliado: se miden y empiezan a pagar al aprobarse esos programas. Detalle: [`../datos/hospedaje-plataformas-2026-11.md`](../datos/hospedaje-plataformas-2026-11.md).
+- **Pendiente del dueño:** las altas propuestas (Maridelfi, Gran Misiones, La Herencia, Casa Martha y El Patio, este último por confirmar que no es hotel de paso) y las reactivaciones de Villa 12 y Casa Pahpaqui (activos en Booking en nov 2026, pero sin web ni redes propias: la regla del 19 nov los dio de baja). Ver [`../datos/hospedaje-altas-propuestas-2026-11-29.md`](../datos/hospedaje-altas-propuestas-2026-11-29.md). Posibles cierres: Chalets Media Luna, Regalo del Alma, Casa Frida y El Pedregal.
+
 ### Fase 2 — diciembre a febrero
 
-- [ ] La app también pasa por `/go/`, con el bloque de reservar y `src=app:…`. Necesita una versión nueva en el App Store
-- [ ] Página `/para-negocios` en español e inglés
-- [ ] Selector de fechas que alimente el enlace de la plataforma y el mensaje de WhatsApp. **Sube de prioridad:** Booking solo paga si se reserva en la misma sesión ([`afiliados/booking.md`](afiliados/booking.md)), y con fechas es más fácil que reserven en ese momento
-- [ ] Reporte por lugar y mes en el panel: vistas, clics por canal y comparación con su categoría y con el mes anterior
-- [ ] Destacados de pago con `featured_until`, que vencen solos
+- [x] La app también pasa por `/go/` (29 nov 2026): bloque "Reserva tu estancia" en la ficha de hospedaje con `src=app:ficha&p=app`. Con `p=app` y afiliado, el panel responde con una página mínima que redirige con JavaScript, para que el clic llegue con origen (CJ). Sale en la primera versión del App Store
+- [x] Página `/para-negocios` (`/en/for-businesses`) en español e inglés (29 nov 2026), enlazada desde el pie y desde "¿Es tu negocio?" de cada ficha. **Sin precios**: se mandan por correo (decisión del dueño pendiente)
+- [x] (29 nov 2026) Selector de fechas que alimente el enlace de la plataforma y el mensaje de WhatsApp: `?ci=&co=&ad=` en `/go/`, `withStay` en `web-admin/lib/go.ts`; las fechas se recuerdan en el navegador. **Sube de prioridad:** Booking solo paga si se reserva en la misma sesión ([`afiliados/booking.md`](afiliados/booking.md)), y con fechas es más fácil que reserven en ese momento
+- [x] Reporte por lugar y mes en el panel (`/admin/clics/<id>`, 29 nov 2026): vistas, clics por canal y página de origen, contra el promedio de su categoría; se imprime o se guarda como PDF
+- [x] Destacados de pago que vencen solos (29 nov 2026): columna `places.sponsored_until` (`database/databasemigration_patrocinio_2026-11-29.sql`), campo "Patrocinado hasta" en el panel; en la web van primero en su categoría, sus páginas por tipo y "Se reservan en línea", con la etiqueta "Patrocinado". Solo con `content_verified`
 - [ ] Importar a mano los reportes de las plataformas y cruzarlos por `src`
 - [ ] Guía "Best hotels in Tequisquiapan" en inglés
 

@@ -1,11 +1,11 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import { pool } from '@/lib/db';
 import {
-  UUID_RE, cleanParams, clickSid, isBot, isChannel, isPlatform, mapsUrl, platformUrl, whatsappUrl,
-  type Channel,
+  UUID_RE, cleanParams, cleanStay, clickSid, hasAffiliate, isBot, isChannel, isPlatform, mapsUrl, platformUrl, whatsappUrl, withStay,
+  type Channel, type Stay,
 } from '@/lib/go';
 
-// /go/<place_id>/<canal>?src=<página>&lang=es|en&p=web|app
+// /go/<place_id>/<canal>?src=<página>&lang=es|en&p=web|app[&ci=AAAA-MM-DD&co=AAAA-MM-DD&ad=2]
 //   GET  → registra el clic y redirige (302) al destino: plataforma (con afiliado si hay), WhatsApp
 //          con el mensaje y el código del lugar, web propia, Maps, redes.
 //   POST → solo registra (sendBeacon): vistas de ficha (canal "view") y los enlaces que no se pueden
@@ -49,13 +49,13 @@ async function record(placeId: string, kind: 'click' | 'view', channel: string |
   }
 }
 
-function destination(place: PlaceRow, channel: Channel, link: string | null, params: ReturnType<typeof cleanParams>): string | null {
+function destination(place: PlaceRow, channel: Channel, link: string | null, params: ReturnType<typeof cleanParams>, stay: Stay | null): string | null {
   if (isPlatform(channel)) {
-    return link ? platformUrl(channel, link, clickSid(place.ref_code, params.source, params.lang)) : null;
+    return link ? platformUrl(channel, withStay(channel, link, stay), clickSid(place.ref_code, params.source, params.lang)) : null;
   }
   switch (channel) {
     case 'whatsapp':
-      return place.whatsapp_number ? whatsappUrl(place.whatsapp_number, place.ref_code, params.lang) : null;
+      return place.whatsapp_number ? whatsappUrl(place.whatsapp_number, place.ref_code, params.lang, stay) : null;
     case 'website':
       return place.website;
     case 'maps':
@@ -87,7 +87,7 @@ export async function GET(request: NextRequest, ctx: RouteContext<'/go/[id]/[cha
     [id, channel],
   );
   const place = result.rows[0];
-  const target = place ? destination(place, channel, place.link, params) : null;
+  const target = place ? destination(place, channel, place.link, params, cleanStay(request.nextUrl.searchParams)) : null;
 
   // Si el dato cambió entre la caché de la web (5 min) y ahora, a la portada y sin registrar nada.
   if (!place || !target || !/^https:\/\//.test(target)) {
@@ -97,7 +97,23 @@ export async function GET(request: NextRequest, ctx: RouteContext<'/go/[id]/[cha
   if (!isBot(request.headers.get('user-agent'))) {
     await record(place.id, 'click', channel, params);
   }
+  // Desde la app, Safari abre /go/ sin página de origen, y un 302 tampoco la pone: la plataforma
+  // recibiría el clic sin origen y CJ lo reporta (docs/negocio/afiliados/booking.md). Con afiliado, se
+  // sirve una página mínima que redirige con JavaScript: el origen queda en tequismagico.com.
+  if (params.platform === 'app' && isPlatform(channel) && hasAffiliate(channel)) {
+    return new NextResponse(handoffPage(target, params.lang), {
+      status: 200,
+      headers: { ...NO_STORE, 'Content-Type': 'text/html; charset=utf-8' },
+    });
+  }
   return NextResponse.redirect(target, { status: 302, headers: NO_STORE });
+}
+
+function handoffPage(target: string, lang: string): string {
+  const url = JSON.stringify(target).replace(/</g, '\\u003c');
+  const safe = target.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+  const text = lang === 'en' ? 'Taking you to the booking site…' : 'Te llevamos a la página de reservas…';
+  return `<!doctype html><html lang="${lang === 'en' ? 'en' : 'es'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Tequis Mágico</title></head><body style="font-family:system-ui,sans-serif;background:#f1efea;color:#1f2a1a;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0"><p>${text} <a href="${safe}" style="color:inherit">${lang === 'en' ? 'Continue' : 'Continuar'}</a></p><script>location.replace(${url});</script></body></html>`;
 }
 
 export async function POST(request: NextRequest, ctx: RouteContext<'/go/[id]/[channel]'>) {

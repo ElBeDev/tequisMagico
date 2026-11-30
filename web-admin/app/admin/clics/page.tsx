@@ -153,7 +153,10 @@ export default async function ClicsPage({ searchParams }: PageProps<'/admin/clic
                 const clicks = Number(r.clicks);
                 return (
                   <tr key={r.id} className="border-t">
-                    <td className="py-2"><Link href={`/admin/places/${r.id}/edit`} className="hover:underline">{r.name}</Link></td>
+                    <td className="py-2">
+                      <Link href={`/admin/places/${r.id}/edit`} className="hover:underline">{r.name}</Link>{' '}
+                      <Link href={`/admin/clics/${r.id}`} className="text-xs text-gray-500 underline">reporte</Link>
+                    </td>
                     <td className="text-gray-500">{r.ref_code}</td>
                     <td className="text-right">{views}</td>
                     <td className="text-right">{clicks}</td>

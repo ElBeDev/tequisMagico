@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { SITE_NAME, SITE_LOGO, SITE_URL, getPlaces, toSummary } from '@/lib/data';
+import { SITE_ORG, SITE_URL, getPlaces, toSummary } from '@/lib/data';
 import { GUIDES, getGuide, guidesFor } from '@/lib/guides';
 import { dict } from '@/lib/dict';
 import { LANGS, alternates, href, langOf } from '@/lib/i18n';
@@ -9,7 +9,7 @@ import { PageHero } from '@/components/PageHero';
 import { ArchPhoto } from '@/components/Frame';
 import { JsonLd, PlaceRow } from '@/components/Cards';
 import GuideText from '@/components/GuideText';
-import { bookingCtas, relFor } from '@/lib/go';
+import { bookingCtas, isAffiliatePlatform, linkHref, linkRel, relFor } from '@/lib/go';
 
 export const revalidate = 300;
 
@@ -44,6 +44,16 @@ export default async function GuidePage({ params }: PageProps<'/[lang]/guias/[sl
   const places = await getPlaces(lang).catch(() => []);
   const byName = new Map(places.map((p) => [p.name, p]));
   const translated = guidesFor(lang);
+  // Aviso de afiliado: botones de /go/x/ con afiliado, o un alojamiento de la guía cuyo botón principal
+  // es una plataforma con afiliado (Expedia, Booking…).
+  const hasAffiliate = guide.sections.some(
+    (s) =>
+      s.links?.some((l) => isAffiliatePlatform(l.platform)) ||
+      s.places?.some((name) => {
+        const place = byName.get(name);
+        return place?.category === 'hospedaje' && !!bookingCtas(place, `guia:${guide.slug}`, lang).primary?.affiliate;
+      }),
+  );
   const others = GUIDES.map((g, i) => ({ esSlug: g.slug, title: translated[i].title })).filter((g) => g.esSlug !== p.slug);
 
   return (
@@ -57,8 +67,8 @@ export default async function GuidePage({ params }: PageProps<'/[lang]/guias/[sl
           image: guide.photo.src,
           inLanguage: en ? 'en' : 'es-MX',
           dateModified: guide.updatedISO,
-          author: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
-          publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL, logo: SITE_LOGO },
+          author: SITE_ORG,
+          publisher: SITE_ORG,
           mainEntityOfPage: `${SITE_URL}${href(lang, `/guias/${p.slug}`)}`,
         }}
       />
@@ -84,6 +94,13 @@ export default async function GuidePage({ params }: PageProps<'/[lang]/guias/[sl
             <p key={p}><GuideText text={p} lang={lang} /></p>
           ))}
         </div>
+        {hasAffiliate && (
+          <p className="meta mt-6 max-w-[60ch] text-muted">
+            {en
+              ? 'Some links are affiliate links: if you book, we may earn a commission at no extra cost to you.'
+              : 'Algunos enlaces son de afiliado: si reservas, podemos recibir una comisión sin costo extra para ti.'}
+          </p>
+        )}
       </div>
 
       {guide.sections.map((s) => {
@@ -104,6 +121,22 @@ export default async function GuidePage({ params }: PageProps<'/[lang]/guias/[sl
                 <p data-reveal="up" className="mt-8 max-w-[60ch] bg-surface p-6 sm:p-8">
                   <GuideText text={s.tip} lang={lang} />
                 </p>
+              )}
+              {s.links && s.links.length > 0 && (
+                <div data-reveal="up" className="mt-8 flex flex-col items-start gap-3">
+                  {s.links.map((l, i) => (
+                    // Sin rel="noreferrer": las redes revisan el origen de cada clic (lib/go.ts).
+                    <a
+                      key={l.key}
+                      href={linkHref(l.key, `guia:${guide.slug}`, lang)}
+                      target="_blank"
+                      rel={linkRel(l.platform)}
+                      className={i === 0 ? 'btn' : 'font-medium underline decoration-1 underline-offset-4 hover:decoration-2'}
+                    >
+                      {l.label}
+                    </a>
+                  ))}
+                </div>
               )}
               {rows.length > 0 && (
                 <ul data-reveal="up" className="mt-8 max-w-[640px]">

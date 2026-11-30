@@ -16,16 +16,30 @@ Este archivo dice en qué vamos y cómo se hace cada paso. **Al avanzar, se actu
 | Portafolio comercial `tequismagicomx` con la página y el Instagram | ✅ Hecho |
 | App `tequisMagicoPublicador` creada en Meta for Developers y dentro del portafolio | ✅ Hecha |
 | Privacidad, términos y correo de contacto en la app | ✅ Puestos |
-| Ícono, categoría, URL de eliminación de datos y dominio en la app | ⬜ Falta |
-| Publicar la app (pasar de "Sin publicar" a Live) | ⬜ Falta |
-| Usuario del sistema `tequis-bot` con token que no caduca | ⬜ Falta |
+| Ícono, categoría ("Negocios y páginas"), términos, URL de eliminación de datos y dominio en la app | ✅ 29 nov |
+| Publicar la app (pasar de "Sin publicar" a Live) | ⏸ Bloqueado: Meta pide "completar todos los requisitos" (la verificación del negocio, entre otros). Ver abajo si hace falta |
+| Usuario del sistema `tequis-bot` con token que no caduca | ✅ 29 nov |
+| Facebook: foto de perfil (el Globo), portada, presentación y enlace al Instagram | ✅ 29 nov |
+| Instagram: foto, nombre, presentación y enlaces | ✅ 29 nov (foto y presentación desde instagram.com; nombre desde el Centro de cuentas, con la contraseña del dueño; enlaces desde el celular) |
 | Restablecer la clave secreta de la app (se pegó en un chat) | ⬜ Falta |
 | Activar los mensajes de Instagram en la bandeja de Business Suite | ⬜ Opcional |
-| Script `deploy/meta-post.mjs` para publicar en las dos redes | ⬜ Falta (lo hace Claude con el token) |
+| La web enlaza las redes: íconos en el pie de página (`rel="me"`) y `sameAs` de la organización en el JSON-LD de la portada y las guías (`SITE_SOCIAL`/`SITE_ORG` en `web/lib/data.ts`), y la pestaña "Más" de la app de iOS (sale en la siguiente versión) | ✅ 29 nov, desplegado |
+| Script `deploy/meta-post.mjs` para publicar en las dos redes | ✅ 29 nov (probado en ensayo; falta la primera publicación real) |
 | Primeras 6 a 9 publicaciones | ⬜ Falta |
 | Primeros mensajes a negocios | ⬜ Falta (después de las publicaciones) |
 
 Revisado por dentro el 28 nov 2026: la página, el Instagram y la app ya están en el portafolio y el único administrador de la app es el dueño.
+
+### Lo que se hizo el 29 nov 2026
+
+- **App:** ícono (el Globo, `icono-verde-1024.png`), categoría "Negocios y páginas", términos en `https://tequismagico.com/terminos` y eliminación de datos en `/privacidad`. Al darle **Publicar** sale "No se pudo publicar esta app porque no se completaron todos los requisitos": la app trae 15 casos de uso (anuncios, WhatsApp, Threads, catálogos…) y el portafolio no está verificado. **No hace falta para publicar en lo nuestro:** el token del usuario del sistema funciona con la app sin publicar. Lo único por confirmar es si una publicación hecha con la app sin publicar la ve todo el mundo; se revisa con la primera publicación (abrir el enlace sin sesión). Si no se ve, las opciones son quitar los casos de uso que no usamos y volver a intentar, o verificar el negocio.
+- **Usuario del sistema `tequis-bot`** (id `61597264042380`), rol **Employee**, no Admin: con control de la página, el Instagram y la app alcanza, y si el token se filtra no da acceso al resto del portafolio. Activos:
+  - Página: Contenido, Actividad de la comunidad, Mensajes y Estadísticas.
+  - Instagram: Contenido, Mensajes, Actividad de la comunidad y Estadísticas.
+  - App: Desarrollar app.
+- **Token** que no caduca, guardado en `~/.config/tequis/meta-token.txt` (copiado con el botón de Meta y `pbpaste`, sin pasar por ningún chat). Permisos: `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `pages_manage_engagement`, `pages_manage_metadata`, `pages_messaging`, `read_insights`, `instagram_basic`, `instagram_content_publish`, `instagram_manage_comments`, `instagram_manage_insights`, `instagram_manage_messages` y `business_management`. Para generarlo se aceptaron la política de no discriminación de Meta y sus Platform Terms y Developer Policies (con el sí del dueño).
+- **Facebook:** foto de perfil (el Globo), portada de marca ([`../marca/redes/portada-facebook.png`](../marca/redes/portada-facebook.png), 1640 × 624, cabe en el recorte de celular), presentación "Guía independiente de Tequisquiapan, Pueblo Mágico: qué hacer, dónde comer y dónde dormir." y enlace al Instagram. La web y el correo ya estaban.
+- **El API no deja editar perfiles:** cambiar foto o presentación de la página da error de permisos aunque el token tenga `pages_manage_metadata`, y el perfil de Instagram no se puede tocar por API. Eso se hace a mano (Business Suite → Editar página de Facebook). Para editar Instagram desde Business Suite, Meta pide "verificar la cuenta" iniciando sesión en Instagram; en el Chrome de la Mac la sesión abierta de Instagram es la cuenta personal del dueño, no @tequismagicomx.
 
 ## Datos de la cuenta
 
@@ -34,9 +48,11 @@ Estos identificadores no son secretos; las llaves sí, y **nunca van en el repo*
 | Qué | Valor |
 |---|---|
 | Portafolio comercial | `tequismagicomx`, id `1149638317914964` |
-| Página de Facebook | Tequis Mágico, id `1499316263258539` |
+| Página de Facebook | Tequis Mágico, id `1499316263258539`, [facebook.com/tequismagicomx](https://www.facebook.com/tequismagicomx) (nombre de usuario desde el 29 nov 2026; antes solo `profile.php?id=61597246731587`) |
 | Instagram | @tequismagicomx |
 | App | `tequisMagicoPublicador`, id `1480899650672781` (tipo Business) |
+| Instagram para el API | id `17841480349945279` |
+| Usuario del sistema | `tequis-bot`, id `61597264042380` (Employee) |
 | Llaves (solo en la Mac) | `~/.config/tequis/meta-app-id.txt`, `meta-app-secret.txt` y `meta-token.txt`, con `chmod 600` |
 
 ## Lo que Meta no deja hacer
@@ -59,7 +75,7 @@ En [developers.facebook.com](https://developers.facebook.com) → la app → Con
 - **Dominios de la app:** `tequismagico.com`.
 - **Guardar cambios**, y luego **Publicar**. En modo "Sin publicar", lo que publique la app probablemente solo lo vean quienes tienen un rol en ella. Como la app solo usa nuestra página y nuestro Instagram, no debería pedir revisión de Meta. Si al publicar la pide, se anota aquí qué pantalla salió.
 
-### 2. Usuario del sistema y token
+### 2. Usuario del sistema y token (✅ hecho el 29 nov 2026, con rol Employee)
 
 En [business.facebook.com](https://business.facebook.com) → Configuración → Usuarios → **Usuarios del sistema**:
 
@@ -77,20 +93,47 @@ En [business.facebook.com](https://business.facebook.com) → Configuración →
 
 ### 3. Restablecer la clave secreta
 
-La clave secreta se pegó una vez en un chat. En Básica → Clave secreta de la app → **Restablecer**. Luego, con la nueva copiada:
+La clave secreta se pegó una vez en un chat. En Básica → Clave secreta de la app → **Restablecer**. Meta pide volver a escribir la contraseña de Facebook, así que lo hace el dueño (Claude lo intentó el 29 nov y se detuvo ahí). Ningún script usa la clave secreta: publicar va con el token del usuario del sistema. Luego, con la nueva copiada:
 ```
 pbpaste > ~/.config/tequis/meta-app-secret.txt && chmod 600 ~/.config/tequis/meta-app-secret.txt
 ```
 
 ### 4. Mensajes de Instagram en Business Suite (opcional)
 
-En la portada de Business Suite hay un aviso sobre los mensajes de Instagram, con el botón **Empezar**. Al activarlo, los mensajes directos de Instagram salen en la misma bandeja que los de Facebook, y desde ahí se mandan los mensajes a los negocios.
+En la portada de Business Suite hay un aviso sobre los mensajes de Instagram, con el botón **Empezar**. Al activarlo, los mensajes directos de Instagram salen en la misma bandeja que los de Facebook, y desde ahí se mandan los mensajes a los negocios. El 29 nov 2026 el botón **Confirmar** se quedaba cargando sin terminar; lo más probable es que antes haya que verificar la cuenta de Instagram en Business Suite (iniciar sesión con @tequismagicomx), lo mismo que pide "Editar perfil de Instagram".
+
+### 5. Perfil de Instagram (✅ hecho el 29 nov 2026)
+
+El API no lo permite y la web de Instagram no deja editar enlaces. En la app, con la cuenta @tequismagicomx → **Editar perfil**:
+
+- **Foto:** el Globo, [`web/public/logo/icono-verde-1024.png`](../../web/public/logo/icono-verde-1024.png) (mandarla al celular por AirDrop).
+- **Nombre:** `Tequis Mágico | Tequisquiapan` (29 de 30 caracteres; el nombre sí cuenta para la búsqueda de Instagram).
+- **Presentación** (125 de 150 caracteres):
+  ```
+  Guía independiente de Tequisquiapan, Pueblo Mágico 🎈
+  Qué hacer, dónde comer y dónde dormir
+  Solo lugares con datos confirmados
+  ```
+- **Enlaces:** `https://tequismagico.com` con el título "Guía de Tequis", y `https://www.expedia.mx/shop/tequismagico` con el título "Hoteles en Expedia #ad" (la marca #ad la piden los términos de Expedia, 9.2).
+- **Categoría:** Guía de turismo (ya está).
 
 ## Lo que sigue (lo hace Claude con el token)
 
-1. Con el token, sacar los IDs (el de la cuenta de Instagram para el API) y comprobar que cada permiso funciona.
-2. Escribir `deploy/meta-post.mjs`: publica una foto con texto en la página y en Instagram. Instagram pide la foto en una URL pública: se usan las de `panel.tequismagico.com/uploads/`.
-3. Proponer las primeras publicaciones, sacadas de las guías, los lugares confirmados (`content_verified = true`) y los eventos. Cada una se enseña antes y sale solo con el sí del dueño.
+1. ✅ IDs sacados y permisos probados (`node deploy/meta-post.mjs --estado`).
+2. ✅ `deploy/meta-post.mjs`: publica una foto con texto en la página y en Instagram. Sin `--publicar` solo enseña lo que haría. Para Instagram convierte la foto a JPEG, la sube por `scp` a `/srv/tequis/uploads/redes/` del VPS y la pasa como `https://panel.tequismagico.com/uploads/redes/<archivo>`.
+3. Proponer las primeras publicaciones, sacadas de las guías, los lugares confirmados (`content_verified = true`) y los eventos. Cada una se enseña antes y sale solo con el sí del dueño. ✅ Las primeras 4 salieron el 29 nov (bitácora abajo); faltan 2 a 5 más antes de los mensajes a negocios.
+4. ✅ Con la app sin publicar, la primera publicación de Facebook salió con privacidad "Público" (`privacy.value = EVERYONE`, `is_published = true`), así que no hace falta publicar la app.
+
+## Bitácora de publicaciones
+
+Los textos y fotos de cada publicación se guardan junto a este archivo en [`redes/`](redes/) con el número de la tabla.
+
+| # | Fecha | Tema | Foto | Facebook | Instagram |
+|---|---|---|---|---|---|
+| 02 | 29 nov 2026 | Villa Navideña → `/guias/navidad` | Parroquia de noche, Jjos2018, CC BY-SA 4.0 | [post](https://www.facebook.com/122094221427574891/posts/122094221415574891) | [post](https://www.instagram.com/p/DgWENqcoFkr/) |
+| 03 | 29 nov 2026 | Fin de semana → `/guias/fin-de-semana` | Plaza y quiosco, AlejandroLinaresGarcia, CC BY-SA 3.0 | [post](https://www.facebook.com/122094221427574891/posts/122094222903574891) | [post](https://www.instagram.com/p/DgWE3S8oIRc/) |
+| 04 | 29 nov 2026 | Tequis en un día → `/guias/en-un-dia` | Portales (recortada a 4:5), A01703787 Edith, CC BY-SA 4.0 | [post](https://www.facebook.com/122094221427574891/posts/122094223467574891) | [post](https://www.instagram.com/p/DgWFe-tIDHm/) |
+| 01 | 29 nov 2026 | Tienda de Expedia (#ad) → `expedia.mx/shop/tequismagico` | Tarjeta de marca, [`../marca/redes/post-travel-shop.png`](../marca/redes/post-travel-shop.png) | [post](https://www.facebook.com/122094221427574891/posts/122094223965574891) | [post](https://www.instagram.com/p/DgWGHOzDVuo/) |
 
 ## Reglas para publicar
 
@@ -102,6 +145,7 @@ En la portada de Business Suite hay un aviso sobre los mensajes de Instagram, co
 - **Solo lugares confirmados.** Lo que se presume en las redes cumple la misma regla que la portada de la web.
 - **Mismos datos que la web:** nada de calificaciones ni reseñas de la carga inicial, y nada que no tenga fuente.
 - El enlace de cada publicación va a la página de la web (ficha, guía o evento), no a la portada.
+- **Excepción: la Travel Shop de Expedia** (`expedia.mx/shop/tequismagico`). Expedia la hizo para compartirla en redes y sus términos (9.2) piden marcar la publicación con **#ad** en un lugar visible. Es el único enlace de afiliado que va directo en redes; los demás programas (Discover Cars, CJ) lo prohíben o piden declararlo aparte. Imagen: tarjeta de marca, sin fotos de los hoteles.
 
 ## Mensajes a los negocios
 

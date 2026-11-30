@@ -24,6 +24,26 @@ El formulario de datos de pago tiene un error:
 
 El dueño no quiere cobrar por PayPal. Se decidió escribirle a soporte (Ayuda → Contacto) con el ID de afiliado para que arreglen el campo o registren la cuenta. Mientras no haya comisiones no se pierde nada.
 
+### Mensaje para soporte (listo, 29 nov 2026)
+
+Se manda desde el portal de socios (Ayuda → Contacto), con la sesión iniciada, para que llegue ligado a la cuenta. Va en inglés porque el equipo de socios está en Berlín.
+
+> **Subject:** Payment details: the CLABE field only accepts 12 characters (Partner ID MWFKQ4L)
+>
+> Hello,
+>
+> I'm trying to add my bank details in Settings → Payment details (bank transfer, BBVA México, SWIFT BCMRMXMMPYM). The field "Clave Bancaria Estandarizada (CLABE)" asks for the CLABE, but Mexican CLABE numbers always have 18 digits and the field only accepts 12 characters, so I can't save the form. The "Account number" field does accept the 18 digits.
+>
+> Could you please fix the field or register the account for me? I don't want to be paid through PayPal. I can send the details through a secure channel if you need them.
+>
+> Partner ID: MWFKQ4L
+> Website: https://tequismagico.com
+>
+> Thank you!
+
+No se ponen la CLABE ni el número de cuenta en el mensaje: si los piden, que sea por el canal que ellos indiquen.
+
+- [x] Mensaje enviado por el dueño (29 nov 2026).
 - [ ] Respuesta de soporte de GetYourGuide sobre la CLABE.
 - [ ] Datos bancarios guardados.
 

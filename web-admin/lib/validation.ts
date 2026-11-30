@@ -24,6 +24,9 @@ export function validatePlaceFields(body: any, { requireAll }: { requireAll: boo
       return `category debe ser uno de: ${PLACE_CATEGORIES.join(', ')}`;
     }
   }
+  if ('sponsored_until' in body && body.sponsored_until != null && !(typeof body.sponsored_until === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(body.sponsored_until))) {
+    return 'sponsored_until debe ser una fecha AAAA-MM-DD o null';
+  }
   if ('price_range' in body && body.price_range != null && !PRICE_RANGES.includes(body.price_range)) {
     return `price_range debe ser uno de: ${PRICE_RANGES.join(', ')}`;
   }

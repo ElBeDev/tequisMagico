@@ -3,7 +3,8 @@ import { Gilda_Display, Outfit } from "next/font/google";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Logo } from "@/components/Logo";
-import { SITE_NAME, SITE_URL, getEvents, getPlaces, todayInTequis } from "@/lib/data";
+import { SITE_NAME, SITE_SOCIAL, SITE_URL, getEvents, getPlaces, todayInTequis } from "@/lib/data";
+import { FacebookIcon, InstagramIcon } from "@/components/SocialIcons";
 import { dict } from "@/lib/dict";
 import { LANGS, LOCALE, href, isLang, type Lang } from "@/lib/i18n";
 import { buildNav } from "@/lib/nav";
@@ -72,7 +73,18 @@ const FOOTER_LINKS = (lang: Lang) => {
         { href: "/guias", label: L("Guías de viaje", "Travel guides") },
         { href: "/mi-viaje", label: L("Mi viaje", "My trip") },
         { href: "/app", label: L("La app", "The app") },
+        { href: "/para-negocios", label: L("Para negocios", "For businesses") },
         { href: "/creditos", label: L("Créditos de fotos", "Photo credits") },
+      ],
+    },
+    {
+      title: L("Llegar y moverse", "Getting here"),
+      links: [
+        { href: "/traslados", label: L("Traslados desde la CDMX", "Transfers from Mexico City") },
+        { href: "/traslados/queretaro", label: L("Desde Querétaro", "From Querétaro") },
+        { href: "/moverse", label: L("Moverse en Tequis", "Getting around") },
+        { href: "/tours", label: L("Tours y excursiones", "Tours and day trips") },
+        { href: "/distancias", label: L("Distancias", "Distances") },
       ],
     },
   ];
@@ -141,7 +153,18 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
           </div>
           <div className="frame mt-8 flex flex-col gap-3 text-white/65 sm:flex-row sm:items-center sm:justify-between">
             <p className="meta">© {new Date().getFullYear()} {SITE_NAME}. {t.footerIndependent}</p>
-            <ul className="meta flex gap-6">
+            <ul className="meta flex flex-wrap items-center gap-x-6 gap-y-3">
+              {/* rel="me": le dice a buscadores que estas cuentas son del sitio (igual que el sameAs). */}
+              <li>
+                <a href={SITE_SOCIAL.instagram} target="_blank" rel="me noopener" aria-label="Instagram @tequismagicomx" className="flex items-center gap-2 hover:text-white">
+                  <InstagramIcon className="size-5" /> Instagram
+                </a>
+              </li>
+              <li>
+                <a href={SITE_SOCIAL.facebook} target="_blank" rel="me noopener" aria-label="Facebook Tequis Mágico" className="flex items-center gap-2 hover:text-white">
+                  <FacebookIcon className="size-5" /> Facebook
+                </a>
+              </li>
               <li>
                 <Link href={href(lang, "/privacidad")} className="hover:text-white hover:underline">{t.privacy}</Link>
               </li>

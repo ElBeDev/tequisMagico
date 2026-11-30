@@ -41,6 +41,8 @@ export default function EditPlacePage({ params }: { params: Promise<{ id: string
           is_featured: !!p.is_featured,
           is_verified: !!p.is_verified,
           content_verified: !!p.content_verified,
+          // DATE llega como Date de pg (medianoche local del servidor, que está en UTC).
+          sponsored_until: p.sponsored_until ? (p.sponsored_until instanceof Date ? p.sponsored_until.toISOString() : String(p.sponsored_until)).slice(0, 10) : '',
           images: (p.image_urls && p.image_urls.length > 0)
             ? p.image_urls
             : (p.thumbnail_url ? [p.thumbnail_url] : []),

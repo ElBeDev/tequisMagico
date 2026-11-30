@@ -54,10 +54,13 @@ const COPY: Record<Lang, {
         key: '2 h 30 min · puerta a puerta',
         lines: [
           'Un chofer te recoge en tu hotel o en el aeropuerto de la CDMX (AICM) y te deja en tu hotel en Tequis. Son unos 180 km por la autopista México–Querétaro.',
-          'Se cobra por vehículo, no por persona: en 2026, desde unos 270 dólares el viaje sencillo en sedán, con casetas. Pide siempre el precio total, con casetas y tiempo de espera.',
+          'Se cobra por vehículo, no por persona: en noviembre de 2026, el sedán sencillo desde el aeropuerto costaba de unos 215 a 300 dólares según la empresa. Pide siempre el precio total, con casetas y tiempo de espera.',
           'Conviene para grupos, familias con maletas o si llegas de noche.',
         ],
-        links: [{ key: 'suntransfers-aicm-tequis', platform: 'suntransfers', label: 'Cotiza el traslado desde el aeropuerto de la CDMX' }],
+        links: [
+          { key: 'booking-taxi', platform: 'booking', label: 'Reserva con precio fijo desde el aeropuerto' },
+          { key: 'suntransfers-aicm-tequis', platform: 'suntransfers', label: 'Pide una cotización a Suntransfers' },
+        ],
       },
       {
         title: 'Volando a Querétaro (AIQ)',
@@ -70,6 +73,7 @@ const COPY: Record<Lang, {
         links: [
           { key: 'booking-taxi', platform: 'booking', label: 'Reserva un taxi con precio fijo' },
           { key: 'discovercars-qro', platform: 'discovercars', label: 'Renta un auto en el aeropuerto de Querétaro' },
+          { key: 'expedia-autos-qro', platform: 'expedia', label: 'O compara autos en Expedia' },
         ],
       },
       {
@@ -83,6 +87,7 @@ const COPY: Record<Lang, {
         links: [
           { key: 'discovercars-mex', platform: 'discovercars', label: 'Renta un auto en el aeropuerto de la CDMX' },
           { key: 'discovercars-nlu', platform: 'discovercars', label: 'Renta un auto en el AIFA' },
+          { key: 'expedia-autos-mex', platform: 'expedia', label: 'O compara autos en Expedia' },
         ],
       },
       {
@@ -100,7 +105,7 @@ const COPY: Record<Lang, {
     table: {
       head: ['Cómo', 'Desde', 'Tiempo', 'Precio (2026)'],
       rows: [
-        ['Traslado privado', 'Hotel o aeropuerto de la CDMX', '~2 h 30 min', 'desde ~US$270 por vehículo'],
+        ['Traslado privado', 'Hotel o aeropuerto de la CDMX', '~2 h 30 min', '~US$215 a 300 por vehículo'],
         ['Taxi o Uber', 'Aeropuerto de Querétaro', '~40 min', 'Uber ~$470 promedio'],
         ['Auto rentado', 'CDMX', '2 h 30 min a 3 h', '$226 de casetas + renta'],
         ['Autobús ETN', 'Central del Norte (CDMX)', '~3 h', 'desde ~$420'],
@@ -114,7 +119,7 @@ const COPY: Record<Lang, {
     note: 'Tiempos y precios cambian; confírmalos al reservar.',
     faqTitle: 'Preguntas frecuentes',
     faq: [
-      { q: '¿Hay shuttle o traslado de la CDMX a Tequisquiapan?', a: 'Sí, en traslado privado puerta a puerta desde tu hotel o el aeropuerto de la CDMX, cobrado por vehículo. En 2026, desde unos 270 dólares el sencillo en sedán, con casetas.' },
+      { q: '¿Hay shuttle o traslado de la CDMX a Tequisquiapan?', a: 'Sí, en traslado privado puerta a puerta desde tu hotel o el aeropuerto de la CDMX, cobrado por vehículo. En noviembre de 2026, de unos 215 a 300 dólares el sencillo en sedán.' },
       { q: '¿Hay autobús del aeropuerto de la CDMX a Tequisquiapan?', a: 'No directo. Primera Plus va del aeropuerto a Querétaro y a San Juan del Río, y de ahí se sigue en ETN o en taxi.' },
       { q: '¿Cuál es el aeropuerto más cercano a Tequisquiapan?', a: 'El de Querétaro (AIQ), a unos 40 minutos en taxi o Uber.' },
       { q: '¿Cuánto tarda el viaje de la CDMX a Tequisquiapan?', a: 'Unas 2 h 30 min a 3 horas en auto o traslado, y unas 3 horas en el autobús directo ETN.' },
@@ -129,10 +134,13 @@ const COPY: Record<Lang, {
         key: '2.5 h · door to door',
         lines: [
           'A driver picks you up at your hotel or at Mexico City airport (MEX) and drops you at your hotel in Tequis. It’s about 180 km on the Mexico–Querétaro toll road.',
-          'Priced per vehicle, not per person: in 2026, from about US$270 one way by sedan, tolls included. Always ask for the total price, with tolls and waiting time.',
+          'Priced per vehicle, not per person: in November 2026, a one-way sedan from the airport cost about US$215 to 300 depending on the company. Always ask for the total price, with tolls and waiting time.',
           'Best for groups, families with luggage or late arrivals.',
         ],
-        links: [{ key: 'suntransfers-aicm-tequis', platform: 'suntransfers', label: 'Get a quote from Mexico City airport' }],
+        links: [
+          { key: 'booking-taxi', platform: 'booking', label: 'Book a fixed-price ride from the airport' },
+          { key: 'suntransfers-aicm-tequis', platform: 'suntransfers', label: 'Ask Suntransfers for a quote' },
+        ],
       },
       {
         title: 'Flying into Querétaro (QRO)',
@@ -145,6 +153,7 @@ const COPY: Record<Lang, {
         links: [
           { key: 'booking-taxi', platform: 'booking', label: 'Book a fixed-price airport taxi' },
           { key: 'discovercars-qro', platform: 'discovercars', label: 'Rent a car at Querétaro airport' },
+          { key: 'expedia-autos-qro', platform: 'expedia', label: 'Or compare cars on Expedia' },
         ],
       },
       {
@@ -158,6 +167,7 @@ const COPY: Record<Lang, {
         links: [
           { key: 'discovercars-mex', platform: 'discovercars', label: 'Rent a car at Mexico City airport' },
           { key: 'discovercars-nlu', platform: 'discovercars', label: 'Rent a car at AIFA airport' },
+          { key: 'expedia-autos-mex', platform: 'expedia', label: 'Or compare cars on Expedia' },
         ],
       },
       {
@@ -175,7 +185,7 @@ const COPY: Record<Lang, {
     table: {
       head: ['How', 'From', 'Time', 'Price (2026)'],
       rows: [
-        ['Private transfer', 'Mexico City hotel or airport', '~2.5 h', 'from ~US$270 per vehicle'],
+        ['Private transfer', 'Mexico City hotel or airport', '~2.5 h', '~US$215–300 per vehicle'],
         ['Taxi or Uber', 'Querétaro airport', '~40 min', 'Uber ~MX$470 average'],
         ['Rental car', 'Mexico City', '2.5 to 3 h', 'MX$226 tolls + rental'],
         ['ETN bus', 'Central del Norte (Mexico City)', '~3 h', 'from ~MX$420'],
@@ -189,7 +199,7 @@ const COPY: Record<Lang, {
     note: 'Times and prices change; check them when you book.',
     faqTitle: 'FAQ',
     faq: [
-      { q: 'Is there a shuttle from Mexico City to Tequisquiapan?', a: 'Yes, as a private door-to-door transfer from your hotel or Mexico City airport, priced per vehicle. In 2026, from about US$270 one way by sedan, tolls included.' },
+      { q: 'Is there a shuttle from Mexico City to Tequisquiapan?', a: 'Yes, as a private door-to-door transfer from your hotel or Mexico City airport, priced per vehicle. In November 2026, about US$215 to 300 one way by sedan.' },
       { q: 'Is there a bus from Mexico City airport to Tequisquiapan?', a: 'Not direct. Primera Plus goes from the airport to Querétaro and San Juan del Río, where you continue by ETN or taxi.' },
       { q: 'What is the closest airport to Tequisquiapan?', a: 'Querétaro (QRO), about 40 minutes away by taxi or Uber.' },
       { q: 'How long is the trip from Mexico City to Tequisquiapan?', a: 'About 2.5 to 3 hours by car or transfer, and about 3 hours on the direct ETN bus.' },

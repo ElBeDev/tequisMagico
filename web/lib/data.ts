@@ -14,6 +14,20 @@ export const REVALIDATE_SECONDS = 300;
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://tequismagico.com';
 export const SITE_NAME = 'Tequisquiapan Mágico';
 export const SITE_LOGO = `${SITE_URL}/logo/icono-512.png`;
+// Redes propias de Tequis Mágico (docs/negocio/redes-sociales-meta.md). Van en el pie de página y en el
+// `sameAs` de la organización.
+export const SITE_SOCIAL = {
+  instagram: 'https://www.instagram.com/tequismagicomx/',
+  facebook: 'https://www.facebook.com/tequismagicomx',
+} as const;
+/** La organización detrás del sitio, para el JSON-LD (`publisher`/`author`). */
+export const SITE_ORG = {
+  '@type': 'Organization',
+  name: SITE_NAME,
+  url: SITE_URL,
+  logo: SITE_LOGO,
+  sameAs: [SITE_SOCIAL.instagram, SITE_SOCIAL.facebook],
+} as const;
 
 export type PlaceCategory = 'turistico' | 'experiencias' | 'gastronomia' | 'hospedaje' | 'eventos' | 'compras' | 'rutas';
 
@@ -53,6 +67,8 @@ export type Place = {
   isFeatured: boolean;
   isVerified: boolean;
   contentVerified: boolean;
+  /** Destacado pagado vigente (sponsored_until >= hoy y datos confirmados): va primero y con la etiqueta "Patrocinado". */
+  sponsored: boolean;
   updatedAt: string;
   /** Código corto del lugar ("TM-H023"): va en el mensaje de WhatsApp para que el negocio sepa
    *  que el cliente llegó por nosotros. */
@@ -146,7 +162,7 @@ export function priceInfo(lang: Lang, range: string): { symbol: string; label: s
 /** Lo mínimo de un lugar para tarjetas, mapas y buscador (lo que viaja al navegador). */
 export type PlaceSummary = Pick<
   Place,
-  'id' | 'slug' | 'name' | 'category' | 'subcategory' | 'subcategoryKey' | 'featureKeys' | 'shortDescription' | 'priceRange' | 'thumbnailUrl' | 'latitude' | 'longitude'
+  'id' | 'slug' | 'name' | 'category' | 'subcategory' | 'subcategoryKey' | 'featureKeys' | 'shortDescription' | 'priceRange' | 'thumbnailUrl' | 'latitude' | 'longitude' | 'sponsored'
 >;
 
 /**
@@ -172,6 +188,7 @@ export function toSummary(p: Place): PlaceSummary {
     shortDescription: p.shortDescription,
     priceRange: p.priceRange,
     thumbnailUrl: p.thumbnailUrl,
+    sponsored: p.sponsored,
     latitude: p.latitude,
     longitude: p.longitude,
   };
@@ -383,6 +400,7 @@ export async function getPlaces(lang: Lang = 'es'): Promise<Place[]> {
       isFeatured: !!p.is_featured,
       isVerified: !!p.is_verified,
       contentVerified: !!p.content_verified,
+      sponsored: !!p.content_verified && !!p.sponsored_until && String(p.sponsored_until).slice(0, 10) >= todayInTequis(),
       updatedAt: p.updated_at,
       refCode: p.ref_code ?? null,
       bookingLinks: Array.isArray(p.booking_links) ? p.booking_links : [],

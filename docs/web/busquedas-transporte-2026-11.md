@@ -115,6 +115,9 @@ Regla del dueño: **todo lo que hagamos tiene que dejar dinero**. Por eso cada f
 ## Pendiente
 
 - [x] Punto 1 hecho (29 nov): `/traslados` y enlaces en la guía práctica. Falta desplegar.
-- [ ] Puntos 2 a 4: distancias desde Tequis, moverse en Tequis, Querétaro ↔ Tequis.
-- [ ] Investigar con fuentes lo que falta del punto 3 (estacionamientos, tranvía, radio taxi, combis a San Juan del Río, terminal).
+- [x] Desplegado el 29 nov: `/traslados`, la guía práctica y `/go/x/`.
+- [x] Puntos 2 a 4 (29 nov, en producción): `/distancias` (`/en/distances`), `/moverse` (`/en/getting-around`), `/traslados/queretaro` (`/en/transfers/queretaro`) y, además, `/tours` (`/en/tours`) para "tours tequisquiapan / desde cdmx / desde querétaro".
+- [x] Investigación del punto 3 con fuentes: [`../datos/investigacion-moverse-2026-11.md`](../datos/investigacion-moverse-2026-11.md) y [`../datos/investigacion-paseos-2026-11.md`](../datos/investigacion-paseos-2026-11.md).
+- [ ] Medir a fines de diciembre de 2026 con `node deploy/gsc-report.mjs` (línea base: "como llegar a tequisquiapan desde cdmx" en la posición 8.5; traslados en inglés en la 53–90).
+- [ ] Sin fuente todavía: horario oficial de Flecha Azul y último autobús, tarifa del taxi del AIQ a Tequis, cuota del estacionamiento municipal (ley publicada).
 - [x] `/go/x/<clave>` hecho (29 nov).

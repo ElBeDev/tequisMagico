@@ -128,6 +128,7 @@ export const GUIDES_EN: Guide[] = [
           'By car from Mexico City, take the Mexico–Querétaro highway and exit at San Juan del Río toward Tequis on Highway 120. It’s about 175 km, two tolls and 2.5 to 3 hours, depending on traffic.',
           'By bus, ETN leaves from Mexico City’s Central del Norte and takes about 3 hours, with several departures a day. The Tequis terminal is next to the Parador Artesanal, a little over a kilometer from the parish church. From the Querétaro bus station, Flecha Azul and Flecha Amarilla take an hour to an hour and a quarter. Details in the [travel tips](/guia-practica).',
         ],
+        links: [{ key: 'gyg-cdmx-bernal-tequis', platform: 'getyourguide', label: 'Day trip from Mexico City with Bernal and Tequis' }, { key: 'civitatis-cdmx-bernal-tequis-en', platform: 'civitatis', label: 'Another day trip from Mexico City, driver only' }],
         tip: 'Before you plan the afternoon, check on etn.com.mx when the last bus back leaves.',
       },
       {
@@ -249,6 +250,7 @@ export const GUIDES_EN: Guide[] = [
           'For New Year’s Eve and the December weekends, book ahead. There are more options in [hotels downtown](/lugares/hospedaje/en-el-centro) and [all places to stay](/lugares/hospedaje).',
         ],
         places: ['Hotel La Plaza de Tequisquiapan', 'Suites Poza Real', 'Hotel Boutique Bello Atardecer', 'Posada del Virrey', 'Hotel Las Delicias', 'Hotel Boutique La Granja', 'Hotel Casa de Vino', 'Matian Hotel Boutique', 'Hotel Sauces'],
+        links: [{ key: 'expedia-tequis-en', platform: 'expedia', label: 'All Tequis hotels on Expedia' }],
       },
       {
         id: 'encendido',
@@ -358,6 +360,7 @@ export const GUIDES_EN: Guide[] = [
           'Almost every estate offers a guided tour of the vineyard and the winery that ends with a tasting. The big ones sell timed tickets online, and they sell out on weekends; special experiences, such as pairings or private cellars, always need a reservation.',
           'In 2026, tours cost roughly 250 to 750 pesos per person, depending on how many wines are included. Entering the vineyard or sitting down to eat is usually free. Minors are not served alcohol, but several wineries have a kids’ rate or a kids’ activity.',
         ],
+        links: [{ key: 'civitatis-tequis-vinedos-en', platform: 'civitatis', label: 'Winery tour from Tequis' }, { key: 'gyg-qro-queso-vino-tequis-bernal', platform: 'getyourguide', label: 'Cheese and wine route from Querétaro' }],
         tip: 'If nobody wants to drive back, local wine tourism agencies run tours with transportation from Tequis.',
       },
       {
@@ -529,7 +532,9 @@ export const GUIDES_EN: Guide[] = [
           'In November 2026, [Vuela en Globo’s website](https://vuelaenglobo.com/tequisquiapan/) asked 2,799 pesos per person for a shared flight. Private flights cost 8,499 for a couple, 12,999 for four people and 17,999 for five to eight.',
           'There is also a Deluxe flight for 15,499, a pet-friendly one for 8,999 and one with horseback riding for 4,449. The website does not say how many people each of those three covers: ask when you book.',
           'On November 10, 2026, it had no promotions posted. The 2-for-1 offers that show up in search engines come from an aggregator site and cannot be verified.',
+          'Vuela en Globo’s shared flight can also be booked on Civitatis, with free cancellation up to three days before (November 2026).',
         ],
+        links: [{ key: 'civitatis-globo', platform: 'civitatis', label: 'Book the flight on Civitatis' }],
         places: ['Globos Aerostáticos Tequisquiapan'],
         photo: PHOTOS.globos,
         photoAlt: 'Hot-air balloons in Querétaro',
@@ -1108,6 +1113,7 @@ export const GUIDES_EN: Guide[] = [
           'By car it takes about 40 minutes: highway 120 to Ezequiel Montes and from there to Bernal, which belongs to that municipality. The big wineries are on the way, so you can come back via Freixenet or Viñedos Azteca (they are in the [wineries guide](/en/guides/wineries-and-cheese)).',
           'There is no direct bus from Tequis: you would have to go to Ezequiel Montes and take local transportation from there. The practical options are to drive or join a tour.',
         ],
+        links: [{ key: 'civitatis-tequis-bernal-freixenet-en', platform: 'civitatis', label: 'Tour to Bernal, Cadereyta and Freixenet from Tequis' }, { key: 'civitatis-bernal-vino', platform: 'civitatis', label: 'Tour with wine tasting starting in Bernal (in Spanish)' }],
       },
       {
         id: 'subir',
@@ -1176,7 +1182,7 @@ export const GUIDES_EN: Guide[] = [
     updatedISO: '2026-11-10',
     intro: [
       'Around Tequis there are towns and cities for every kind of trip. For half a day: Ezequiel Montes and its vineyards, the Peña de Bernal, Cadereyta and San Juan del Río. For a full day: the city of Querétaro, Colón and Amealco. With at least one night: San Miguel de Allende, San Joaquín, the Sierra Gorda and Xilitla.',
-      'We calculated the distances and times with OpenStreetMap from Plaza Miguel Hidalgo, by car and without traffic, so in practice it usually takes a little longer. In the Sierra Gorda, because of the curves, a lot longer.',
+      'We calculated the distances and times with OpenStreetMap from Plaza Miguel Hidalgo, by car and without traffic, so in practice it usually takes a little longer. In the Sierra Gorda, because of the curves, a lot longer. The full table, with more places and how to get there without a car, is in [distances from Tequis](/distancias).',
     ],
     sections: [
       {
@@ -1186,6 +1192,7 @@ export const GUIDES_EN: Guide[] = [
           'It is the closest and best-known trip: about 30 km, some 40 minutes. Bernal is a Pueblo Mágico and belongs to the municipality of Ezequiel Montes.',
           'How to climb it, when to go and what to eat below are in the [Peña de Bernal guide](/en/guides/pena-de-bernal).',
         ],
+        links: [{ key: 'civitatis-tequis-bernal-freixenet-en', platform: 'civitatis', label: 'Tour to Bernal from Tequis' }],
         photo: PHOTOS.penaBernal,
         photoAlt: 'The Peña de Bernal',
       },
@@ -1233,9 +1240,10 @@ export const GUIDES_EN: Guide[] = [
         id: 'amealco',
         title: 'Amealco de Bonfil',
         paragraphs: [
-          'A Pueblo Mágico since 2018, about 61 km and an hour and ten minutes away. It is the home of the Otomí doll: the Lele from Santiago Mexquititlán and the Dönxu from San Ildefonso Tultepec, both with a Geographical Indication from IMPI.',
+          'A Pueblo Mágico since 2018, about 53 km and an hour away. It is the home of the Otomí doll: the Lele from Santiago Mexquititlán and the Dönxu from San Ildefonso Tultepec, both with a Geographical Indication from IMPI.',
           'It has a Museo de la Muñeca (Doll Museum) and a Festival Nacional de la Muñeca (National Doll Festival); check the dates before you go.',
         ],
+        links: [{ key: 'gyg-qro-amealco-lele', platform: 'getyourguide', label: 'Lele doll tour in Amealco' }],
       },
       {
         id: 'queretaro',
@@ -1265,6 +1273,7 @@ export const GUIDES_EN: Guide[] = [
           'The Franciscan missions of the Sierra Gorda (Jalpan, Tancoyol, Landa, Tilaco and Concá) have been a World Heritage Site since 2003.',
           'Closer, in Peñamiller (about 87 km, almost two hours), the Cañón del Paraíso has black marble walls of some 700 m with the Extoraz River inside, and it is a spot for rappelling. Peñamiller is not a Pueblo Mágico.',
         ],
+        links: [{ key: 'civitatis-qro-sierra-gorda-en', platform: 'civitatis', label: 'Tour from Querétaro to Pinal de Amoles and Puente de Dios' }],
         tip: 'Plan to stay at least one night: the calculated times do not account for the mountain curves.',
       },
       {
@@ -1275,6 +1284,7 @@ export const GUIDES_EN: Guide[] = [
           'To see: the parish church of San Miguel Arcángel, the Oratorio de San Felipe Neri, the El Nigromante cultural center, the Museo Casa de Allende and the Teatro Ángela Peralta. About 14 km away, the Sanctuary of Atotonilco (1740–1776), with murals by Martínez de Pocasangre, is known as the “Mexican Sistine Chapel”.',
           'Because of the distance, it is better enjoyed on a trip of several days than as an outing from Tequis.',
         ],
+        links: [{ key: 'gyg-qro-san-miguel', platform: 'getyourguide', label: 'Tour from Querétaro to San Miguel, Dolores and Atotonilco' }],
       },
       {
         id: 'xilitla',

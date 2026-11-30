@@ -6,6 +6,7 @@ import { JsonLd } from '@/components/Cards';
 import { Feature, PageHero } from '@/components/PageHero';
 import { SectionTitle } from '@/components/Section';
 import { linkHref, linkRel, type OutLink } from '@/lib/go';
+import GuideText from '@/components/GuideText';
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/guia-practica'>): Promise<Metadata> {
   const lang = langOf(await params);
@@ -53,6 +54,8 @@ const CLIMATE = [
 // Enlaces de cada forma de llegar, en el mismo orden que `routes` (CDMX en autobús, CDMX en auto,
 // aeropuerto, traslado privado, Querétaro, Bernal). Pasan por /go/x/<clave> (se miden y llevan el
 // afiliado cuando lo hay). Plan: docs/web/busquedas-transporte-2026-11.md.
+// Booking (taxi) va en esta página: nada de tours de vino junto a él (docs/negocio/afiliados/booking.md).
+// Los tours se enlazan con un link interno a /tours.
 const ROUTE_LINKS: Record<Lang, OutLink[][]> = {
   es: [
     [{ key: 'etn-tequis', platform: 'etn', label: 'Horarios y boletos en ETN' }],
@@ -61,9 +64,9 @@ const ROUTE_LINKS: Record<Lang, OutLink[][]> = {
       { key: 'booking-taxi', platform: 'booking', label: 'Reserva un taxi desde el aeropuerto' },
       { key: 'discovercars-qro', platform: 'discovercars', label: 'Renta un auto en el aeropuerto de Querétaro' },
     ],
-    [{ key: 'suntransfers-aicm-tequis', platform: 'suntransfers', label: 'Cotiza el traslado desde el aeropuerto de la CDMX' }],
+    [{ key: 'booking-taxi', platform: 'booking', label: 'Reserva con precio fijo desde el aeropuerto de la CDMX' }],
     [],
-    [{ key: 'gyg-tequis', platform: 'getyourguide', label: 'Tours a Bernal y los viñedos' }],
+    [],
   ],
   en: [
     [{ key: 'etn-tequis-en', platform: 'etn', label: 'ETN times and tickets' }],
@@ -72,9 +75,9 @@ const ROUTE_LINKS: Record<Lang, OutLink[][]> = {
       { key: 'booking-taxi', platform: 'booking', label: 'Book an airport taxi' },
       { key: 'discovercars-qro', platform: 'discovercars', label: 'Rent a car at Querétaro airport' },
     ],
-    [{ key: 'suntransfers-aicm-tequis', platform: 'suntransfers', label: 'Get a quote from Mexico City airport' }],
+    [{ key: 'booking-taxi', platform: 'booking', label: 'Book a fixed-price ride from Mexico City airport' }],
     [],
-    [{ key: 'gyg-tequis', platform: 'getyourguide', label: 'Bernal and winery tours' }],
+    [],
   ],
 };
 
@@ -129,17 +132,17 @@ const COPY = {
       },
       {
         from: 'Traslado privado',
-        key: 'desde US$270',
+        key: 'US$215 a 300',
         lines: [
-          'Algunas empresas de la CDMX hacen el viaje puerta a puerta, sencillo o redondo, en sedán o camioneta, y cobran por vehículo: en 2026, desde unos 270 dólares el sencillo.',
+          'Algunas empresas de la CDMX hacen el viaje puerta a puerta, sencillo o redondo, en sedán o camioneta, y cobran por vehículo: en noviembre de 2026, el sencillo en sedán desde el aeropuerto costaba de unos 215 a 300 dólares.',
           'Pide el precio total, con casetas y tiempo de espera.',
         ],
       },
       {
         from: 'Desde Querétaro',
-        key: '60 km · 50 min',
+        key: '62 km · 1 h',
         lines: [
-          'Unos 60 km, alrededor de 50 minutos, por la carretera estatal 200, la misma de los viñedos.',
+          'Unos 62 km, alrededor de una hora, por la carretera estatal 200, la misma de los viñedos.',
           'En autobús: Flecha Amarilla y Flecha Azul salen de la Terminal de Autobuses (TAQ).',
         ],
       },
@@ -207,9 +210,10 @@ const COPY = {
         q: 'Moverse sin auto',
         lines: [
           'El centro se recorre a pie, y la terminal de autobuses queda a 1.3 km de la parroquia.',
-          'Uber funciona, pero la espera puede ser larga. Hay taxis, aunque no encontramos un sitio con teléfono publicado: el directorio municipal de 2025 no los incluye.',
+          'Uber funciona, pero la espera puede ser larga. Hay taxis: el directorio de Turismo municipal da varios con teléfono.',
           'No pudimos confirmar que DiDi opere en Tequis.',
-          'El tranvía turístico recorre el pueblo en una hora u hora y media; en 2026 salía de viernes a domingo, entre las 11 y las 17 h.',
+          'El tranvía turístico Tram 43 sale del Jardín del Arte a las 12, 2 y 4 de la tarde y dura hora y media.',
+          'Taxis, tranvía, estacionamiento y camionetas a los pueblos de al lado: [moverse en Tequis](/moverse).',
         ],
       },
       {
@@ -298,16 +302,16 @@ const COPY = {
       },
       {
         from: 'Private transfer',
-        key: 'from US$270',
+        key: 'US$215–300',
         lines: [
-          'Some Mexico City companies offer door-to-door transfers, one way or round trip, by sedan or van, priced per vehicle: in 2026, from about US$270 one way.',
+          'Some Mexico City companies offer door-to-door transfers, one way or round trip, by sedan or van, priced per vehicle: in November 2026, a one-way sedan from the airport cost about US$215 to 300.',
           'Ask for the total price, including tolls and waiting time.',
         ],
       },
       {
         from: 'From Querétaro',
-        key: '60 km · 50 min',
-        lines: ['About 60 km, roughly 50 minutes, on state highway 200, the same road as the wineries.', 'By bus: Flecha Amarilla and Flecha Azul leave from the bus terminal (TAQ).'],
+        key: '62 km · 1 h',
+        lines: ['About 62 km, roughly an hour, on state highway 200, the same road as the wineries.', 'By bus: Flecha Amarilla and Flecha Azul leave from the bus terminal (TAQ).'],
       },
       {
         from: 'To the Peña de Bernal',
@@ -372,9 +376,10 @@ const COPY = {
         q: 'Getting around without a car',
         lines: [
           'The center is walkable, and the bus terminal is 1.3 km from the parish church.',
-          'Uber works, but the wait can be long. There are taxis, though we couldn’t find a taxi stand with a published phone number: the 2025 municipal directory doesn’t list any.',
+          'Uber works, but the wait can be long. There are taxis: the municipal tourism directory lists several with phone numbers.',
           'We couldn’t confirm that DiDi operates in Tequis.',
-          'The tourist trolley tours the town in an hour to an hour and a half; in 2026 it ran Friday to Sunday, between 11 a.m. and 5 p.m.',
+          'The Tram 43 tourist trolley leaves from the Jardín del Arte at noon, 2 and 4 p.m. and takes an hour and a half.',
+          'Taxis, the trolley, parking and vans to nearby towns: [getting around Tequis](/moverse).',
         ],
       },
       {
@@ -466,7 +471,7 @@ export default async function GuiaPracticaPage({ params }: PageProps<'/[lang]/gu
   const c = COPY[lang];
   const q = SCHEMA_QUESTIONS[lang];
   const answer = (name: string | undefined, lines: string[]) =>
-    name ? [{ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text: lines.join(' ') } }] : [];
+    name ? [{ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text: lines.join(' ').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1') } }] : [];
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -508,7 +513,7 @@ export default async function GuiaPracticaPage({ params }: PageProps<'/[lang]/gu
               <p className="mt-3 font-display text-title leading-none tracking-[-0.02em] text-green">{key}</p>
               <ul className="mt-6 space-y-3">
                 {lines.map((l) => (
-                  <li key={l}>{l}</li>
+                  <li key={l}><GuideText text={l} lang={lang} /></li>
                 ))}
               </ul>
               {(ROUTE_LINKS[lang][i] ?? []).length > 0 && (
@@ -526,6 +531,16 @@ export default async function GuiaPracticaPage({ params }: PageProps<'/[lang]/gu
               {i === 3 && (
                 <Link href={href(lang, '/traslados')} className="mt-2 font-medium underline decoration-1 underline-offset-4 hover:decoration-2">
                   {lang === 'en' ? 'All transfer options' : 'Todas las opciones de traslado'}
+                </Link>
+              )}
+              {i === 4 && (
+                <Link href={href(lang, '/traslados/queretaro')} className="mt-2 font-medium underline decoration-1 underline-offset-4 hover:decoration-2">
+                  {lang === 'en' ? 'Buses, last bus and airport taxi' : 'Camiones, último autobús y taxi del aeropuerto'}
+                </Link>
+              )}
+              {i === 5 && (
+                <Link href={href(lang, '/tours')} className="mt-2 font-medium underline decoration-1 underline-offset-4 hover:decoration-2">
+                  {lang === 'en' ? 'All tours' : 'Todos los tours'}
                 </Link>
               )}
             </div>

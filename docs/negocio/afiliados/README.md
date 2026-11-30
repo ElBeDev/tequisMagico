@@ -10,18 +10,38 @@ Los identificadores y contraseñas de afiliado **nunca van en el repo**: van en 
 |---|---|---|---|---|
 | [CJ](cj.md) | Booking y otros anunciantes de viajes (por confirmar cuáles aceptan México) | 28 nov 2026 | Aceptado | ✅ 28 nov 2026: cuenta activa, W-8BEN y pago (BBVA, MXN, mínimo 50 USD) enviados. Propiedad "Tequis Mágico – Tequisquiapan travel guide" (id 101945333). Perfil: [`perfil-afiliado.md`](perfil-afiliado.md) |
 | [Booking.com](booking.md) (por CJ: "Portal de socios con tecnología de CJ") | El principal para hoteles | Por CJ | Solicitado | ⏳ 28 nov 2026: programa **Booking.com LATAM** (id 7864342), solicitud pendiente |
-| Expedia Group, Travel Creator Program (Expedia, Hotels.com, Vrbo) | Hoteles y casas de renta | ⬜ | | ⬜ |
+| [Expedia Group, Travel Creator Program](expedia.md) (Expedia, Hotels.com, Vrbo) | Hoteles y casas de renta | 29 nov 2026 | Aceptado | ✅ Cuenta activa y **plantillas puestas** (`AFFILIATE_EXPEDIA`, `AFFILIATE_HOTELSCOM`, 29 nov): ya pagan en las fichas con Expedia o Hoteles.com. Banco puesto por el dueño (29 nov). Plan de trabajo: [expedia.md](expedia.md) |
 | Agoda | Hoteles | ⬜ | | ⬜ |
 | Trip.com | Hoteles | ⬜ | | ⬜ |
-| Travelpayouts | Varias marcas con un solo registro | ⬜ | | ⬜ |
+| Travelpayouts | Varias marcas con un solo registro | 29 nov 2026 | **Descartado por ahora**: sin PayPal solo paga a una cuenta en USD/EUR con mínimo de 400 ([investigación](investigacion-2026-11-29/redes-y-extras.md)) | — |
 | Despegar | Muy usado en México | 28 nov 2026 | Descartado: no tiene programa para sitios de contenido | — |
-| Busbud | Autobús CDMX y Querétaro → Tequis | 29 nov 2026 | **No está en CJ**: su página dice que es por CJ, pero el buscador de anunciantes no lo encuentra ("No hay resultados"). Opciones: Travelpayouts (PayPal, mínimo 50 USD; banco, 400) o FlexOffers | ⬜ |
+| Busbud | Autobús CDMX y Querétaro → Tequis | 29 nov 2026 | El botón de registro de su página lleva a CJ con `cid=5247616`: **buscarlo en CJ por número**, no por nombre (un directorio lo da como cerrado). Si no está, no abrir otra red solo por Busbud ([investigación](investigacion-2026-11-29/autos-y-autobuses.md)) | ⬜ |
 | Civitatis | Globo y tours de Tequis | 29 nov 2026 | Solicitado | ⏳ Esperando respuesta |
 | Discover Cars (por CJ, id 5341335) | Renta de autos (cubre México) | 29 nov 2026 | Solicitado: 54 % de lo que gana DiscoverCars por renta más 23 % del seguro, cookie de 120 días, pago 60 días después de entregar el auto. Términos: sin anuncios en buscadores, sin redes sociales, sin cupones, sin subafiliados | ⏳ Solicitud pendiente (revisión manual) |
 | Suntransfers (por CJ, id 4727627) | Traslado desde el aeropuerto de la CDMX | 29 nov 2026 | Solicitado: 4 % por viaje cumplido, cookie de 30 días, paga en GBP/EUR. Términos: no pujar por su marca en buscadores | ⏳ Solicitud pendiente (revisión manual) |
-| [GetYourGuide](getyourguide.md) | 14 tours de queso y vino | 29 nov 2026 | Aceptado | ⏳ Cuenta activa (ID MWFKQ4L, 8 %). Falta guardar el banco: el formulario no acepta la CLABE, se le escribe a soporte |
+| [GetYourGuide](getyourguide.md) | Tours desde Querétaro y la CDMX que pasan por Tequis y Bernal | 29 nov 2026 | Aceptado | ✅ Cuenta activa (ID MWFKQ4L, 8 %) y **plantilla puesta en el panel** (29 nov): ya paga en `/tours`, las guías y `/distancias`. Falta guardar el banco: el dueño ya le escribió a soporte por la CLABE (29 nov); esperando respuesta |
+
+| Impact (red) | Airalo (eSIM, 10 %) para la parte en inglés | 29 nov 2026 | Opcional: paga en pesos a la CLABE desde 10 USD. Abrirlo solo para Airalo ([investigación](investigacion-2026-11-29/redes-y-extras.md)) | ⬜ |
+| World Nomads, Vrbo, Heymondo (por CJ) | Seguro de viaje (paga por cotización) y casas de renta en Tequis | 29 nov 2026 | Por solicitar en la misma cuenta de CJ | ⬜ |
+| Viator (directo) | 2 tours de Tequis que no están en GYG | 29 nov 2026 | Paga por banco (mínimo 50 USD), sin confirmar CLABE. Baja prioridad | ⬜ |
 
 **Otras fuentes de ingreso** (tours, transporte, productos, boletos, anuncios): [`oportunidades-2026-11.md`](oportunidades-2026-11.md).
+
+## Dónde darse de alta (enlaces comprobados el 29 nov 2026)
+
+En orden de prioridad. Al aprobarse, se pasa el identificador o la plantilla de enlace para ponerla en `/etc/tequis/panel.env` (nunca en el repo).
+
+| # | Programa | Dónde | Para qué | Nota |
+|---|---|---|---|---|
+| 1 | ✅ **Expedia Group, Travel Creator Program** (alta y banco hechos el 29 nov) | https://creator.expediagroup.com/ | Expedia, Hotels.com y **Vrbo** en las fichas de hospedaje | Ver [expedia.md](expedia.md) |
+| 2 | **Agoda Partners** | https://partners.agoda.com/ | Hoteles | |
+| 3 | **Trip.com Affiliate** | https://www.trip.com/partners/ | Hoteles | |
+| 4 | **CJ: Busbud, World Nomads, Heymondo** | https://members.cj.com/ (Anunciantes → buscar) | Autobús CDMX y Querétaro → Tequis; seguro de viaje | Busbud: buscar por número **5247616**. Mismo pago en pesos |
+| 5 | **Airalo** (por Impact) | https://partners.airalo.com/ | eSIM para la parte en inglés | Impact paga en pesos a la CLABE desde 10 USD |
+| 6 | Viator (opcional) | https://partnerresources.viator.com/ | 2 tours de Tequis que no están en GetYourGuide | Paga por banco desde 50 USD |
+| 7 | Yumping (opcional) | https://www.yumping.com/es-MX/afiliados/escritores-de-viajes | La mayoría de los vuelos en globo de la zona | Preguntar la comisión real y cómo paga a México antes de enlazar |
+
+Ya solicitados, esperando respuesta: Booking LATAM, Discover Cars y Suntransfers (por CJ) y Civitatis (https://www.civitatis.com/es/afiliados/).
 
 ## Reglas que salen de los contratos (valen para todas)
 

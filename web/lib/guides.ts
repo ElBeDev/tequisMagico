@@ -1,4 +1,5 @@
 import type { Lang } from './i18n';
+import type { OutLink } from './go';
 import { GUIDES_EN } from './i18n/guides-en';
 import { PHOTOS, type Photo } from './photos';
 
@@ -16,6 +17,9 @@ export type GuideSection = {
   /** Nombres exactos de lugares del panel; se muestran como renglones con su ficha. */
   places?: string[];
   tip?: string;
+  /** Botones de reserva (tours, traslados) por /go/x/<clave>: tabla affiliate_links del panel. El
+   *  primero va como botón. Booking nunca en secciones de vino o bares (lib/go.ts). */
+  links?: OutLink[];
   photo?: Photo;
   photoAlt?: string;
 };
@@ -164,6 +168,7 @@ export const GUIDES: Guide[] = [
           'En auto desde la CDMX, toma la autopista México–Querétaro y sal en San Juan del Río hacia Tequis por la carretera 120. Son unos 175 km, dos casetas y de 2 h 30 min a 3 h, según el tráfico.',
           'En autobús, ETN sale de la Central del Norte y tarda unas 3 horas, con varias salidas al día. La terminal de Tequis está junto al Parador Artesanal, a poco más de un kilómetro de la parroquia. Desde la central de Querétaro, Flecha Azul y Flecha Amarilla tardan de una hora a hora y cuarto. Detalles en [cómo llegar](/guia-practica).',
         ],
+        links: [{ key: 'gyg-cdmx-bernal-tequis', platform: 'getyourguide', label: 'Excursión desde la CDMX con Bernal y Tequis' }, { key: 'civitatis-cdmx-bernal-tequis', platform: 'civitatis', label: 'Otra excursión desde la CDMX, solo con chofer' }],
         tip: 'Antes de planear la tarde, revisa en etn.com.mx a qué hora sale el último autobús de regreso.',
       },
       {
@@ -285,6 +290,7 @@ export const GUIDES: Guide[] = [
           'Para la noche del 31 y los fines de semana de diciembre, reserva con tiempo. Hay más opciones en [hoteles en el centro](/lugares/hospedaje/en-el-centro) y en [todo el hospedaje](/lugares/hospedaje).',
         ],
         places: ['Hotel La Plaza de Tequisquiapan', 'Suites Poza Real', 'Hotel Boutique Bello Atardecer', 'Posada del Virrey', 'Hotel Las Delicias', 'Hotel Boutique La Granja', 'Hotel Casa de Vino', 'Matian Hotel Boutique', 'Hotel Sauces'],
+        links: [{ key: 'expedia-tequis', platform: 'expedia', label: 'Todos los hoteles de Tequis en Expedia' }],
       },
       {
         id: 'encendido',
@@ -394,6 +400,7 @@ export const GUIDES: Guide[] = [
           'Casi todas las casas ofrecen un recorrido guiado por el viñedo y la bodega que termina en una cata. Las grandes venden boletos en línea por horario, y en fin de semana se agotan; las experiencias especiales, como maridajes o cavas privadas, se reservan siempre.',
           'Los recorridos cuestan, en 2026, entre unos 250 y 750 pesos por persona según cuántos vinos incluyan. Entrar al viñedo o sentarse a comer suele ser libre. A los menores no se les sirve alcohol, pero varias bodegas tienen tarifa o actividad para niños.',
         ],
+        links: [{ key: 'civitatis-tequis-vinedos', platform: 'civitatis', label: 'Tour de viñedos desde Tequis' }, { key: 'gyg-qro-queso-vino-tequis-bernal', platform: 'getyourguide', label: 'Ruta del queso y el vino desde Querétaro' }],
         tip: 'Si nadie quiere manejar de regreso, hay agencias locales de enoturismo que organizan recorridos con transporte desde Tequis.',
       },
       {
@@ -565,7 +572,9 @@ export const GUIDES: Guide[] = [
           'En noviembre de 2026, [la web de Vuela en Globo](https://vuelaenglobo.com/tequisquiapan/) pedía $2,799 por persona en vuelo compartido. Los privados costaban $8,499 en pareja, $12,999 para cuatro personas y $17,999 de cinco a ocho.',
           'Hay además un vuelo Deluxe de $15,499, uno pet friendly de $8,999 y uno con cabalgata de $4,449. La web no dice para cuántas personas es cada uno de esos tres: pregúntalo al reservar.',
           'El 10 de noviembre de 2026 no tenía ninguna promoción publicada. Las de 2×1 que salen en los buscadores son de un sitio agregador y no se pueden verificar.',
+          'El vuelo compartido de Vuela en Globo también se puede reservar en Civitatis, con cancelación gratis hasta tres días antes (noviembre de 2026).',
         ],
+        links: [{ key: 'civitatis-globo', platform: 'civitatis', label: 'Reserva el vuelo en Civitatis' }],
         places: ['Globos Aerostáticos Tequisquiapan'],
         photo: PHOTOS.globos,
         photoAlt: 'Globos aerostáticos en Querétaro',
@@ -1146,6 +1155,7 @@ export const GUIDES: Guide[] = [
           'En auto son unos 40 minutos: la carretera 120 hasta Ezequiel Montes y de ahí a Bernal, que pertenece a ese municipio. En el camino quedan los viñedos grandes, así que se puede volver por Freixenet o Viñedos Azteca (están en la [guía de viñedos](/guias/vinedos-y-quesos)).',
           'No hay autobús directo desde Tequis: habría que ir a Ezequiel Montes y tomar ahí el transporte local. Lo práctico es ir en auto o con un tour.',
         ],
+        links: [{ key: 'civitatis-tequis-bernal-freixenet', platform: 'civitatis', label: 'Tour a Bernal, Cadereyta y Freixenet desde Tequis' }, { key: 'civitatis-bernal-vino', platform: 'civitatis', label: 'Recorrido con cata que empieza en Bernal' }],
       },
       {
         id: 'subir',
@@ -1214,7 +1224,7 @@ export const GUIDES: Guide[] = [
     updatedISO: '2026-11-10',
     intro: [
       'Alrededor de Tequis hay pueblos y ciudades para todo tipo de excursión. De medio día: Ezequiel Montes y sus viñedos, la Peña de Bernal, Cadereyta y San Juan del Río. De un día: la ciudad de Querétaro, Colón y Amealco. Con al menos una noche: San Miguel de Allende, San Joaquín, la Sierra Gorda y Xilitla.',
-      'Las distancias y los tiempos los calculamos con OpenStreetMap desde la Plaza Miguel Hidalgo, en auto y sin tráfico, así que en la práctica suele tomar un poco más. En la Sierra Gorda, por las curvas, bastante más.',
+      'Las distancias y los tiempos los calculamos con OpenStreetMap desde la Plaza Miguel Hidalgo, en auto y sin tráfico, así que en la práctica suele tomar un poco más. En la Sierra Gorda, por las curvas, bastante más. La tabla completa, con más destinos y cómo llegar sin auto, está en [distancias desde Tequis](/distancias).',
     ],
     sections: [
       {
@@ -1224,6 +1234,7 @@ export const GUIDES: Guide[] = [
           'Es la excursión más cercana y la más conocida: unos 30 km, unos 40 minutos. Bernal es Pueblo Mágico y pertenece al municipio de Ezequiel Montes.',
           'Cómo subir, a qué hora ir y qué comer abajo está en la [guía de la Peña de Bernal](/guias/pena-de-bernal).',
         ],
+        links: [{ key: 'civitatis-tequis-bernal-freixenet', platform: 'civitatis', label: 'Tour a Bernal desde Tequis' }],
         photo: PHOTOS.penaBernal,
         photoAlt: 'La Peña de Bernal',
       },
@@ -1271,9 +1282,10 @@ export const GUIDES: Guide[] = [
         id: 'amealco',
         title: 'Amealco de Bonfil',
         paragraphs: [
-          'Pueblo Mágico desde 2018, a unos 61 km, una hora y diez minutos. Es la tierra de la muñeca otomí: la Lele de Santiago Mexquititlán y la Dönxu de San Ildefonso Tultepec, las dos con Indicación Geográfica del IMPI.',
+          'Pueblo Mágico desde 2018, a unos 53 km, una hora. Es la tierra de la muñeca otomí: la Lele de Santiago Mexquititlán y la Dönxu de San Ildefonso Tultepec, las dos con Indicación Geográfica del IMPI.',
           'Tiene un Museo de la Muñeca y un Festival Nacional de la Muñeca; confirma sus fechas antes de ir.',
         ],
+        links: [{ key: 'gyg-qro-amealco-lele', platform: 'getyourguide', label: 'Tour de las muñecas Lele en Amealco' }],
       },
       {
         id: 'queretaro',
@@ -1303,6 +1315,7 @@ export const GUIDES: Guide[] = [
           'Las misiones franciscanas de la Sierra Gorda (Jalpan, Tancoyol, Landa, Tilaco y Concá) son Patrimonio de la Humanidad desde 2003.',
           'Más cerca, en Peñamiller (unos 87 km, casi dos horas), el Cañón del Paraíso tiene paredes de mármol negro de unos 700 m con el río Extoraz adentro, y es lugar para hacer rapel. Peñamiller no es Pueblo Mágico.',
         ],
+        links: [{ key: 'civitatis-qro-sierra-gorda', platform: 'civitatis', label: 'Tour desde Querétaro a Pinal de Amoles y Puente de Dios' }],
         tip: 'Es viaje para quedarse al menos una noche: los tiempos del cálculo no cuentan las curvas de la sierra.',
       },
       {
@@ -1313,6 +1326,7 @@ export const GUIDES: Guide[] = [
           'Para ver: la parroquia de San Miguel Arcángel, el Oratorio de San Felipe Neri, el Centro Cultural El Nigromante, el Museo Casa de Allende y el Teatro Ángela Peralta. A unos 14 km, el Santuario de Atotonilco (1740-1776), con murales de Martínez de Pocasangre, es al que llaman la “Capilla Sixtina mexicana”.',
           'Por la distancia, se disfruta más en un viaje de varios días que en una excursión desde Tequis.',
         ],
+        links: [{ key: 'gyg-qro-san-miguel', platform: 'getyourguide', label: 'Tour desde Querétaro a San Miguel, Dolores y Atotonilco' }],
       },
       {
         id: 'xilitla',

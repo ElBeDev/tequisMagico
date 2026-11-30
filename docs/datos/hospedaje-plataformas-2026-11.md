@@ -2,7 +2,7 @@
 
 En qué plataformas está cada uno de los 58 alojamientos del panel, para el botón de reservar de la fase 1 del [plan de monetización](../negocio/plan-monetizacion-hoteles.md). El avance de la fase está en [`../negocio/fase1-monetizacion-avance.md`](../negocio/fase1-monetizacion-avance.md).
 
-**Estado:** investigado y comprobado en Booking el 28 nov 2026. SQL de carga listo (`database/databaseseed_plataformas_2026-11.sql`, probado en local). **Falta la validación del dueño y correrlo en el VPS.**
+**Estado:** investigado y comprobado en Booking el 28 nov 2026; los 28 que se quedaron sin plataforma se revisaron el 29 nov (sección al final). SQL de carga listo (`database/databaseseed_plataformas_2026-11.sql`, probado en local). **Falta la validación del dueño y correrlo en el VPS.**
 
 ## Cómo se hizo
 
@@ -158,3 +158,104 @@ Por alojamiento: URL y confianza en cada plataforma, y cómo se confirmó la ide
 | bfddee5f-f296-5680-a837-8f6513759870 | Suites Poza Real | https://www.booking.com/hotel/mx/suites-poza-real.html · alta | no encontrado | no encontrado | — | Dirección coincide: "Manuel Mateos 5". |
 | 8c64b035-ca41-5a57-abe2-effdbcfb2f8b | Villa Bugambilia | no encontrado | no encontrado | no encontrado | — | La web propia (villabugambilia.mx, contacto: Lomas Verdes 372, Las Corraletas) no enlaza a plataformas. **No confundir** con "Hotel Bugambilias Rooms" (Booking bugambilias-rooms, José María Arteaga 34B), que es otro negocio, ni con "Villa Bugambilias" de Airbnb (rooms/31671539), que está en Tlaltizapán, Morelos. |
 | 9d817ec8-598c-5dd2-ae41-a019800efd3f | Villas Amalur | https://www.booking.com/hotel/mx/villas-amalu.html · alta | https://www.airbnb.mx/rooms/42231311 · alta | https://www.expedia.com/cn/Queretaro-Hotels-Villas-Amalur.h48291244.Hotel-Information · https://nz.hotels.com/ho1546319808/villas-amalur-tequisquiapan-mexico · alta | Priceline H90628003 | Dirección coincide: Booking dice "Vicente Suárez 28", y Expedia "Vicente Suárez 28, La Magdalena". En Booking el slug es **villas-amalu** (sin la r), pero el nombre es "Villas Amalur". Airbnb: la ficha "VILLAS SENCILLA" la publica el anfitrión "Villas Amalur" (11 villas, eventos hasta 250 personas). |
+
+## Revisión del 29 nov 2026: alojamientos sin plataforma
+
+Los 28 alojamientos activos que se quedaron sin ninguna plataforma en la carga del 28 nov. Se buscaron en Booking, Expedia (expedia.mx), Hotels.com (hoteles.com), Agoda, Trip.com, Vrbo y Airbnb, en el Chrome del dueño.
+
+**Cómo se comprobó:**
+- **Booking:** se leyó la búsqueda completa de Tequisquiapan (69 alojamientos) y se abrió cada ficha candidata. Nombre y dirección salen de los datos estructurados de la página. Si la ficha ya no existe, Booking redirige a la búsqueda.
+- **Expedia y Hotels.com:** el buscador de la propia Expedia (por nombre) y la ficha abierta; la dirección sale de los datos de la página. Si la ficha ya no existe, manda a la lista de hoteles.
+- **Agoda:** el buscador de Agoda (solo resultados del municipio) y la ficha abierta, con su dirección.
+- **Trip.com:** solo las fichas que dio el buscador web; se abrieron y se leyó la dirección. La lista completa del pueblo en Trip.com no se pudo leer (esconde los que no tienen cuartos esa noche).
+- **Vrbo y Airbnb:** buscador de Vrbo y las fichas de Airbnb que ya teníamos. Airbnb no muestra dirección ni teléfono, así que **ninguna ficha de Airbnb pasó la regla** (ver abajo).
+- Las URLs van sin parámetros. Las de Expedia son las de expedia.mx; las de Hotels.com, las de hoteles.com (el sitio que ve un visitante de México).
+
+**Resultado: 9 de los 28 ya tienen al menos una plataforma comprobada.** Ninguna de estas tiene afiliado todavía, salvo Booking (Cabañas Quinta Rancho Viejo). SQL: `database/databaseseed_plataformas_2026-11-29.sql` (sin correr).
+
+| Alojamiento | Plataforma | URL | Cómo se comprobó |
+|---|---|---|---|
+| Cabañas Quinta Rancho Viejo | Booking | https://www.booking.com/hotel/mx/quinta-rancho-viejo-tequisquiapan.html | Ficha nueva, "Quinta RANCHO VIEJO" · Prof. Francisco Martínez Elías, 76750. La de la carga anterior (`quinta-rancho-viejo`) ya no existe. Todavía sin reseñas |
+| Cabañas Quinta Rancho Viejo | Expedia | https://www.expedia.mx/Queretaro-Hoteles-Quinta-RANCHO-VIEJO.h134122083.Informacion-Hotel | Mismo nombre y dirección (Prof. Francisco Martínez Elías) |
+| Cabañas Quinta Rancho Viejo | Hotels.com | https://www.hoteles.com/ho4292906656/quinta-rancho-viejo/ | Mismo nombre y dirección |
+| Cabañas Quinta Rancho Viejo | Agoda | https://www.agoda.com/es-mx/quinta-rancho-viejo-h84552811/hotel/tequisquiapan-mx.html | Mismo nombre; dirección "Prof. Francisco Martínez Elías, Magdalena" |
+| Casa Geranios | Expedia | https://www.expedia.mx/Queretaro-Hoteles-Casa-Geranios-Tequisquiapan.h8435380.Informacion-Hotel | "Casa Geranios Tequisquiapan" · Moctezuma 29 (el código postal dice 76850, error de la ficha). 7 reseñas |
+| Casa Geranios | Hotels.com | https://www.hoteles.com/ho463349/casa-geranios-tequisquiapan-tequisquiapan-mexico/ | Mismo nombre y calle |
+| Hotel Jardín del Edén | Expedia | https://www.expedia.mx/Queretaro-Hoteles-El-Jardin-Del-Eden.h15835585.Informacion-Hotel | "El Jardin Del Edén" · Plan de Ayala 72, Adolfo López Mateos. 135 reseñas |
+| Hotel Jardín del Edén | Hotels.com | https://www.hoteles.com/ho619377/el-jardin-del-eden-tequisquiapan-mexico/ | Mismo nombre y dirección |
+| Hotel Sauces | Expedia | https://www.expedia.mx/Hotel-Sauces.h103978828.Informacion-Hotel | "Hotel sauces" · 1 De Los Sauces, Centro. 32 reseñas |
+| Hotel Sauces | Hotels.com | https://www.hoteles.com/ho3328322496/hotel-sauces-tequisquiapan-mexico/ | Mismo nombre y dirección |
+| Hotel Sauces | Agoda | https://www.agoda.com/es-mx/hotel-sauces/hotel/tequisquiapan-mx.html | "Hotel Sauces Tequisquiapan" · De Los Sauces #1, Centro |
+| Hotel Villa Florencia | Expedia | https://www.expedia.mx/Queretaro-Hoteles-Hotel-Villa-Florencia.h32702557.Informacion-Hotel | "Hotel Villa Florencia" · Nautha 6, Col. Centro. 281 reseñas |
+| Hotel Villa Florencia | Hotels.com | https://www.hoteles.com/ho1047481824/hotel-villa-florencia-tequisquiapan-mexico/ | Mismo nombre y dirección |
+| Hotel Villa Florencia | Agoda | https://www.agoda.com/es-mx/hotel-villa-florencia-h9025665/hotel/tequisquiapan-mx.html | Mismo nombre · Nautha 6, Col. Centro |
+| Hotel Villa Florencia | Trip.com | https://www.trip.com/hotels/tequisquiapan-hotel-detail-23007477/hotel-villa-florencia/ | Mismo nombre · Nautha 6, Centro. 100 reseñas |
+| Hotel del Parque | Expedia | https://www.expedia.mx/Queretaro-Hoteles-Hotel-Del-Parque.h36109881.Informacion-Hotel | "Hotel Del Parque" · Calle Cerrada de Camelinas 1. 224 reseñas |
+| Hotel del Parque | Hotels.com | https://www.hoteles.com/ho1156516192/hotel-del-parque-tequisquiapan-mexico/ | Mismo nombre y dirección |
+| Hotel del Parque | Agoda | https://www.agoda.com/es-mx/hotel-del-parque-tequisquiapan-h26459345/hotel/tequisquiapan-mx.html | "Hotel del Parque Tequisquiapan" · Calle Cerrada de Camelinas 1, Centro. 74 reseñas |
+| Hotel del Parque | Trip.com | https://www.trip.com/hotels/tequisquiapan-hotel-detail-14219197/hotel-del-parque/ | Mismo nombre · Camelinas 1, Centro. 60 reseñas |
+| La Casa Roja | Expedia | https://www.expedia.mx/Queretaro-Hoteles-LA-CASA-ROJA.h115412621.Informacion-Hotel | "LA CASA ROJA" · 65 Camino al Sauz. 41 reseñas. Avisaba de un cierre del 6 al 9 nov 2026 (ya pasó) |
+| La Casa Roja | Hotels.com | https://www.hoteles.com/ho3694203872/la-casa-roja/ | Mismo nombre y dirección |
+| La Casa Roja | Trip.com | https://www.trip.com/hotels/tequisquiapan-hotel-detail-123026054/la-casa-roja/ | Mismo nombre · 65 Camino al Sauz |
+| Matian Hotel Boutique | Expedia | https://www.expedia.mx/Queretaro-Hoteles-Matian-Hotel-Boutique.h33348580.Informacion-Hotel | Mismo nombre · Centenario 27, Col. Centro. 352 reseñas |
+| Matian Hotel Boutique | Hotels.com | https://www.hoteles.com/ho1068154560/matian-hotel-boutique-tequisquiapan-mexico/ | Mismo nombre y dirección |
+| Matian Hotel Boutique | Agoda | https://www.agoda.com/es-mx/matian-hotel-boutique_2/hotel/tequisquiapan-mx.html | Mismo nombre · Centenario Norte 27, Centro |
+| Matian Hotel Boutique | Trip.com | https://www.trip.com/hotels/tequisquiapan-hotel-detail-30012559/matian-hotel-boutique/ | Mismo nombre · Centenario Norte 27. 101 reseñas |
+| Suites Paraíso | Agoda | https://www.agoda.com/es-mx/hotel-suites-paraiso-tequis/hotel/tequisquiapan-mx.html | "Hotel Suites Paraiso Tequis" · Privada de Camelinas 12, Col. Centro |
+
+**Notas de esta revisión:**
+- **Hotel Sauces:** Expedia también tiene "Hotel OHMS Sauces" (h121008364), ahora con la misma dirección (#1 De Los Sauces, 8 reseñas). Se cargó la ficha que lleva nuestro nombre. La de Booking (`ohms-sauces`) ya no existe.
+- **Hotel Villa Florencia:** en Booking y en Agoda sigue también "Gran Hotel Firenze" en Nautha 6 (Booking `gran-firenze-tequisquiapan1`, 487 reseñas). No se carga: el nombre no coincide. Se cargan las fichas que dicen "Villa Florencia". La pregunta de si son el mismo hotel sigue abierta.
+- **Hotel Elohim** (ya tenía Booking): Booking tiene una segunda ficha, "Hotel Elohim Tequis" (`elohim-tequis`, Lucio Blanco 49, 5 reseñas). Puede ser la que el hotel usa ahora; vale comparar las dos antes de cambiar la URL.
+- **Airbnb (no se carga ninguna):**
+  - Hospedaje Villa Campestre: las fichas 1346506709399431864 y 1339963167281446201 dicen "En Hospedaje Villa Campestre (HVC)…" en la descripción, pero el título ya es "Hab. King Size con baño privado en Finca Rústica" y no hay dirección ni teléfono. Su web no enlaza a Airbnb. Como el dueño del sitio administra su Facebook, puede confirmarlas él.
+  - La Casa Roja: la ficha 1034240784833276444 se llama "La Casa Roja" (8 habitaciones, como en Expedia), sin dirección. Queda en media.
+  - Suites Paraíso: las fichas 39050993 y 39917840 las publica "Suites" como hotel boutique en el centro, sin el nombre del hotel. Queda en media.
+  - Chalets Media Luna: la ficha 42276652 **ya no existe** (Airbnb dice que la eliminó).
+- **Vrbo:** nada. La ficha de Casa Geranios que teníamos (`p4328949`) ya no existe.
+
+**Siguen sin plataforma (19):**
+Arantia Hotel Boutique, Bungalows Tequisquiapan, Cabañas Gil, Chalets Media Luna, Hospedaje Villa Campestre (solo Airbnb sin comprobar), Hotel Asunción, Hotel Boutique Regalo del Alma, Hotel Casa Frida, Hotel El Arrullo, Hotel El Pedregal, Hotel Las Delicias (reserva directo en direct-book.com), Hotel Neptuno, La Toscana de Tequisquiapan (motor propio), Posada Siete Soles, Posada de Don Juan, Quinta Cobos TX, Rancho Los Venados (formulario y WhatsApp), Suites Poza Real y Villa Bugambilia.
+
+**Parecen cerrados o fuera de las plataformas (revisar antes de seguir mostrándolos):**
+- **Chalets Media Luna:** dejó Booking y Airbnb borró su anuncio. Su Facebook no publica desde jul 2024. Es la señal más fuerte de cierre.
+- **Hotel Boutique Regalo del Alma:** dejó Booking y su web (regalodelalma.com.mx) está suspendida. No aparece en Expedia ni en Agoda.
+- **Hotel Casa Frida:** dejó Booking y no aparece en ninguna otra plataforma. La "Casa Frida Tequisquiapan - In the Center TX 6 people" de Booking y Agoda es **otra** casa (Francisco I. Madero 34).
+- **Hotel El Pedregal:** sus tres fichas de Booking ya no existen. Facebook: última publicación dic 2025.
+- **Hotel Neptuno:** no aparece en ninguna plataforma, comparte dirección con Casa Jasave y su Facebook no publica desde dic 2024.
+- **Hotel Asunción:** no aparece en ninguna plataforma ni en ningún sitio aparte del directorio de Turismo.
+- **Bungalows Tequisquiapan:** su ficha de Expedia y Hotels.com (h36030396) ya no existe, pero su Facebook sí publica (nov 2026): **no está cerrado**, solo dejó las plataformas.
+- **Suites Poza Real:** dejó Booking, pero una nota de ADN40 del 18 oct 2026 lo describe abierto. Tampoco parece cerrado.
+
+**Alojamientos dados de baja que siguen abiertos en Booking:** **Hotel Villa 12** (reseñas en Booking del 21 nov y 27 sep 2026) y **Casa Pahpaqui** (reseñas del 19 nov y 26 oct 2026) se dieron de baja el 19 nov por "no se pudo confirmar que sigan operando" (`databasefix_sin_confirmar_2026-11-19.sql`). Sí operan. Ver la propuesta de altas: [`hospedaje-altas-propuestas-2026-11-29.md`](hospedaje-altas-propuestas-2026-11-29.md).
+
+## Carga de Expedia y Hoteles.com (29 nov 2026)
+
+Al tener afiliado de Expedia Group, se buscó Expedia y Hoteles.com para los 29 alojamientos que solo tenían Booking (Booking todavía sin aprobar, así que no cobraban). Método: [`../negocio/afiliados/expedia.md`](../negocio/afiliados/expedia.md), sección 5. Cada ficha se abrió en el Chrome del dueño desde expedia.mx y hoteles.com y se leyeron sus microdatos: nombre, calle y coordenadas coinciden con el panel en los 20 cargados.
+
+SQL: `database/databaseseed_expedia_2026-11-29.sql` (40 fichas), **corrido en el VPS el 29 nov 2026** tras el respaldo `/srv/tequis/backups/db-antes-expedia-2026-11-29.dump`. Con eso, 28 de 58 alojamientos tienen un botón con afiliado.
+
+| Alojamiento | Expedia | Hoteles.com | Nombre en la plataforma |
+|---|---|---|---|
+| Hotel & Spa Hacienda Tres Vidas | h30318008 (la vieja, h15361740, ya no existe) | ho971176256 | Hacienda Tres Vidas Hotel & Spa |
+| Hotel Boutique La Granja | h42015742 | ho1345503744 | igual |
+| Hotel Casa de Vino | h13579284 | ho573743 | igual |
+| Hotel El Mirador | h56535406 | ho1810132992 | igual |
+| Hotel La Plaza de Tequisquiapan | h19115760 | ho612704320 | igual |
+| Hotel La Querencia | h114249837 | ho3656994784 | igual |
+| Hotel La Rinconada | h35516564 | ho1137530048 | La Rinconada |
+| Hotel Quinta Tequisquiapan | h29703487 | ho951511584 | igual |
+| Hotel Real de San José | h14605065 | ho574105 | igual |
+| Hotel Río Tequisquiapan | h3748128 | ho372125 | igual |
+| Hotel San Carlos | h58075368 | ho1859411776 | Hecthorny San Carlos Tequisquiapan, BW Signature Collection |
+| Hotel Sol y Fiesta | h16006213 | ho622296 | igual (ya sin "OHMS") |
+| Hotel St. George Spa & Temazcal | h66413390 | ho2126228480 | **Hotel Omenia** |
+| Hotel Villa Antigua | h70558126 | ho2258860032 | Villa Antigua |
+| Hotel Villas Tequisquiapan | h100473745 | ho3216159840 | Villas Tequisquiapan (sin aviso de cierre) |
+| La Casona Tequisquiapan Hotel & Spa | h11534490 | ho531500 | igual |
+| Posada del Virrey | h109892752 | ho3517568064 | Hotel Posada del Virrey |
+| Quinta Los Vela | h44444926 | ho1423237632 | **Cabañas Quinta Patricia** (Nautha 7) |
+| Salterra Glamping | h78264455 | ho2505462560 | igual |
+| Villas Amalur | h48291244 | ho1546319808 | igual |
+
+**No están en Expedia ni en Hoteles.com (9):** Hotel Boutique Bello Atardecer, Hotel Boutique Casa Grande, Hotel Bugambilias Rooms, Hotel Casa Jasave, Hotel Elohim (su Hoteles.com `ho1850238112` ya redirige a la lista del pueblo), Hotel Los Mezquites, Hotel Real de TX, Posada San Francisco y Posada San Javier. Se buscaron por nombre en el autocompletado de Expedia y en la lista del pueblo.

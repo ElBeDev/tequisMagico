@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { CalendarDays, MapPin, Navigation, Repeat, Ticket, User } from 'lucide-react';
-import { SITE_URL, eventKey, eventStatus, formatDateRange, getEvent, getEvents, mapsDirectionsUrl, todayInTequis } from '@/lib/data';
+import { SITE_URL, eventKey, eventStatus, formatDateRange, getEvent, getEvents, getPlaces, mapsDirectionsUrl, todayInTequis } from '@/lib/data';
+import { StayNearby, isAlcoholRelated, staysNear } from '@/components/StayNearby';
 import { dict } from '@/lib/dict';
 import { LANGS, alternates, href, langOf } from '@/lib/i18n';
 import { JsonLd, Photo } from '@/components/Cards';
@@ -53,6 +54,11 @@ export default async function EventoPage({ params }: PageProps<'/[lang]/evento/[
   const status = eventStatus(event, todayInTequis());
   const hasLocation = event.latitude != null && event.longitude != null;
   const pageUrl = `${SITE_URL}${href(lang, `/evento/${event.slug}`)}`;
+  // Dónde dormir: las búsquedas de eventos (Villa Navideña, Festival del Globo) traen gente que va a
+  // viajar. Nunca en eventos de vino o cerveza (Booking no se anuncia junto a alcohol).
+  const stays = isAlcoholRelated(event.title, event.category, event.shortDescription)
+    ? []
+    : staysNear(await getPlaces(lang).catch(() => []), hasLocation ? { lat: event.latitude!, lng: event.longitude! } : null);
   // Precio solo de la base, lo mismo que dice la ficha: gratis → 0 (como lo pide Google) y "Desde
   // $350" → 350. Sin precio ni boletos, no hay offers. No hay organizer.url, performer ni validFrom
   // porque la base no los tiene: Search Console los marca como recomendados, pero no se inventan.
@@ -143,6 +149,13 @@ export default async function EventoPage({ params }: PageProps<'/[lang]/evento/[
               </div>
             </section>
           )}
+
+          <StayNearby
+            stays={stays}
+            src={`evento:${event.slug}`}
+            lang={lang}
+            lead={en ? 'Places to stay close to the event, with confirmed details.' : 'Alojamientos cerca del evento, con datos confirmados.'}
+          />
         </div>
 
         <aside className="lg:sticky lg:top-28 lg:self-start">

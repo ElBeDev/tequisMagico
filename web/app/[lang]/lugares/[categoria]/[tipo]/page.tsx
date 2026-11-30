@@ -9,6 +9,8 @@ import { PlaceGrid, TypeTabs } from '@/components/PlaceGrid';
 import PlaceExplorer from '@/components/PlaceExplorer';
 import { PageIntro } from '@/components/Section';
 import GuideText from '@/components/GuideText';
+import { MoreStays, StayNearby, bookable, isAlcoholRelated } from '@/components/StayNearby';
+import { Faq, faqJsonLd } from '@/components/InfoSections';
 
 // Página por tipo de lugar (lib/tipos.ts): /lugares/experiencias/balnearios. Solo existe con
 // MIN_PLACES lugares o más; si un tipo baja de ahí (un lugar desactivado), da 404 y sale del sitemap.
@@ -25,10 +27,12 @@ async function load(params: PageProps<'/[lang]/lugares/[categoria]/[tipo]'>['par
   const category = categoryFromSlug(p.categoria);
   const type = category ? typePage(category, p.tipo) : undefined;
   if (!category || !type) return null;
-  const all = (await getPlaces(lang)).map(toSummary);
-  const places = placesOfType(type, all);
+  const full = await getPlaces(lang);
+  const all = full.map(toSummary);
+  // Patrocinados primero (sort es estable: el resto conserva su orden).
+  const places = placesOfType(type, all).sort((a, b) => Number(b.sponsored) - Number(a.sponsored));
   if (places.length < MIN_PLACES) return null;
-  return { lang, category, type, all, places };
+  return { lang, category, type, all, places, full };
 }
 
 export async function generateMetadata({ params }: PageProps<'/[lang]/lugares/[categoria]/[tipo]'>): Promise<Metadata> {
@@ -38,8 +42,11 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/lugares/[c
   const path = `/lugares/${CATEGORIES[type.category].slug}/${type.slug}`;
   const has = (feature: string) => places.filter((pl) => pl.featureKeys.includes(feature)).length;
   const description = type.description[lang](places.length, has);
+  // Hospedaje: el año en el título ayuda a que la gente elija el resultado (búsquedas de "hoteles con
+  // alberca", "pet friendly", "en el centro": posición 9–13 y 0 clics, Search Console, nov 2026).
+  const base = type.metaTitle?.[lang](places.length) ?? type.title[lang];
   return {
-    title: type.metaTitle?.[lang](places.length) ?? type.title[lang],
+    title: type.category === 'hospedaje' ? `${base} (${new Date().getFullYear()})` : base,
     description,
     alternates: alternates(lang, path),
     // Sin `openGraph` propio: uno aquí reemplaza al del layout y la página se queda sin og:image.
@@ -49,7 +56,7 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/lugares/[c
 export default async function TipoPage({ params }: PageProps<'/[lang]/lugares/[categoria]/[tipo]'>) {
   const data = await load(params);
   if (!data) notFound();
-  const { lang, category, type, all, places } = data;
+  const { lang, category, type, all, places, full } = data;
   const c = categoryInfo(lang, category);
   const path = `/lugares/${c.slug}/${type.slug}`;
   // Primero los tipos de lugar y después las páginas por necesidad (con alberca, pet friendly…).
@@ -92,9 +99,16 @@ export default async function TipoPage({ params }: PageProps<'/[lang]/lugares/[c
     },
   ];
 
+  // Hospedaje: los del listado que se reservan en línea (botón medido por /go/, src `tipo:<slug>`) y
+  // preguntas frecuentes armadas con los mismos datos (no se escriben cifras a mano).
+  const lodging = category === 'hospedaje';
+  const stays = lodging ? bookable(full, new Set(places.map((p) => p.id))) : [];
+  const faq = lodging ? lodgingFaq(lang, type.title[lang], places.length, places.filter((p) => full.find((f) => f.id === p.id)?.contentVerified).length, stays.map((p) => p.name)) : [];
+
   return (
     <>
       <JsonLd data={jsonLd} />
+      {faq.length > 0 && <JsonLd data={faqJsonLd(faq)} />}
       <PageIntro title={title}>
         <GuideText text={type.intro[lang]} lang={lang} />
       </PageIntro>
@@ -107,7 +121,43 @@ export default async function TipoPage({ params }: PageProps<'/[lang]/lugares/[c
             <PlaceExplorer places={places} lang={lang} subfilters={type.keys.length !== 1} typeLinks={typeLinks} />
           </Suspense>
         </div>
+        {stays.length > 0 && (
+          <div className="mt-8 max-w-[760px]">
+            <StayNearby
+              stays={stays}
+              src={`tipo:${type.slug}`}
+              lang={lang}
+              title={lang === 'en' ? 'Book online' : 'Se reservan en línea'}
+              lead={lang === 'en' ? 'From this list, the ones you can book on a booking site.' : 'De esta lista, los que puedes reservar en una plataforma.'}
+            />
+          </div>
+        )}
+        {lodging && !isAlcoholRelated(type.intro[lang], type.title[lang]) && <MoreStays src={`tipo:${type.slug}`} lang={lang} cabins={type.slug === 'cabanas' || type.slug === 'camping'} />}
+        {faq.length > 0 && (
+          <div className="mt-20 max-w-[760px]">
+            <Faq title={lang === 'en' ? 'FAQ' : 'Preguntas frecuentes'} faq={faq} />
+          </div>
+        )}
       </div>
     </>
   );
+}
+
+/** Preguntas de las páginas de hospedaje, con las cifras del listado. Sin mencionar vino ni ferias de
+ *  vino: la página lleva botones de Booking. */
+function lodgingFaq(lang: 'es' | 'en', title: string, n: number, verified: number, bookableNames: string[]) {
+  const out: { q: string; a: string }[] = [];
+  const list = (names: string[]) => (names.length > 1 ? `${names.slice(0, -1).join(', ')} ${lang === 'en' ? 'and' : 'y'} ${names[names.length - 1]}` : names[0]);
+  if (lang === 'en') {
+    const m = title.match(/^(.*) in Tequisquiapan$/);
+    if (m) out.push({ q: `How many ${m[1].charAt(0).toLowerCase()}${m[1].slice(1)} are there in Tequisquiapan?`, a: `Our list has ${n}; ${verified} of them with details confirmed with the business.` });
+    if (bookableNames.length) out.push({ q: `Which ones can you book online?`, a: `${list(bookableNames)}. The others take bookings by phone, WhatsApp or on their own website.` });
+    out.push({ q: 'When should you book?', a: 'Long weekends, school holidays and December fill the town up: book ahead.' });
+  } else {
+    const m = title.match(/^(.*?) (?:en|de) Tequisquiapan$/);
+    if (m) out.push({ q: `¿Cuántos ${m[1].charAt(0).toLowerCase()}${m[1].slice(1)} hay en Tequisquiapan?`, a: `En nuestro listado hay ${n}; ${verified} con datos confirmados con el negocio.` });
+    if (bookableNames.length) out.push({ q: '¿Cuáles se pueden reservar en línea?', a: `${list(bookableNames)}. Los demás reciben reservaciones por teléfono, WhatsApp o en su propia web.` });
+    out.push({ q: '¿Cuándo conviene reservar?', a: 'En puentes, vacaciones y diciembre el pueblo se llena: reserva con tiempo.' });
+  }
+  return out;
 }

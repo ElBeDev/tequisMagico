@@ -29,6 +29,8 @@ export type PlaceFormValues = {
   is_featured: boolean;
   is_verified: boolean;
   content_verified: boolean;
+  /** AAAA-MM-DD o '' (destacado pagado; vence solo). */
+  sponsored_until: string;
   images: string[]; // la primera es la portada (thumbnail_url)
   schedule_json: string; // JSON crudo, ej. {"lunes":"9:00-18:00",...}
 };
@@ -37,7 +39,7 @@ const emptyValues: PlaceFormValues = {
   name: '', category: 'turistico', subcategory: '', latitude: '', longitude: '',
   address: '', short_description: '', full_description: '', price_range: 'moderate',
   phone_number: '', email: '', website: '', whatsapp_number: '', instagram_url: '', facebook_url: '',
-  amenities: '', tags: '', is_featured: false, is_verified: false, content_verified: false, images: [],
+  amenities: '', tags: '', is_featured: false, is_verified: false, content_verified: false, sponsored_until: '', images: [],
   schedule_json: '',
 };
 
@@ -121,6 +123,7 @@ export function PlaceForm({ initial }: { initial?: Partial<PlaceFormValues> }) {
       is_featured: values.is_featured,
       is_verified: values.is_verified,
       content_verified: values.content_verified,
+      sponsored_until: values.sponsored_until || null,
       thumbnail_url: values.images[0] || null,
       image_urls: values.images,
       schedule_json: values.schedule_json.trim() || null,
@@ -263,6 +266,20 @@ export function PlaceForm({ initial }: { initial?: Partial<PlaceFormValues> }) {
           Info de contacto verificada
         </label>
       </div>
+
+      {isEditing && (
+        <Field label="Patrocinado hasta (destacado pagado)">
+          <div className="flex items-center gap-3">
+            <input type="date" className="input max-w-xs" value={values.sponsored_until} onChange={(e) => set('sponsored_until', e.target.value)} />
+            {values.sponsored_until && (
+              <button type="button" className="text-sm text-gray-600 underline" onClick={() => set('sponsored_until', '')}>Quitar</button>
+            )}
+          </div>
+          <p className="mt-1 text-xs text-gray-500">
+            Sale primero en su categoría y en sus páginas por tipo, con la etiqueta «Patrocinado», hasta ese día. Solo si «Info de contacto verificada» está marcada.
+          </p>
+        </Field>
+      )}
 
       <div className="flex gap-3 pt-2">
         <button type="submit" disabled={saving || uploading} className="px-6 py-2 bg-gray-900 text-white rounded hover:bg-gray-800 disabled:opacity-50">

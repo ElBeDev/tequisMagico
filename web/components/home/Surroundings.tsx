@@ -90,6 +90,14 @@ export default function Surroundings({ center, places, lang }: { center: { lat: 
               </li>
             ))}
           </ul>
+          <p data-reveal="up" className="mt-8 flex flex-wrap gap-x-6 gap-y-2">
+            <Link href={href(lang, '/distancias')} className="font-medium underline decoration-1 underline-offset-4 hover:decoration-2">
+              {en ? 'Distances to more places' : 'Distancias a más lugares'}
+            </Link>
+            <Link href={href(lang, '/tours')} className="font-medium underline decoration-1 underline-offset-4 hover:decoration-2">
+              {en ? 'Tours to these towns' : 'Tours a estos pueblos'}
+            </Link>
+          </p>
         </div>
 
         <div className="relative">

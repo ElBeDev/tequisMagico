@@ -7,6 +7,7 @@ import { LANGS, alternates, href, langOf, type Lang } from '@/lib/i18n';
 import { activeTypePages, isNeedPage, typePageByKey } from '@/lib/tipos';
 import { JsonLd } from '@/components/Cards';
 import { CategoryTabs, PlaceGrid } from '@/components/PlaceGrid';
+import { MoreStays, StayNearby, bookable } from '@/components/StayNearby';
 import PlaceExplorer from '@/components/PlaceExplorer';
 import { PageIntro } from '@/components/Section';
 
@@ -108,9 +109,13 @@ export default async function CategoriaPage({ params }: PageProps<'/[lang]/lugar
   // /lugares/eventos y /lugares/rutas no son listados de lugares: van a su sección.
   const section = SECTION_OF_CATEGORY[category];
   if (section) permanentRedirect(href(lang, section));
-  const all = (await getPlaces(lang)).map(toSummary);
-  const places = all.filter((x) => x.category === category);
+  const full = await getPlaces(lang);
+  const all = full.map(toSummary);
+  // Patrocinados primero (sort es estable: el resto conserva su orden).
+  const places = all.filter((x) => x.category === category).sort((a, b) => Number(b.sponsored) - Number(a.sponsored));
   const c = categoryInfo(lang, category);
+  // Hospedaje: los que se reservan en línea, con su botón medido (src `categoria:hospedaje`).
+  const stays = category === 'hospedaje' ? bookable(full) : [];
   const active = activeTypePages(all).filter((t) => t.category === category);
   const types = active.filter((t) => !isNeedPage(t));
   const needs = active.filter(isNeedPage);
@@ -192,6 +197,19 @@ export default async function CategoriaPage({ params }: PageProps<'/[lang]/lugar
             <p className="text-center text-muted">{lang === 'en' ? 'No places in this category yet.' : 'Todavía no hay lugares en esta categoría.'}</p>
           )}
         </div>
+        {stays.length > 0 && (
+          <div className="mt-8 max-w-[760px]">
+            <StayNearby
+              stays={stays}
+              src="categoria:hospedaje"
+              showAll={false}
+              lang={lang}
+              title={lang === 'en' ? 'Book online' : 'Se reservan en línea'}
+              lead={lang === 'en' ? 'Places to stay you can book on a booking site, with confirmed details.' : 'Alojamientos que puedes reservar en una plataforma, con datos confirmados.'}
+            />
+          </div>
+        )}
+        {category === 'hospedaje' && <MoreStays src="categoria:hospedaje" lang={lang} />}
       </div>
     </>
   );

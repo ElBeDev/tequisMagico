@@ -15,6 +15,10 @@ import { FacebookIcon, InstagramIcon, instagramHandle } from '@/components/Socia
 import SaveButton from '@/components/SaveButton';
 import PlacesMap from '@/components/PlacesMap';
 import { BeaconLink, TrackView } from '@/components/Track';
+import { OutLinks, AFFILIATE_NOTE } from '@/components/OutLinks';
+import { StayNearby, isAlcoholRelated, staysNear } from '@/components/StayNearby';
+import { toursFor } from '@/lib/placeTours';
+import StayDates from '@/components/StayDates';
 
 export const revalidate = 300;
 
@@ -136,7 +140,8 @@ function CtaLink({ cta, placeId, lang, className, children }: { cta: Cta; placeI
   if (cta.beacon) {
     return <BeaconLink href={cta.href} placeId={placeId} channel={cta.channel} src="ficha" lang={lang} className={className}>{children ?? cta.label}</BeaconLink>;
   }
-  return <a href={cta.href} target="_blank" rel={relFor(cta)} className={className}>{children ?? cta.label}</a>;
+  // data-stay: StayDates le agrega las fechas del viaje (solo a los enlaces de /go/).
+  return <a href={cta.href} target="_blank" rel={relFor(cta)} data-stay={cta.href.includes('/go/') ? '' : undefined} className={className}>{children ?? cta.label}</a>;
 }
 
 function distanceKm(a: Place, b: Place): number {
@@ -162,6 +167,13 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
   const booking = place.category === 'hospedaje' ? bookingCtas(place, 'ficha', lang) : null;
   const hasAffiliate = !!booking && [booking.primary, ...booking.others].some((x) => x?.affiliate);
   const go = (channel: string) => goHref(place.id, channel, 'ficha', lang);
+  // Tours en línea que visitan este lugar (lib/placeTours.ts) y, en fichas que no son de hospedaje ni
+  // de alcohol, dónde dormir cerca (Booking no se anuncia junto a vino, cerveza o bares).
+  const tours = toursFor(place.name, lang);
+  const stays =
+    place.category === 'hospedaje' || isAlcoholRelated(place.name, place.subcategoryKey, place.subcategory, place.shortDescription, ...place.tags)
+      ? []
+      : staysNear(places, { lat: place.latitude, lng: place.longitude }, place.id, 3);
   const price = priceInfo(lang, place.priceRange);
   const schedule = scheduleEntries(place.scheduleText, lang);
   const photos = place.imageUrls.length ? place.imageUrls : place.thumbnailUrl ? [place.thumbnailUrl] : [];
@@ -304,6 +316,17 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
             </section>
           )}
 
+          {tours.length > 0 && (
+            <section className="mt-12">
+              <h2 className="font-display text-lead leading-none tracking-[-0.01em]">{en ? 'Visit it on a tour' : 'Visítalo con un tour'}</h2>
+              <p className="mt-3 max-w-[60ch] text-muted">
+                {en ? 'Tours you can book online that stop here, according to their itinerary.' : 'Tours que se reservan en línea y pasan por aquí, según su itinerario.'}
+              </p>
+              <OutLinks links={tours} src="ficha-tour" lang={lang} className="mt-5" />
+              <p className="meta mt-4 text-muted">{AFFILIATE_NOTE[lang]}</p>
+            </section>
+          )}
+
           <section className="mt-12">
             <h2 className="font-display text-lead leading-none tracking-[-0.01em]">{en ? 'Location' : 'Ubicación'}</h2>
             <div className="mt-4">
@@ -315,12 +338,15 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
               />
             </div>
           </section>
+
+          <StayNearby stays={stays} src="ficha-cerca" lang={lang} />
         </div>
 
         <aside className="space-y-5 lg:sticky lg:top-28 lg:self-start">
           {booking?.primary && (
             <div id="reservar" data-reveal="up" className="space-y-4 bg-surface p-6">
               <h2 className="font-display text-lead leading-none tracking-[-0.01em]">{en ? 'Book your stay' : 'Reserva tu estancia'}</h2>
+              <StayDates lang={lang}>
               <CtaLink cta={booking.primary} placeId={place.id} lang={lang} className="btn w-full justify-center" />
               {booking.others.length > 0 && (
                 <p className="text-muted">
@@ -333,6 +359,7 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
                   ))}
                 </p>
               )}
+              </StayDates>
               {booking.primary.external && booking.direct.length > 0 && (
                 <p className="text-muted">
                   {en ? 'Or ask the hotel directly: it may have a better rate.' : 'O pregúntale directo al hotel: puede tener mejor precio.'}
@@ -416,7 +443,10 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
               className="underline decoration-1 underline-offset-4 hover:text-ink"
             >
               {en ? 'Write to us to update it or to get more visitors.' : 'Escríbenos para actualizar sus datos o atraer más clientes.'}
-            </BeaconLink>
+            </BeaconLink>{' '}
+            <Link href={href(lang, '/para-negocios')} className="underline decoration-1 underline-offset-4 hover:text-ink">
+              {en ? 'What we offer' : 'Lo que ofrecemos'}
+            </Link>
           </p>
         </aside>
       </div>

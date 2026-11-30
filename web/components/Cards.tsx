@@ -55,6 +55,7 @@ export function PlaceCard({ place, lang, variant = 'plain', reveal = true }: { p
           <p className="meta mt-auto pt-3 text-muted">
             {categoryInfo(lang, place.category).label}
             {price && <> · {price.symbol}</>}
+            {place.sponsored && <> · {lang === 'en' ? 'Sponsored' : 'Patrocinado'}</>}
           </p>
         </div>
       </Link>
@@ -77,6 +78,7 @@ export function PlaceRow({ place, lang, action }: { place: PlaceSummary; lang: L
           <span className="meta mt-2 block text-muted">
             {place.subcategory}
             {price && ` · ${price.symbol}`}
+            {place.sponsored && (lang === 'en' ? ' · Sponsored' : ' · Patrocinado')}
           </span>
         </span>
       </Link>
