@@ -176,7 +176,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
           <p
             aria-hidden
             data-split="chars"
-            className="mt-10 select-none whitespace-nowrap text-center font-display uppercase leading-[0.8] tracking-[-0.02em] text-sage"
+            className="mt-10 select-none whitespace-nowrap pb-[0.28em] text-center font-display uppercase leading-[0.8] tracking-[-0.02em] text-sage"
             style={{ fontSize: "clamp(3rem, 12.4vw, 13rem)" }}
           >
             Tequisquiapan

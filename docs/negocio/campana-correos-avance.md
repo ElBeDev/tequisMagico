@@ -14,6 +14,15 @@ Corte del **jueves 26 nov 2026, 15:55**. Este archivo es para retomar sin releer
 - **Siguen:** Hotel El Pedregal, Villas Amalur y Posada San Javier, para terminar la ola 1.
 - **Seguimiento de los 14:** jueves 3 de diciembre, a los que no contesten.
 
+## Lunes 30 nov: mensajes por Instagram
+
+- **9 mensajes por Instagram** desde @tequismagicomx: 7 de los que recibieron correo (cuentan como su seguimiento; ya no se les manda el del 3 dic) y 2 que no tenían correo (Vino Tours y Tres Cuartos). Detalle en la [bitácora](campana-correos-2026-11.md#mensajes-por-instagram-30-nov-2026).
+- Facebook no deja que la página le escriba primero a otra página, así que los que solo tienen Facebook se quedan fuera. Los seis de ellos que recibieron correo siguen con su seguimiento por correo el **jue 3 dic**: Posada del Virrey, La Quercia, Casa Jasave, Villa Florencia, Jardín del Edén y Villas Tequisquiapan.
+- **Casa Suelem arregló su Linktree** después del correo, y quesosvai.com (Finca VAI) volvió. A ninguno de los dos se le escribió.
+- **Revisar las respuestas** en la bandeja de Instagram de @tequismagicomx; también pueden caer en "Solicitudes".
+- **K-18 Grill contestó** (16:03, una persona): viernes y sábado cierran a las 10 p.m. Se les ofreció la página (k18grill.com, completa $8,500 o $749 al mes, sencilla desde $4,500 o $399) y se les preguntó si quieren saber más. **Primera plática de venta: esperar su respuesta.** Si dicen que sí: preguntar qué quieren que haga la página (menú, reservas por WhatsApp, inglés) y si tienen fotos propias; ahí cabe la sesión de fotos ($1,500 junto con la página), porque sus publicaciones usan imágenes hechas con IA.
+- **A Los Rosales no le llegó** el mensaje (su cuenta no acepta solicitudes): sigue con el correo del 3 dic.
+
 ## Enviados
 
 | # | Negocio | Hora | Asunto | Lo principal |

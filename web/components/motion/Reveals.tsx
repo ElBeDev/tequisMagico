@@ -102,7 +102,9 @@ export default function Reveals() {
             if (inView(el)) {
               return gsap.fromTo(parts, { yPercent: SPLIT_HIDDEN }, { ...anim, delay: Number(el.dataset.delay ?? 0.1) });
             }
-            return gsap.fromTo(parts, { yPercent: SPLIT_HIDDEN }, { ...anim, scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
+            // clamp(): la palabra gigante del pie queda en el último 10 % de la pantalla del celular y
+            // nunca cruzaba la línea del 90 %; con clamp se dispara al llegar al final de la página.
+            return gsap.fromTo(parts, { yPercent: SPLIT_HIDDEN }, { ...anim, scrollTrigger: { trigger: el, start: 'clamp(top 90%)', once: true } });
           },
         });
       });

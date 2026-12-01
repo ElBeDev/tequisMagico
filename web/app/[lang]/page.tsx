@@ -40,11 +40,6 @@ export async function generateMetadata({ params }: PageProps<'/[lang]'>): Promis
   return { alternates: alternates(langOf(await params), '/') };
 }
 
-const APP_PHOTOS = [
-  PHOTOS.portalesPlaza, PHOTOS.feriaQuesoVino, PHOTOS.globos, PHOTOS.callejonPiojo,
-  PHOTOS.parroquiaNoche, PHOTOS.mercadoTequesquicalli, PHOTOS.quiosco, PHOTOS.cata,
-].map((p) => ({ src: p.src, alt: p.title }));
-
 /** Un destacado con información confirmada; cambia cada día entre los que haya. */
 function pickFeatured<T extends { isFeatured: boolean; contentVerified: boolean; thumbnailUrl: string | null }>(places: T[], today: string): T | undefined {
   const pool = places.filter((p) => p.isFeatured && p.contentVerified && p.thumbnailUrl);
@@ -187,7 +182,7 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
 
       <Surroundings center={TEQUIS} places={NEARBY} lang={lang} />
 
-      <AppInvite photos={APP_PHOTOS} lang={lang} />
+      <AppInvite lang={lang} />
     </>
   );
 }
