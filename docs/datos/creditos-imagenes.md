@@ -965,6 +965,67 @@ Lugar público. Se reactivó (`database/databasefix_reactiva_parque_la_pila_2026
 
 **Sin foto, siguen dados de baja:** Presa Centenario y Parador Artesanal Luis Donaldo Colosio. Se buscó el 20 nov 2026 en Commons (por nombre y por coordenadas, 3 km alrededor de la presa y 600 m alrededor del Parador), en Openverse y en Flickr con licencia CC: no hay ninguna foto suya. El Facebook del Parador solo tiene un cartel, una foto de manos tejiendo que parece de banco y una foto antigua de la parroquia. Se reactivan en cuanto haya una foto propia (tomada por nosotros sirve).
 
+## Hotel Maridelfi (1 dic 2026)
+
+Fotos de su web propia [hotelmaridelfi.mx](https://hotelmaridelfi.mx) (su contacto da Independencia 3, igual que el DENUE y Turismo). Reducidas a 1600 px.
+
+| Archivo | Qué es | Archivo original |
+|---|---|---|
+| `hotel-maridelfi-alberca-aerea.jpg` | Alberca y jardín desde el aire | [original](https://hotelmaridelfi.mx/wp-content/uploads/2025/06/DJI_0449-scaled.jpg) |
+| `hotel-maridelfi-jardin.jpg` | Jardín con palmeras y alberca | [original](https://hotelmaridelfi.mx/wp-content/uploads/2025/05/portada-scaled.jpeg) |
+| `hotel-maridelfi-alberca.jpg` | Alberca con sombrilla | [original](https://hotelmaridelfi.mx/wp-content/uploads/2025/08/Pagina-1-seccion.jpg) |
+| `hotel-maridelfi-arcos.jpg` | Pasillo de arcos | [original](https://hotelmaridelfi.mx/wp-content/uploads/2025/05/Hotel-Maridelfi-Pasillo-Arcos.jpeg) |
+| `hotel-maridelfi-patio.jpg` | Patio y jardín | [original](https://hotelmaridelfi.mx/wp-content/uploads/2025/05/HMPortada02.jpeg) |
+| `hotel-maridelfi-habitacion-doble.jpg` | Habitación doble | [original](https://hotelmaridelfi.mx/wp-content/uploads/2025/08/HB01.jpeg) |
+| `hotel-maridelfi-habitacion-doble-2.jpg` | Habitación doble | [original](https://hotelmaridelfi.mx/wp-content/uploads/2025/08/HB03.jpeg) |
+| `hotel-maridelfi-habitacion-dos-camas.jpg` | Habitación con dos camas | [original](https://hotelmaridelfi.mx/wp-content/uploads/2025/05/Habitacion0101.jpeg) |
+| `hotel-maridelfi-habitacion-king.jpg` | Habitación king | [original](https://hotelmaridelfi.mx/wp-content/uploads/2025/05/Habitacion0301.jpeg) |
+
+## Hotel El Patio (1 dic 2026)
+
+Fotos de su web propia [hotelelpatio.godaddysites.com](https://hotelelpatio.godaddysites.com) (teléfono 442 817 9804 y Juárez Poniente 67, iguales al DENUE).
+
+| Archivo | Qué es | Archivo original |
+|---|---|---|
+| `hotel-el-patio-pasillo.jpg` | Pasillo con arcos de ladrillo | [original](https://img1.wsimg.com/isteam/ip/07e0903e-39b0-4643-a9ea-25dba3a8cdfb/IMG-20230622-WA0029.jpg) |
+| `hotel-el-patio-fachada.jpg` | Fachada | [original](https://img1.wsimg.com/isteam/ip/07e0903e-39b0-4643-a9ea-25dba3a8cdfb/25a4143da527421e9a7321e24780cef0.jpg) |
+| `hotel-el-patio-habitacion.jpg` | Habitación | [original](https://img1.wsimg.com/isteam/ip/07e0903e-39b0-4643-a9ea-25dba3a8cdfb/IMG-20230622-WA0037.jpg) |
+
+## Casa Martha Hotel Boutique (1 dic 2026)
+
+Fotos de su [Facebook oficial](https://www.facebook.com/profile.php?id=100063941387498) (Nogal 30 y 442 598 5258, iguales a Turismo); su web casamarthahotel.com ya no existe. Bajadas a tamaño completo con permiso del dueño del sitio y reducidas a 1600 px.
+
+| Archivo | Qué es | Original |
+|---|---|---|
+| `casa-martha-patio-comedor.jpg` | Patio con techo de cristal y comedor | [fbid 331755508950329](https://www.facebook.com/photo.php?fbid=331755508950329) |
+| `casa-martha-patio-sala.jpg` | Sala del patio | [fbid 337635718362308](https://www.facebook.com/photo.php?fbid=337635718362308) |
+| `casa-martha-patio.jpg` | Patio | [fbid 331755505616996](https://www.facebook.com/photo.php?fbid=331755505616996) |
+| `casa-martha-habitacion-ventanales.jpg` | Habitación con ventanales en arco | [fbid 1310921151049252](https://www.facebook.com/photo.php?fbid=1310921151049252) |
+| `casa-martha-habitacion-linternas.jpg` | Habitación con linternas | [fbid 210891577703390](https://www.facebook.com/photo.php?fbid=210891577703390) |
+| `casa-martha-habitacion-tapanco.jpg` | Habitación con tapanco | [fbid 210891574370057](https://www.facebook.com/photo.php?fbid=210891574370057) |
+| `casa-martha-estancia.jpg` | Estancia | [fbid 492097669582778](https://www.facebook.com/photo.php?fbid=492097669582778) |
+| `casa-martha-comedor.jpg` | Comedor con muro de piedra | [fbid 492097666249445](https://www.facebook.com/photo.php?fbid=492097666249445) |
+| `casa-martha-habitacion.jpg` | Habitación | [fbid 732925872182119](https://www.facebook.com/photo.php?fbid=732925872182119) |
+| `casa-martha-habitacion-2.jpg` | Habitación | [fbid 613541590787215](https://www.facebook.com/photo.php?fbid=613541590787215) |
+| `casa-martha-habitacion-doble.jpg` | Habitación doble | [fbid 601030025371705](https://www.facebook.com/photo.php?fbid=601030025371705) |
+| `casa-martha-bano-tina.jpg` | Baño con tina | [fbid 210891584370056](https://www.facebook.com/photo.php?fbid=210891584370056) |
+
+## Hotel Boutique La Herencia (1 dic 2026)
+
+Fotos de su Facebook ["Residencia La Herencia"](https://www.facebook.com/hotellaherencia). Su teléfono no es el de Turismo; se tomó como oficial porque la fuente con el yin-yang de sus fotos es la de la foto principal de su ficha de Expedia (mismo lugar). Bajadas con permiso del dueño del sitio; son de 720-960 px.
+
+| Archivo | Qué es | Original |
+|---|---|---|
+| `la-herencia-jardin.jpg` | Jardín con sombrillas y cipreses | [fbid 2444470519177306](https://www.facebook.com/photo.php?fbid=2444470519177306) |
+| `la-herencia-fuente.jpg` | Fuente de cantera | [fbid 2206134393010921](https://www.facebook.com/photo.php?fbid=2206134393010921) |
+| `la-herencia-habitaciones-jardin.jpg` | Habitaciones frente al jardín | [fbid 2206134343010926](https://www.facebook.com/photo.php?fbid=2206134343010926) |
+| `la-herencia-jardin-lavanda.jpg` | Jardín con lavanda | [fbid 2197307823893578](https://www.facebook.com/photo.php?fbid=2197307823893578) |
+| `la-herencia-patio-fuente.jpg` | Patio de la fuente | [fbid 2239583849665975](https://www.facebook.com/photo.php?fbid=2239583849665975) |
+| `la-herencia-jardin-camastros.jpg` | Jardín con camastros | [fbid 2229044757386551](https://www.facebook.com/photo.php?fbid=2229044757386551) |
+| `la-herencia-jacuzzi.jpg` | Jacuzzi al aire libre | [fbid 2372020103089015](https://www.facebook.com/photo.php?fbid=2372020103089015) |
+| `la-herencia-pasillo.jpg` | Pasillo | [fbid 2256525801305113](https://www.facebook.com/photo.php?fbid=2256525801305113) |
+| `la-herencia-habitacion.jpg` | Habitación | [fbid 2224313637859663](https://www.facebook.com/photo.php?fbid=2224313637859663) |
+
 ## Historial anterior
 
 ### Fotos reales de negocios específicos (hasta oct 2026; ya no aplica a Freixenet ni Globos)

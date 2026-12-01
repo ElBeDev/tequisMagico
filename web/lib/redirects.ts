@@ -28,6 +28,10 @@ export const PLACE_REDIRECTS: Record<string, string> = {
   'hotel-villa-campestre': 'hospedaje-villa-campestre',
   'los-sauces': 'hotel-sauces',
   'posada-mezquites': 'hotel-los-mezquites',
+  // 1 dic 2026: mismo hotel con el nombre que usa en Booking (databaseseed_hospedaje_booking_2026-12-01.sql).
+  'hotel-villa-florencia': 'gran-hotel-firenze',
+  // 1 dic 2026: reactivado con el nombre de su Facebook y de Booking (antes "Hostal Pahpaqui").
+  'hostal-pahpaqui': 'casa-pahpaqui',
   'villas-amalu': 'villas-amalur',
   // 19 nov 2026: "Querencia Media Luna" con el nombre de su página (databasefix_querencia_media_luna_2026-11-19.sql).
   'querencia-media-luna': 'taller-artesanal-querencia-media-luna',

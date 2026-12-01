@@ -110,7 +110,7 @@ Regla del dueño: **todo lo que hagamos tiene que dejar dinero**. Por eso cada f
 - **Aviso de privacidad:** sección nueva "Enlaces de reserva y afiliados" en español e inglés, con lo que guardan CJ y las plataformas, y `cj.com/dsr`. Hacía falta ya porque GetYourGuide está activo.
 - **Panel → Clics y vistas:** tabla nueva con los clics por enlace y la página de origen.
 
-**Qué ya paga:** solo **GetYourGuide** (`AFFILIATE_GETYOURGUIDE="+partner_id=MWFKQ4L&cmp={sid}"`, que va en `/etc/tequis/panel.env` al desplegar). Booking, Discover Cars, Suntransfers y Civitatis ya se miden, y empiezan a pagar en cuanto se ponga su plantilla, al aprobarse.
+**Qué ya paga** (1 dic 2026): **GetYourGuide** (`AFFILIATE_GETYOURGUIDE="+partner_id=MWFKQ4L&cmp={sid}"`), **Booking** (taxi y hospedaje, `AFFILIATE_BOOKING`, CJ AID 17293137) y **Suntransfers** (`AFFILIATE_SUNTRANSFERS`, CJ AID 17183471), todas en `/etc/tequis/panel.env`. Discover Cars y Civitatis ya se miden y empiezan a pagar en cuanto se ponga su plantilla, al aprobarse.
 
 ## Pendiente
 

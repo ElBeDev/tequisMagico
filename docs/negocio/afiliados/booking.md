@@ -88,10 +88,15 @@ Si la persona pica nuestro botón, ve el hotel en Booking, lo piensa y reserva m
 
 Si se rompe una regla, Booking puede pedir que nos cierren la cuenta, marcarnos como fraudulentos y rechazar todas las reservas.
 
+## Inventario
+
+Qué alojamientos están ligados a Booking, cuáles no y por qué, los servicios (taxi, autos, atracciones) y cómo repetir la revisión: [`booking-inventario.md`](booking-inventario.md).
+
 ## Pendiente
 
-- [ ] Que aprueben la solicitud.
+- [x] Que aprueben la solicitud: **aprobado el 1 dic 2026** (correo de bienvenida de CJ Booking.com LATAM). Comisión desde 4 % en hospedaje, 3.8 % en renta de autos, 4 % en atracciones y desde 2 USD en vuelos.
+- [x] Plantilla puesta (1 dic 2026): `AFFILIATE_BOOKING` en `/etc/tequis/panel.env` con el **"Evergreen Link for Booking.com LATAM" (AID 17293137)**, que no tiene fecha de vencimiento y admite enlace profundo. No usar los AID de banners: vencen (Black Friday, Late Escape, 2030). Probado: la ficha de Hotel La Querencia y el taxi de `/traslados` salen por CJ y llegan a la página correcta de Booking. Respaldo del archivo anterior en `/etc/tequis/panel.env.bak-2026-12-01`.
 - [x] Leer el Welcome Pack (28 nov 2026, en `booking.cj.com`; el enlace de Box de la descripción del programa está muerto).
 - [x] Confirmar sobre qué se calcula el 4 %: sobre el precio de la reserva.
 - [ ] Al aprobarse: revisar también "Anunciantes → Ofertas pendientes" en CJ, por si llega como oferta que hay que aceptar.
-- [ ] Antes de enlazar desde la app: resolver lo del referrer vacío.
+- [x] Antes de enlazar desde la app: resolver lo del referrer vacío. Resuelto: con `p=app` y afiliado, `/go/` responde con una página que redirige con JavaScript (`web-admin/app/go/[id]/[channel]/route.ts`).

@@ -454,9 +454,9 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     shortDescription: 'Two-story hotel with a courtyard full of plants and an electric car charger',
     fullDescription: 'A two-story hotel at Av. Venustiano Carranza 130, in the Adolfo López Mateos neighborhood, with rooms opening onto a courtyard and corridors full of plants, and a terrace with a cactus mural. It has an electric car charging station that is also open to the public (bring your own cable, with a NEMA 14-50 or standard plug). Book by phone or WhatsApp.',
   },
-  '215572ec-3cf7-5235-bab8-9dee7cf81267': { // Hostal Pahpaqui
+  '215572ec-3cf7-5235-bab8-9dee7cf81267': { // Casa Pahpaqui
     shortDescription: 'Hostel with a pool and garden in Barrio de San Juan, with private rooms and a bunk dorm',
-    fullDescription: 'A hostel at Paseo del Tepozán Norte 70, in Barrio de San Juan, 1.5 km from Plaza Miguel Hidalgo. It is a two-story house surrounded by a garden with trees, a stone fountain and a pool, with double and triple rooms and a dorm with bunk beds. Its packages have accepted pets at no extra charge. Its Facebook page has not posted since 2020, so confirm it is still open, along with rates and services, by WhatsApp before booking.',
+    fullDescription: 'A hostel at Paseo del Tepozán Norte 70, in Barrio de San Juan, 1.5 km from Plaza Miguel Hidalgo. It is a two-story house surrounded by a garden with trees, a stone fountain and a pool, with double and triple rooms and a dorm with bunk beds. Its packages have accepted pets at no extra charge. Its Facebook page has not posted since 2020, but it is still taking guests in 2026: confirm rates and services by WhatsApp before booking.',
   },
   '582272a9-fa5a-5e60-a55f-0101a74f9de7': { // Hotel Boutique Casa Grande
     shortDescription: 'Boutique hotel with orange walls and brick arches in the La Magdalena neighborhood',
@@ -868,9 +868,9 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     shortDescription: 'Wine-themed hotel with a wine-therapy spa and a sauna',
     fullDescription: 'A wine-themed hotel on Moctezuma street, about 250 meters from Plaza Miguel Hidalgo, with 11 rooms each named after a grape variety: single, double, superior and superior king rooms for 2 to 4 guests, with WiFi and cable TV. It has a wine-therapy spa with a sauna, a jacuzzi area that can be booked privately for evenings with a cheese board and wine, and a pool table. It puts together packages for couples and groups with wine therapy, vineyard tours, tastings and hot air balloon flights. In an August 2026 promotion, with a 10% discount, a night cost 1,485 to 1,935 pesos depending on the room and whether breakfast was included.',
   },
-  '70c6ecf0-77ee-52ee-af28-8be3d00b2fea': { // Hotel Villa Florencia
+  '70c6ecf0-77ee-52ee-af28-8be3d00b2fea': { // Gran Hotel Firenze (antes Hotel Villa Florencia)
     shortDescription: 'Hotel with arcades, a pool and wedding gardens, 500 m from the main square',
-    fullDescription: 'A hotel at Calle Nautha 6, downtown, about 500 meters from Plaza Miguel Hidalgo. Its arcaded building faces a pool surrounded by palm trees and gardens where weddings and events are held, and it has its own restaurant, Le Marché. It is listed in the municipal tourism office’s 2025 lodging directory. It has no website and its Facebook is rarely updated, so confirm rates and services by phone before booking.',
+    fullDescription: 'A hotel at Calle Nautha 6, downtown, about 500 meters from Plaza Miguel Hidalgo, also known as Hotel Villa Florencia. Its arcaded building faces a pool surrounded by palm trees and gardens where weddings and events are held, and it has its own restaurant, Le Marché. It is listed in the municipal tourism office’s 2025 lodging directory. It has no website and its Facebook is rarely updated, so confirm rates and services by phone before booking.',
   },
   'e88b6910-db50-5185-ac80-f685d7874eca': { // Hotel Boutique Regalo del Alma
     shortDescription: 'Boutique hotel with 11 rooms, a garden, a pool and a hot tub',
@@ -906,7 +906,27 @@ export const PLACES_EN: Record<string, PlaceEn> = {
   },
   '5b02edf5-2c4c-5220-80ae-9da4ad103d45': { // Hotel Villa 12
     shortDescription: 'Hotel with simple rooms and a lookout terrace, 750 m from the main square',
-    fullDescription: 'A hotel at Niños Héroes 63, about 750 meters from Plaza Miguel Hidalgo, in a multi-story building that calls itself the tallest in the area. It has simple rooms with cable TV and a terrace overlooking Tequisquiapan, where smoking is allowed. Its social media has not been updated since 2019 and its booking link no longer works, so call to confirm it is still operating before you go.',
+    fullDescription: 'A hotel at Niños Héroes 63, about 750 meters from Plaza Miguel Hidalgo, in a multi-story building that calls itself the tallest in the area. It has simple rooms with cable TV and a terrace overlooking Tequisquiapan, where smoking is allowed. Its social media has not been updated since 2019, but it is still taking guests in 2026: call to confirm rates and availability before you go.',
+  },
+  '39dcf998-df82-4172-8cd2-24766c88a971': { // Hotel Maridelfi (alta 1 dic 2026)
+    shortDescription: 'Hotel with a heated pool, a garden and a restaurant half a block from the main square',
+    fullDescription: 'A hotel at Andador Independencia 3, downtown, about 75 meters from Plaza Miguel Hidalgo. Its rooms and suites, with cable TV, WiFi and air conditioning, open onto arcaded walkways around a garden with palm trees and a heated pool with loungers and umbrellas. It has a restaurant serving breakfast, lunch and dinner, and hosts social and corporate events. Parking is a few meters from the hotel. Book on its website.',
+  },
+  '1f37a261-deb5-46a5-9bf8-f01fd53c2604': { // Gran Misiones Tequisquiapan (alta 1 dic 2026)
+    shortDescription: 'Hotel on Guillermo Prieto street, 150 m from the main square',
+    fullDescription: 'A hotel at Guillermo Prieto 17, downtown, about 150 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory and in INEGI’s business census. It has no website of its own: confirm services and rates by email before booking.',
+  },
+  'b373a972-ed32-40d0-972d-679ce2ec93f3': { // Hotel Boutique La Herencia (alta 1 dic 2026)
+    shortDescription: 'Boutique hotel with gardens, a fountain and an outdoor hot tub, south of downtown',
+    fullDescription: 'A boutique hotel at Noradino Rubio 45, on the Camino al Cerrito, about 1.9 km south of Plaza Miguel Hidalgo. Its rooms, in brick buildings, open onto gardens with lavender, cypress trees, umbrellas and a stone fountain, and there is an outdoor hot tub and loungers. According to its listing on booking platforms, it closes from December 22 to January 3. Book by WhatsApp.',
+  },
+  '935aaaa2-4130-4dc1-bee2-0488de54cbe5': { // Casa Martha Hotel Boutique (alta 1 dic 2026)
+    shortDescription: 'Stone-and-white boutique hotel with a covered courtyard and arched windows',
+    fullDescription: 'A boutique hotel at Nogal 30, in the Vista Hermosa neighborhood, about 900 meters from Plaza Miguel Hidalgo, that presents itself as a romantic hotel. Its stone and white walls, with arched windows and hanging lanterns, surround a glass-roofed courtyard with the lounge and dining room. There are high-ceilinged rooms with a loft and one with a freestanding tub in the bathroom. It hosts weddings. Pets are not allowed. Book by phone or WhatsApp.',
+  },
+  '3ab500d1-e9c5-487b-b4ae-f6644be8ccbb': { // Hotel El Patio (alta 1 dic 2026)
+    shortDescription: 'Small hotel with brick-arched walkways, two blocks from the main square',
+    fullDescription: 'A small hotel at Av. Juárez Poniente 67, downtown, about 400 meters from Plaza Miguel Hidalgo. Its rooms, with one or two double beds, hot water, WiFi and cable TV, open onto walkways with brick arches and plants. It is open 24 hours and has parking. Book by phone or WhatsApp.',
   },
 };
 

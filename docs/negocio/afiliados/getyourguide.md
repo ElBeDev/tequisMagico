@@ -44,8 +44,15 @@ Se manda desde el portal de socios (Ayuda → Contacto), con la sesión iniciada
 No se ponen la CLABE ni el número de cuenta en el mensaje: si los piden, que sea por el canal que ellos indiquen.
 
 - [x] Mensaje enviado por el dueño (29 nov 2026).
-- [ ] Respuesta de soporte de GetYourGuide sobre la CLABE.
+- [x] Respuesta de soporte (Alen, Partner Engagement, en español, recibida el 1 dic 2026): pide revisar que el **país del banco** esté como México y, si sigue fallando, mandar **captura del formulario completo con el mensaje de error**.
+- [x] Revisado el 1 dic 2026: el país ya estaba como México. Ahora el campo CLABE **sí acepta los 18 dígitos**, pero:
+  - **"Número de cuenta"** marca "Formato inválido" con la cuenta BBVA real de 10 dígitos, y al guardar sale "Rellena todos los campos obligatorios".
+  - El método se llama **"Transferencia bancaria (SEPA)"**, y SEPA es solo para euros: a México sería transferencia SWIFT.
+  - La moneda es USD y la cuenta BBVA está en pesos.
+- [ ] Probar en "Número de cuenta" la cuenta con el 0 de la CLABE (11 dígitos) o la CLABE completa (para transferencias internacionales a México la CLABE es la cuenta del beneficiario). Si no guarda, contestar a Alen con la captura (números tapados salvo los últimos 4) y las tres dudas.
 - [ ] Datos bancarios guardados.
+
+Otros correos: GetYourGuide manda un enlace a las estadísticas (`partner.getyourguide.com/.../analytics`) que vale 24 h; es aviso de rutina, no pide nada.
 
 ## Reglas
 

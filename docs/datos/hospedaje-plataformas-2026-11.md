@@ -1,5 +1,7 @@
 # Hospedaje en plataformas de reserva (nov 2026)
 
+> **Booking al día (1 dic 2026):** [`../negocio/afiliados/booking-inventario.md`](../negocio/afiliados/booking-inventario.md). Este archivo es la revisión original de noviembre.
+
 En qué plataformas está cada uno de los 58 alojamientos del panel, para el botón de reservar de la fase 1 del [plan de monetización](../negocio/plan-monetizacion-hoteles.md). El avance de la fase está en [`../negocio/fase1-monetizacion-avance.md`](../negocio/fase1-monetizacion-avance.md).
 
 **Estado:** investigado y comprobado en Booking el 28 nov 2026; los 28 que se quedaron sin plataforma se revisaron el 29 nov (sección al final). SQL de carga listo (`database/databaseseed_plataformas_2026-11.sql`, probado en local). **Falta la validación del dueño y correrlo en el VPS.**
