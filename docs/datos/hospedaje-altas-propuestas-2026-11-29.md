@@ -2,7 +2,7 @@
 
 Parte 2 de la revisión de plataformas ([`hospedaje-plataformas-2026-11.md`](hospedaje-plataformas-2026-11.md)). Son alojamientos que aparecen en Booking (y otras plataformas) con dirección en Tequisquiapan y que no están activos en el panel.
 
-**Aplicada el 1 dic 2026** (el dueño aprobó todo): 5 altas (Maridelfi, Gran Misiones, La Herencia, Casa Martha, El Patio) y 2 reactivaciones (Villa 12, Casa Pahpaqui), en `database/databaseseed_hospedaje_booking_2026-12-01.sql`. Hotel El Patio: se revisó en Booking que no es hotel de paso. Los "No recomendados" siguen sin alta. Estado al día: [`../negocio/afiliados/booking-inventario.md`](../negocio/afiliados/booking-inventario.md).
+**Aplicada el 1 dic 2026** (el dueño aprobó todo): 5 altas (Maridelfi, Gran Misiones, La Herencia, Casa Martha, El Patio; Gran Misiones se dio de baja el mismo día por no tener nada propio en línea) y 2 reactivaciones (Villa 12, Casa Pahpaqui), en `database/databaseseed_hospedaje_booking_2026-12-01.sql`. Hotel El Patio: se revisó en Booking que no es hotel de paso. Los "No recomendados" siguen sin alta. Estado al día: [`../negocio/afiliados/booking-inventario.md`](../negocio/afiliados/booking-inventario.md).
 
 ## Reglas que se aplicaron
 

@@ -6,7 +6,7 @@ Qué tenemos ligado a Booking, qué no, por qué, y cómo repetir la revisión. 
 
 ## Estado en una línea
 
-Programa **Booking.com LATAM** por CJ, aprobado y cobrando desde el 1 dic 2026 (`AFFILIATE_BOOKING`, AID 17293137). **37 de 65 alojamientos** tienen su ficha de Booking ligada (30 de antes, comprobadas, más 7 del 1 dic: ver 1b). Fuera de hospedaje, solo se usa el **taxi**.
+Programa **Booking.com LATAM** por CJ, aprobado y cobrando desde el 1 dic 2026 (`AFFILIATE_BOOKING`, AID 17293137). **37 de 64 alojamientos** tienen su ficha de Booking ligada (30 de antes, comprobadas, más 7 del 1 dic: ver 1b). Fuera de hospedaje, solo se usa el **taxi**.
 
 ## Dónde sale Booking en el sitio
 
@@ -62,7 +62,7 @@ Los 9 marcados "Solo Booking" **no ganaban nada hasta el 1 dic** (no están en E
 
 ### 1b. Ligados el 1 dic 2026 (`database/databaseseed_hospedaje_booking_2026-12-01.sql`)
 
-Decisión del dueño ("todo sí"). **Fotos reales el mismo día** (`database/databasefix_fotos_altas_booking_2026-12-01.sql`, créditos en `docs/datos/creditos-imagenes.md`): Maridelfi y El Patio de su web propia (y quedan **confirmados**: la web coincide en dirección y teléfono); Casa Martha y La Herencia de su Facebook oficial (siguen sin confirmar: sin actividad en 2026 o teléfono distinto). **Gran Misiones** se queda con la genérica: no tiene ninguna cuenta propia y en TripAdvisor solo hay una foto de Cadereyta. Firenze, Villa 12 y Pahpaqui conservan sus fotos de antes.
+Decisión del dueño ("todo sí"). **Fotos reales el mismo día** (`database/databasefix_fotos_altas_booking_2026-12-01.sql`, créditos en `docs/datos/creditos-imagenes.md`): Maridelfi y El Patio de su web propia (y quedan **confirmados**: la web coincide en dirección y teléfono); Casa Martha y La Herencia de su Facebook oficial (siguen sin confirmar: sin actividad en 2026 o teléfono distinto). **Gran Misiones** no tiene ninguna cuenta propia (y en TripAdvisor solo hay una foto de Cadereyta): se dio de baja, porque un negocio sin presencia propia no va en el sitio aunque esté en las plataformas. Firenze, Villa 12 y Pahpaqui conservan sus fotos de antes.
 
 | Ref | Alojamiento | Booking | Reseñas | Otras que pagan | Qué fue |
 |---|---|---|---|---|---|
@@ -73,7 +73,7 @@ Decisión del dueño ("todo sí"). **Fotos reales el mismo día** (`database/dat
 | H069 | Hotel Boutique La Herencia | `boutique-la-herencia` | 19 | Expedia, Hoteles.com | Alta (plataformas + Turismo). Cierra del 22 dic al 3 ene |
 | H070 | Casa Martha Hotel Boutique | `casa-martha-tequisquiapan` | 114 | — | Alta (plataformas + Turismo) |
 | H071 | Hotel El Patio | `el-patio-tequisquiapan` | 62 | Expedia, Hoteles.com | Alta (plataformas + DENUE + Turismo). Se descartó que sea hotel de paso |
-| H068 | Gran Misiones Tequisquiapan | **no está en Booking** | — | Expedia, Hoteles.com | Alta (plataformas + DENUE + Turismo). Sin teléfono confirmado: va con su correo |
+| H068 | ~~Gran Misiones Tequisquiapan~~ | **no está en Booking** | — | (Expedia, Hoteles.com) | **Dado de baja el mismo día** (`databasefix_baja_gran_misiones_2026-12-01.sql`): sin nada propio en línea; regla del dueño del 19 nov. Sigue en prospectos |
 
 ## 2. Alojamientos sin Booking (28)
 
