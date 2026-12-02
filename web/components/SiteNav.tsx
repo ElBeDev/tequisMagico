@@ -348,7 +348,7 @@ function MegaPanel({ section: s, lang, open, loadImage, onEnter }: { section: Na
           <Link href={s.feature.href} data-cursor={dict(lang).cursorView} className="group relative block aspect-[4/3.4] self-start overflow-hidden rounded-t-[999px] bg-stone text-white">
             {loadImage && (
               // eslint-disable-next-line @next/next/no-img-element
-              <img {...photoAttrs(s.feature.image, '400px')} alt="" className="absolute inset-0 size-full object-cover transition duration-700 group-hover:scale-105" />
+              <img {...photoAttrs(s.feature.image, '400px')} alt={s.feature.title} className="absolute inset-0 size-full object-cover transition duration-700 group-hover:scale-105" />
             )}
             <span className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" />
             <span className="absolute inset-x-0 bottom-0 flex flex-col items-start gap-2 p-6">

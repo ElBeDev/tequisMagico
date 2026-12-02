@@ -282,3 +282,17 @@ html.lenis, html.lenis body { height: auto; }
   0% { transform: translateY(-100%); }
   100% { transform: translateY(200%); }
 }
+
+/* Imprimir (sobre todo "Mi viaje"): sin menú, pie, mapa ni botones, y todo lo que entra animado
+   visible aunque no se haya llegado a él con el scroll (GSAP lo deja con opacidad 0 en línea). */
+@media print {
+  header, footer, .print-hidden { display: none !important; }
+  [data-reveal], [data-split], [data-reveal] *, [data-split] * {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+  main { padding-top: 0 !important; }
+  a { text-decoration: none; }
+}

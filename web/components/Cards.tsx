@@ -72,7 +72,7 @@ export function PlaceRow({ place, lang, action }: { place: PlaceSummary; lang: L
   return (
     <li className="relative">
       <Link href={href(lang, `/lugar/${place.slug}`)} data-cursor={dict(lang).cursorView} className="-mx-4 flex items-center gap-5 py-4 pl-4 pr-16 transition-colors duration-300 hover:bg-surface">
-        <Photo src={place.thumbnailUrl} alt="" label={place.subcategory} sizes="64px" className="h-20 w-16 shrink-0 rounded-t-full" />
+        <Photo src={place.thumbnailUrl} alt={place.name} label={place.subcategory} sizes="64px" className="h-20 w-16 shrink-0 rounded-t-full" />
         <span className="min-w-0 flex-1">
           <span className="block font-display text-lead leading-[1.05] tracking-[-0.01em]">{place.name}</span>
           <span className="meta mt-2 block text-muted">
@@ -94,7 +94,7 @@ export function StoryCard({ href, image, title, kicker, cursor = 'Ver' }: { href
     <Link href={href} data-cursor={cursor} className="group relative block aspect-[3/4] w-[260px] shrink-0 overflow-hidden rounded-t-[999px] bg-stone sm:w-[300px]">
       {image && (
         // eslint-disable-next-line @next/next/no-img-element
-        <img {...photoAttrs(image, '(min-width: 640px) 400px, 80vw')} alt="" loading="lazy" className="absolute inset-0 size-full object-cover transition-transform duration-700 group-hover:scale-105" />
+        <img {...photoAttrs(image, '(min-width: 640px) 400px, 80vw')} alt={title} loading="lazy" className="absolute inset-0 size-full object-cover transition-transform duration-700 group-hover:scale-105" />
       )}
       {/* Velo neutro solo bajo el texto. */}
       <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/70 to-transparent" />

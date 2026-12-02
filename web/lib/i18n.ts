@@ -25,6 +25,8 @@ const FIRST: Record<string, string> = {
   distancias: 'distances',
   moverse: 'getting-around',
   'para-negocios': 'for-businesses',
+  'quienes-somos': 'about',
+  'este-fin-de-semana': 'this-weekend',
   guias: 'guides',
   'mi-viaje': 'my-trip',
   app: 'app',

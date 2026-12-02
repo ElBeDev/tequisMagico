@@ -44,7 +44,7 @@ export default async function RutasPage({ params }: PageProps<'/[lang]/rutas'>) 
           >
             {r.stops[0]?.thumbnailUrl && (
               // eslint-disable-next-line @next/next/no-img-element
-              <img {...photoAttrs(r.stops[0].thumbnailUrl, '(min-width: 768px) 50vw, 100vw')} alt="" loading="lazy" className="absolute inset-0 size-full object-cover transition-transform duration-700 group-hover:scale-105" />
+              <img {...photoAttrs(r.stops[0].thumbnailUrl, '(min-width: 768px) 50vw, 100vw')} alt={r.title} loading="lazy" className="absolute inset-0 size-full object-cover transition-transform duration-700 group-hover:scale-105" />
             )}
             <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/70 to-transparent" />
             <div className="absolute inset-x-0 bottom-0 p-8">

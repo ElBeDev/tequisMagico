@@ -95,3 +95,17 @@ export function photoAttrsHtml(src: string, sizes: string, escape: (s: string) =
     .filter(Boolean)
     .join(' ');
 }
+
+/**
+ * URL absoluta y estable de una foto, para el sitemap de imágenes y los datos estructurados: la
+ * copia nuestra si la foto de Commons está en commons-mirror.json; si no, la miniatura de Commons
+ * de 1280 px; las demás, tal cual.
+ */
+export function canonicalImage(src: string): string {
+  const commons = src.match(COMMONS);
+  if (!commons) return src;
+  const [, dir, file] = commons;
+  const name = decode(file);
+  if (mirror[`${dir}/${name}`]) return `${MIRROR_BASE}/${dir}/${encodeURIComponent(name)}`;
+  return `https://upload.wikimedia.org/wikipedia/commons/thumb/${dir}/${file}/1280px-${file}`;
+}

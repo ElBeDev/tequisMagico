@@ -120,3 +120,13 @@ export function openingHoursSpec(schedule: Record<string, string> | null): strin
   }
   return out.length ? out : null;
 }
+
+/** ¿Abre ese día? (`dayKey` de DAYS: 'sabado', 'domingo'…). `null` si no hay horario o no se entiende. */
+export function opensOn(schedule: Record<string, string> | null, dayKey: (typeof DAYS)[number]['key']): boolean | null {
+  if (!schedule) return null;
+  const day = DAYS.find((d) => d.key === dayKey)!;
+  const raw = day.aliases.map((a) => schedule[a]).find((v) => v != null);
+  if (raw == null) return null;
+  const ranges = parseHours(raw);
+  return ranges === null ? null : ranges.length > 0;
+}

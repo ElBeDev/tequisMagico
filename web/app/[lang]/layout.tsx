@@ -40,6 +40,9 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     appleWebApp: { title: "Tequis Mágico" },
     openGraph: { siteName: SITE_NAME, locale: lang === "en" ? "en_US" : "es_MX", alternateLocale: lang === "en" ? "es_MX" : "en_US", type: "website" },
     twitter: { card: "summary_large_image" },
+    // Deja que Google muestre las fotos grandes (Discover, resultados con foto) y el texto completo.
+    // Una página con su propio `robots` (noindex) reemplaza esto entero.
+    robots: { "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   };
 }
 
@@ -61,6 +64,7 @@ const FOOTER_LINKS = (lang: Lang) => {
         { href: "/lugares/gastronomia", label: L("Comer y beber", "Food & drink") },
         { href: "/lugares/hospedaje", label: L("Dónde dormir", "Where to stay") },
         { href: "/eventos", label: L("Eventos", "Events") },
+        { href: "/este-fin-de-semana", label: L("Este fin de semana", "This weekend") },
         { href: "/rutas", label: L("Rutas temáticas", "Themed routes") },
         { href: "/mapa", label: L("Mapa", "Map") },
       ],
@@ -74,6 +78,7 @@ const FOOTER_LINKS = (lang: Lang) => {
         { href: "/mi-viaje", label: L("Mi viaje", "My trip") },
         { href: "/app", label: L("La app", "The app") },
         { href: "/para-negocios", label: L("Para negocios", "For businesses") },
+        { href: "/quienes-somos", label: L("Quiénes somos", "About us") },
         { href: "/creditos", label: L("Créditos de fotos", "Photo credits") },
       ],
     },
@@ -106,6 +111,16 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     <html lang={LOCALE[lang]} className={`${outfit.variable} ${gilda.variable} h-full antialiased`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: MOTION_SCRIPT }} />
+        {/* Analítica propia sin cookies (Umami en nuestro VPS, docs/web/analitica.md). data-domains: solo
+            cuenta en tequismagico.com (no en local). Respeta "No rastrear". Los botones con
+            data-umami-event se cuentan como eventos. */}
+        <script
+          defer
+          src="https://panel.tequismagico.com/stats/script.js"
+          data-website-id="f6fe8b85-d7a2-4a0d-9df7-540468c836bf"
+          data-domains="tequismagico.com"
+          data-do-not-track="true"
+        />
       </head>
       <body className="flex min-h-full flex-col font-sans">
         <SmoothScroll />

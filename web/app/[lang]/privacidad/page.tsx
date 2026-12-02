@@ -20,7 +20,7 @@ export default async function PrivacidadPage({ params }: PageProps<'/[lang]/priv
     return (
       <LegalPage
         title="Privacy notice"
-        subtitle="Under Mexico’s Federal Law on the Protection of Personal Data Held by Private Parties (LFPDPPP). Last updated: November 2026. This is a translation; the Spanish version prevails."
+        subtitle="Under Mexico’s Federal Law on the Protection of Personal Data Held by Private Parties (LFPDPPP). Last updated: December 2026. This is a translation; the Spanish version prevails."
       >
         <LegalSection title="Who is responsible">
           <p>Tequisquiapan Mágico is responsible for the personal data collected through this site and its app.</p>
@@ -30,6 +30,8 @@ export default async function PrivacidadPage({ params }: PageProps<'/[lang]/priv
           <p>The iPhone app doesn’t ask for an account either. If you use “Near me”, your location is used only on your phone to sort places by distance: it never reaches us and isn’t stored. What you save in “My trip” and your recent searches also stay on your phone.</p>
           <p>If you write to us, or if a business signs up with us, we receive the data you share: name, email and phone number.</p>
           <p>Our server logs technical data about each visit, such as IP address and browser, to run and protect the site.</p>
+          <p>To know how many people visit the site and which pages they use, we run Umami, an open-source statistics tool installed on our own server. It doesn’t use cookies and doesn’t store your IP address: it uses it, together with your browser’s data, only to compute an anonymous identifier that changes over time and your approximate country and city. It records the pages you visit, the site you came from, your type of device and browser, and buttons such as “Share” or “Add to calendar”. That data stays on our server and isn’t shared with anyone. If your browser sends the “Do Not Track” signal, nothing is recorded.</p>
+          <p>If you use “Near you” on the map page, your location is used only in your browser to sort places by distance: it doesn’t reach us and isn’t stored.</p>
         </LegalSection>
         <LegalSection title="What we use your data for">
           <p>To run and improve the site and the app, reply to your messages and manage the information businesses publish.</p>
@@ -58,7 +60,7 @@ export default async function PrivacidadPage({ params }: PageProps<'/[lang]/priv
   return (
     <LegalPage
       title="Aviso de privacidad"
-      subtitle="Conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP). Última actualización: noviembre de 2026."
+      subtitle="Conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP). Última actualización: diciembre de 2026."
     >
       <LegalSection title="Responsable">
         <p>Tequisquiapan Mágico es responsable del tratamiento de los datos personales que se recaben a través de este sitio y de su app.</p>
@@ -68,6 +70,8 @@ export default async function PrivacidadPage({ params }: PageProps<'/[lang]/priv
         <p>La app para iPhone tampoco pide cuenta. Si usas “Cerca de mí”, tu ubicación se usa solo dentro del teléfono para ordenar los lugares por distancia: no nos llega ni se guarda. Lo que guardas en “Mi viaje” y tus búsquedas recientes también se quedan solo en tu teléfono.</p>
         <p>Si nos escribes, o si un negocio se registra con nosotros, recibimos los datos que nos compartas: nombre, correo y teléfono.</p>
         <p>Nuestro servidor registra datos técnicos de cada visita, como la dirección IP y el navegador, para operar y proteger el sitio.</p>
+        <p>Para saber cuánta gente visita el sitio y qué páginas usa, tenemos Umami, una herramienta de estadísticas de código abierto instalada en nuestro propio servidor. No usa cookies y no guarda tu dirección IP: la usa, junto con datos de tu navegador, solo para calcular un identificador anónimo que cambia con el tiempo y tu país y ciudad aproximados. Registra las páginas que visitas, el sitio del que llegaste, el tipo de dispositivo y navegador, y botones como “Compartir” o “Agregar a mi calendario”. Esos datos se quedan en nuestro servidor y no se comparten con nadie. Si tu navegador manda la señal “No rastrear” (Do Not Track), no se registra nada.</p>
+        <p>Si usas “Cerca de ti” en la página del mapa, tu ubicación se usa solo en tu navegador para ordenar los lugares por distancia: no nos llega ni se guarda.</p>
       </LegalSection>
       <LegalSection title="Para qué usamos tus datos">
         <p>Para operar y mejorar el sitio y la app, responder tus mensajes y gestionar la información que publican los negocios.</p>

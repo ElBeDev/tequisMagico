@@ -284,3 +284,24 @@ El dueño pidió hacer todo lo que no depende de él. Lo suyo: 6.1 (Bing), 6.7 (
 | P6 | Compilar, desplegar, avisar a IndexNow, calentar la caché de imágenes AVIF y volver a medir con PageSpeed | **Hecho el 26 nov.** Compilado y desplegado; IndexNow respondió 200 con las 424 URLs (al segundo intento). Se generaron en AVIF 489 fotos principales (8 min). PageSpeed celular, mediana de 3, antes → después: Plaza Miguel Hidalgo 81 → 95 (LCP 4.5 → 2.9 s, 853 → 690 kB), Chiltepín 83 → 98 (4.3 → 2.4 s), Balneario La Vega 100 → 99, `/lugares/hospedaje` 92 → 97 (1,359 → 1,039 kB), `/con-alberca` 97 → 97 (1,225 → 882 kB), portada 94 → 98 (941 → 769 kB) |
 | P7 | Bitácora, estados de esta tabla y notas en `CLAUDE.md` | **Hecho el 26 nov.** Bitácora (entrada y cuatro pendientes nuevos), esta tabla y dos notas en `CLAUDE.md` (IndexNow y AVIF) |
 
+
+## 7. Revisión del 2 de diciembre de 2026: "está bajando"
+
+Parecía que bajaba porque se veían los últimos días contra el fin de semana. Datos del API por día (`dataState: all`):
+
+| Día | Apariciones | Clics | Mismo día de la semana anterior |
+|---|---|---|---|
+| sáb 28 nov | 942 | 15 | 706 (sáb 21) |
+| dom 29 nov | 983 | 19 | 711 (dom 22) |
+| lun 30 nov | 854 | 8 | 588 (lun 23) |
+| mar 1 dic | 834 | 7 | 625 (mar 24) |
+| mié 2 dic | 60 | 2 | día en curso, incompleto |
+
+- **Ciclo semanal:** cada sábado y domingo sube y entre semana baja (14–15 nov, 21–22 nov y 28–29 nov). Lo que más cae el lunes son búsquedas de gente que ya está en el pueblo: restaurantes (Pizzas Don Rigo, de 63 a 5; Chiltepín, de 50 a 14), el templo y la Villa Navideña (de 300 a 200, entre semana abre menos gente).
+- **La posición no cambió** en las páginas que más bajan (Villa Navideña 4.5 → 4.7, Chiltepín 6.3 → 6.3): es menos gente buscando, no que Google nos haya bajado.
+- **Contra la semana anterior, sube:** el lunes 30 tuvo 45 % más apariciones que el lunes 23, y la semana del 24 al 30 nov tuvo 5,562 apariciones y 76 clics, contra 3,957 y 42 la semana anterior.
+- **El último día siempre sale incompleto:** Search Console tarda uno o dos días en completar los datos. Para comparar, se usa la misma semana o el mismo día de la semana, nunca "ayer contra el fin de semana".
+- **Páginas nuevas** (`/tours`, `/traslados`, `/distancias`, `/moverse`) ya aparecen: el grupo "otras páginas" pasó de unas 40 apariciones al día a 99 y 134 el 30 nov y el 1 dic.
+- Para sacar la serie diaria sin el reporte completo se consultó `searchAnalytics/query` con `dimensions: ['date']` (y `['date', 'page']` por tipo de página). Vale la pena agregarlo a `deploy/gsc-report.mjs` si se vuelve a pedir.
+
+- **Siguiente plan:** [`plan-crecimiento-2026-12.md`](plan-crecimiento-2026-12.md) (Bing corregido el 2 dic, propuestas de alcance y de regreso).

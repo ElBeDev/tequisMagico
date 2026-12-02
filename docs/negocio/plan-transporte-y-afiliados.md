@@ -56,7 +56,7 @@ Escrito el 29 nov 2026. Actualizado el mismo día al desplegar la primera y la s
 | Discover Cars (por CJ) | Renta de autos en el AIQ, el AICM y el AIFA | ⏳ Solicitud pendiente | Seguir por CJ (paga en pesos). El directo paga más, pero en USD y desde 200 (ver 3.2) |
 | Suntransfers (por CJ) | Traslado desde el aeropuerto de la CDMX | ⏳ Solicitud pendiente | Hoy la ruta a Tequis solo se cotiza a mano: no es el botón principal |
 | GetYourGuide (directo) | Tours de Tequis, Querétaro y la CDMX | ✅ Activo, ID **MWFKQ4L**, 8 %, **ya paga en la web** | Mensaje a soporte por la CLABE enviado (29 nov): esperar respuesta |
-| Civitatis (directo) | **Vuelo en globo**, los tours que salen de Tequis y paseos desde Querétaro | ⏳ Esperando respuesta | 24 enlaces ya puestos y medidos; al aprobarse, plantilla `AFFILIATE_CIVITATIS` |
+| Civitatis (directo) | **Vuelo en globo**, los tours que salen de Tequis y paseos desde Querétaro | ✅ Aceptado (2 dic 2026) | Plantilla `AFFILIATE_CIVITATIS` puesta el 2 dic: los 24 enlaces ya pagan ([civitatis.md](afiliados/civitatis.md)) |
 
 ---
 
@@ -124,7 +124,7 @@ Lo que ya sabemos sale de [`afiliados/investigacion-2026-11/transporte.md`](afil
 
 ### 3.4 Tours y paseos (también son transporte para quien no tiene auto)
 
-- **Civitatis:** globo y 5 tours de Tequis, más Bernal y Querétaro. ⏳ Esperando respuesta.
+- **Civitatis:** globo y 5 tours de Tequis, más Bernal y Querétaro. ✅ Aceptado y cobrando (2 dic 2026).
 - **GetYourGuide:** ✅ activo. Hay que localizar los productos concretos para cada página:
   - tours a Bernal desde Tequis;
   - viñedos;
@@ -185,7 +185,7 @@ Hecho: los pasos 1, 3, 4 y 5 del orden anterior (subir lo hecho, investigación,
 1. ✅ El dueño ya le escribió a soporte de GetYourGuide por la CLABE (29 nov). Falta su respuesta y guardar el banco.
 2. **El dueño, en CJ:** buscar el anunciante **5247616** (Busbud) y solicitarlo si está abierto; solicitar **Vrbo** y **World Nomads** (y Heymondo).
 3. **Al aprobarse Booking:** plantilla `AFFILIATE_BOOKING` y enlaces profundos del taxi (AICM → Tequis y AIQ → Tequis) en `affiliate_links`, en lugar de `booking-taxi` (la portada de taxis).
-4. **Al aprobarse Civitatis:** plantilla `AFFILIATE_CIVITATIS` en `/etc/tequis/panel.env` y reiniciar el panel. Los 24 enlaces ya están.
+4. ✅ **Civitatis** (2 dic 2026): plantilla `AFFILIATE_CIVITATIS` puesta y panel reiniciado.
 5. **Medir:** `node deploy/gsc-report.mjs` a fines de diciembre de 2026 (cuatro semanas) para `/tours`, `/distancias`, `/moverse`, `/traslados/queretaro`; y la página "Clics y vistas" del panel para ver qué botones se usan.
 6. **Tratos directos** (3.7) cuando haya un mes de clics: MD Turismo (Tram 43, ya vende en línea), Wayak (AIFA), ETN (código de descuento). Los prospectos de transporte están en [`prospectos-presencia-digital.md`](prospectos-presencia-digital.md).
 7. **Opcional:** abrir Impact para Airalo y poner eSIM y seguro en `/en/transfers` y la guía práctica en inglés.

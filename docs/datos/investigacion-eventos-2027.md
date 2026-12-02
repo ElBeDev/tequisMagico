@@ -7,6 +7,99 @@ Consultado el 9 de noviembre de 2026, sobre los 17 eventos del API (`GET /api/ev
 
 El Sol de San Juan del Río y Diario de Querétaro (`oem.com.mx`) me devolvieron 403, así que de ellos solo vi titulares. La prensa local que sí abrió es AlertaQro, Amanecer Querétaro, Al Minuto Noticias y Crónica Regional, que publican los comunicados del municipio casi textuales.
 
+**Revisado el 2 de diciembre de 2026** para el periodo del 6 de enero al 31 de agosto de 2027: ver la sección siguiente. Lo que va después de ella es la investigación del 9 de noviembre; sigue valiendo salvo donde la revisión dice otra cosa.
+
+---
+
+## Revisión del 2 de diciembre de 2026: enero a agosto de 2027
+
+**Por qué:** en el API (`GET /api/events`) hoy solo hay 8 eventos activos, todos de 2026; el último que llega a 2027 es la Villa Navideña, que termina el 6 de enero. Desde el 7 de enero el calendario se queda vacío. Los eventos 9 a 17 de la tabla de abajo (Cestería, Vino Joven, Globo, Enamórate, Artesano, Espíritus, Semana Santa, Noches de Leyendas, Posadas) y la Fundación ya no salen en el API: se desactivaron.
+
+**Resultado en una frase:** a hoy, **nadie ha anunciado ninguna fecha de 2027** en Tequisquiapan, ni el municipio, ni la Secretaría de Turismo del estado, ni los organizadores privados. Lo único seguro son las fechas fijas (litúrgicas o de calendario) de fiestas que el pueblo sí celebra en público.
+
+### Qué revisé el 2 dic 2026
+- Las últimas 40 notas con "Tequisquiapan" de AlertaQro, Amanecer Querétaro y Al Minuto Noticias (por su API de WordPress), hasta el 1 dic 2026. Ninguna da una fecha de 2027. Las del Encuentro Nacional de Pueblos Mágicos (Tampico, 26 al 29 nov 2026), donde el municipio promovió su oferta, tampoco ([AlertaQro, 1 dic 2026](https://www.alertaqronoticias.com/2026/12/01/tequisquiapan-fortalece-promocion-turistica-en-encuentro-nacional-de-pueblos-magicos/); [Amanecer, 1 dic 2026](https://amanecerqro.com/tequisquiapan-encuentro-nacional-pueblos-magicos-2026-2/)).
+- La agenda de la Secretaría de Turismo del estado (`queretaro.travel`, tipo `eventos`): lo más nuevo es del 30 nov 2026 y nada es de 2027.
+- La página [Fiestas y Eventos](https://tequis.travel/fiestas_y_eventos_tequisquiapan/) de tequis.travel: sin cambios, da meses y no días. El [PDF de fiestas patronales](https://tequis.travel/wp-content/uploads/2025/10/Principales-fiestas-patronales-comunitarias.pdf) tampoco cambió.
+- El Facebook del Municipio ([facebook.com/tequismpio](https://www.facebook.com/tequismpio)), buscando "2027", "Reyes Magos", "Semana Santa" y "Santa Cruz" dentro de la página: ningún evento de 2027.
+- Los sitios de las vinícolas (Freixenet, De Cote, CR Vinos MX, Donato, Cava 57, Viñedos Azteca, La Redonda) y el Instagram de la Fiesta de los Papalotes: todo sigue en 2026.
+- Búsquedas web de cada candidato. ZonaTurística sí pone "2027" en el Queso y Vino (mediados de mayo a principios de junio), los Papalotes (mediados de febrero) y la Feria del Toro (mediados de marzo), pero es texto de plantilla sin fuente: **no cuenta**.
+
+### Tabla: enero a agosto de 2027
+
+Confianza: **alta** = fecha fija y hay fuente de que el pueblo la celebra en público; **media** = se repite cada año en la misma época, pero el día no está anunciado; **baja** = no hay evidencia suficiente para darlo de alta.
+
+| Evento | Fecha 2027 | Lugar | ¿Gratis? | Fuente de la fecha | Foto oficial | Confianza |
+|---|---|---|---|---|---|---|
+| Villa Navideña (ya en el sitio) | **Hasta el mié 6 ene 2027** (anunciada: 13 dic 2026 al 6 ene 2027) | Centro (en 2025: plazas Miguel Hidalgo y Santa Cecilia, Parque La Pila) | Sí | [AlertaQro, 9 nov 2026](https://www.alertaqronoticias.com/2026/11/09/volvera-la-villa-navidena-a-tequisquiapan-en-diciembre/) | Ya tiene 5 (Facebook del Municipio, 31 dic 2025) | **Confirmada** |
+| Día de Reyes | 6 ene (fecha fija), pero **no encontré un festejo público en la plaza** (ni rosca, ni cabalgata) | — | — | Ver nota 1 | — | Baja: no dar de alta |
+| Fiestas patronales de El Sauz y La Fuente (Virgen de Guadalupe) | 10 al 12 ene (El Sauz) y 10 al 14 ene (La Fuente) | Comunidades, fuera del centro | Sí | [PDF municipal](https://tequis.travel/wp-content/uploads/2025/10/Principales-fiestas-patronales-comunitarias.pdf) | No busqué | Alta la fecha; interés turístico bajo |
+| Candelaria | 2 feb (martes). **Sin evidencia de fiesta pública en Tequis** | — | — | Ver nota 2 | — | Baja: no dar de alta |
+| Carnaval | Martes de Carnaval: 9 feb 2027. **No hay carnaval en Tequis** | — | — | Ver nota 3 | — | Baja: no dar de alta |
+| Enamórate en Tequisquiapan | **Sin anunciar.** Febrero, alrededor del dom 14 feb. En 2026 fue del 12 al 22 feb; se anunció el 4 feb | Plaza Miguel Hidalgo (+ Parque La Pila en 2026) | Sí | 2026: [AlertaQro, 4 feb 2026](https://www.alertaqronoticias.com/2026/02/04/enamorate-en-tequisquiapan-este-mes-de-febrero-con-musica-y-cultura/) | Ya tiene 3 (Facebook del Municipio, 12 feb 2026) | Media |
+| Fiesta de los Papalotes ("Fiesta en el Cielo") | **Sin anunciar.** Dos fines de semana entre mediados de febrero y principios de marzo. En 2026: 21, 22 y 28 feb y 1 mar; se anunció el 16 feb | Cava Bocanegra, Carr. Estatal 200 km 50, Fuentezuelas | **No** ($180 en 2026; menores de 1.20 m gratis) [FRÁGIL] | 2026: [Instagram del organizador](https://www.instagram.com/fiestaenelcielotequis/); [Al Minuto, 16 feb 2026](https://www.alminutonoticias.com.mx/tequisquiapan/alistan-nueva-edicion-del-festival-del-papalote-en-tequisquiapan/2026/02/16/) | Instagram oficial [@fiestaenelcielotequis](https://www.instagram.com/fiestaenelcielotequis/); candidata: [post del 7 mar 2026](https://www.instagram.com/fiestaenelcielotequis/p/DVl_ctokXsk/) (revisar a mano que sea foto del evento y no cartel) | Media |
+| Festival del Artesano "El Arte de Nuestras Raíces" | **Sin anunciar.** Marzo. En 2026: 13 al 22 mar; se anunció el 12 mar. Semana Santa (21 al 28 mar 2027) puede moverlo | Plaza Miguel Hidalgo | Sí | 2026: [AlertaQro, 12 mar 2026](https://www.alertaqronoticias.com/2026/03/12/tequisquiapan-celebra-el-talento-y-las-tradiciones-con-el-festival-del-artesano/) | No encontré foto oficial del evento; la de tequis.travel ([media 9989](https://tequis.travel/wp-content/uploads/2026/03/GOBTX_FESTIVAL_ARTESANOS_PRINCIPAL_WEB-1.jpg)) es un banner, no sirve | Media |
+| Fiestas patronales de Los Cerritos (San José) y San José la Laja | 17 al 20 mar y 18 al 20 mar | Comunidades | Sí | [PDF municipal](https://tequis.travel/wp-content/uploads/2025/10/Principales-fiestas-patronales-comunitarias.pdf) | No busqué | Alta la fecha; interés turístico bajo |
+| Espíritus de Primavera (equinoccio) | **Sin anunciar.** Fin de semana del equinoccio: sáb 20 y dom 21 mar 2027, pero el 21 es Domingo de Ramos [CONFLICTO]. En 2026 fue el 21 y 22 mar; se anunció el 18 mar | Plaza Miguel Hidalgo, Jardín del Arte, Plaza Santa Cecilia | Sí | 2026: [AlertaQro, 18 mar 2026](https://www.alertaqronoticias.com/2026/03/18/tequisquiapan-celebrara-el-equinoccio-con-el-festival-espiritus-de-primavera/) | No encontré | Media-baja |
+| **Semana Santa** | **Dom 21 al dom 28 mar 2027** (Miércoles Santo 24, Viernes Santo 26, Sábado de Gloria 27). Programa local sin anunciar | Centro y barrios (ver nota 4) | Sí | Calendario litúrgico ([N+](https://www.nmas.com.mx/cultura/cuando-cae-semana-santa-2027-mexico-fechas-inicio-fin-vacaciones/)); programa típico en [tequis.travel](https://tequis.travel/fiestas_y_eventos_tequisquiapan/) | No encontré foto oficial; seguir con la de Commons de la parroquia | **Alta** la fecha; el programa, media |
+| **Fiesta de la Santa Cruz** (ya en el sitio, con fecha 2026) | **Sáb 1 al mié 5 may 2027**; día principal **lun 3 may**, con la Danza de Moros y Cristianos | Barrio de San Juan | Sí | [PDF municipal](https://tequis.travel/wp-content/uploads/2025/10/Principales-fiestas-patronales-comunitarias.pdf); [tequis.travel](https://tequis.travel/fiestas_y_eventos_tequisquiapan/); celebración pública: el Municipio la publicó el 5 may 2025 ("Celebramos la fiesta tradicional en honor a la Santa Cruz, en el Barrio de San Juan") | Ya tiene 2 (Facebook del Municipio, 5 may 2025) | **Alta** |
+| **Festival Internacional del Arte, Queso y Vino** (51.ª edición; ya en el sitio con fecha 2026) | **Sin anunciar.** Mayo, quizá hasta principios de junio; empieza en jueves (2025: 22 may al 8 jun; 2026: 7 al 24 may). Jueves de mayo de 2027: 6, 13, 20 y 27 | Parque La Pila, Plaza Miguel Hidalgo, Jardín del Arte | Sí (catas con registro) | 2026: [SECTUR, 14 abr 2026](https://www.gob.mx/sectur/articulos/tequisquiapan-celebra-50-anos-del-festival-internacional-del-arte-queso-y-vino-2026) | Ya tiene 6 (Facebook del Municipio, 2025 y 2026) | Media (la época); el día, sin anunciar |
+| Fiesta de San Isidro Labrador | 10 al 17 may | El Tejocote | Sí | [PDF municipal](https://tequis.travel/wp-content/uploads/2025/10/Principales-fiestas-patronales-comunitarias.pdf) | No busqué | Alta la fecha; interés turístico bajo |
+| Sagrado Corazón de Jesús | 26 y 27 jun | El Cerrito | Sí | [PDF municipal](https://tequis.travel/wp-content/uploads/2025/10/Principales-fiestas-patronales-comunitarias.pdf) | No busqué | Alta la fecha; interés turístico bajo |
+| Vendimias | **Ninguna anunciada.** Julio a septiembre; casi todas fuera del municipio (ver nota 5) | Cada viñedo | **No** | 2026: ver ficha D | Del sitio o Instagram de cada vinícola; las de tequis.travel son carteles | Media (la temporada) |
+| **Fiestas de Santa María Magdalena y aniversario de la Fundación** | **[PROBABLE] lun 19 al lun 26 jul 2027**; sesión de Cabildo por el aniversario el **sáb 24 jul** | Barrio de La Magdalena | Sí | 2026: [Amanecer, 3 may 2026](https://amanecerqro.com/fiestas-de-santa-maria-magdalena-en-tequisquiapan-anuncian-programa/) (programa anunciado 2.5 meses antes) y [22 jul 2026](https://amanecerqro.com/fiesta-patronal-santa-maria-magdalena-tequisquiapan-475-aniversario/) | No encontré foto oficial del evento; hay fotos de Commons del templo (ver `creditos-imagenes.md`, Ruta Histórica) | Alta el 22 y el 24 de julio; media los días de la feria |
+| Santiago Apóstol | 24 al 26 jul | Delegación Cabecera Poniente | Sí | [PDF municipal](https://tequis.travel/wp-content/uploads/2025/10/Principales-fiestas-patronales-comunitarias.pdf) | No busqué | Alta la fecha; interés turístico bajo |
+| Expo Cactus y otras Suculentas del Semidesierto | **Sin anunciar.** Finales de julio o principios de agosto (2026: 31 jul al 2 ago) | Parque La Pila | Sí | 2026: [Al Minuto, 29 jul 2026](https://www.alminutonoticias.com.mx/tequisquiapan/tequisquiapan-florece-con-la-quinta-edicion-de-la-expo-cactus-y-otras-suculentas-2026/2026/07/29/) | No busqué | Media |
+| **La Fiesta del Pueblo** (ya en el sitio con fecha 2026) | **Sin anunciar.** 4 o 5 días alrededor del dom 15 ago (2025: 14 al 17; 2026: 12 al 16). Se anuncia a principios de agosto | Centro, Teatro del Pueblo | Sí | 2026: [AlertaQro, 4 ago 2026](https://www.alertaqronoticias.com/2026/08/04/presentan-las-fiestas-del-pueblo-tequisquiapan-2026/) | Ya tiene 4 (Facebook del Municipio, 16 ago 2025) | Media |
+| **Fiesta de Santa María de la Asunción** (ya en el sitio con fecha 2026) | **Dom 15 ago 2027** | Parroquia, centro | Sí | [PDF municipal](https://tequis.travel/wp-content/uploads/2025/10/Principales-fiestas-patronales-comunitarias.pdf); [tequis.travel](https://tequis.travel/fiestas_y_eventos_tequisquiapan/) | Ya tiene 1 (tequis.travel, media 2220) | **Alta** |
+| San Ramón | 29 al 31 ago | Colonia Ramas Blancas | Sí | [PDF municipal](https://tequis.travel/wp-content/uploads/2025/10/Principales-fiestas-patronales-comunitarias.pdf) | No busqué | Alta la fecha; interés turístico bajo |
+
+### Qué dar de alta ya
+
+Con fecha que se puede publicar sin prometer de más:
+1. **Semana Santa 2027**, del 21 al 28 de marzo, con el programa de tequis.travel ("suele haber…") y sin horarios.
+2. **Fiesta de la Santa Cruz 2027**: mover la de 2026 al 3 de mayo de 2027 (o del 1 al 5 de mayo, con el 3 como día principal).
+3. **Fiesta de Santa María de la Asunción 2027**: mover al domingo 15 de agosto de 2027.
+4. **Fiestas de La Magdalena y aniversario de la Fundación**: 24 de julio de 2027 como día fijo (el aniversario), con texto "las fiestas del barrio suelen ir de alrededor del 19 al 26 de julio".
+
+Con "fecha por confirmar" (si el sitio permite marcarlo así; si no, mejor esperar): Enamórate (febrero), Papalotes (febrero–marzo), Festival del Artesano y Espíritus de Primavera (marzo), Festival del Arte, Queso y Vino (mayo), Expo Cactus (julio–agosto), Fiesta del Pueblo (agosto). Poner un día inventado en el API es peor que no ponerlo: la web y la app lo mostrarían como fecha real.
+
+### Cuándo volver a revisar (según cuándo se anunció cada uno en 2026)
+
+| Evento | Se anunció en 2026 | Revisar en 2027 |
+|---|---|---|
+| Enamórate | 4 feb (8 días antes) | última semana de enero |
+| Papalotes | 16 feb (5 días antes) | principios de febrero, en su Instagram |
+| Festival del Artesano | 12 mar (1 día antes) | principios de marzo |
+| Espíritus de Primavera | 18 mar (3 días antes) | mediados de marzo |
+| Programa de Semana Santa | no hubo programa municipal en prensa; solo el operativo, el 1 abr | mediados de marzo, en el Facebook de la parroquia y del Municipio |
+| Festival del Arte, Queso y Vino | 14 abr (SECTUR), 3 semanas antes. En 2020 las fechas salieron el 5 ene ([Tiempo Libre Qro](https://tiempolibreqro.com/ya-tenemos-fechas-para-la-feria-del-queso-y-el-vino-2020/)) | enero, y luego cada mes hasta abril |
+| Fiestas de La Magdalena | 3 may (2.5 meses antes) | principios de mayo |
+| Expo Cactus | 29 jul (2 días antes) | finales de julio |
+| Fiesta del Pueblo | 4 ago (8 días antes) | principios de agosto |
+| Vendimias | de mayo a julio, en el sitio de cada vinícola | mayo |
+
+Las fuentes rápidas son las de siempre: la API de WordPress de AlertaQro, Amanecer y Al Minuto (`/wp-json/wp/v2/posts?search=tequisquiapan`), y `queretaro.travel/wp-json/wp/v2/eventos?search=tequisquiapan`.
+
+**Ojo con 2027:** la administración municipal es 2024-2027 (así lo dice su propio Facebook) y en 2027 hay elecciones locales en Querétaro; el alcalde ya busca la reelección ([Amanecer, 18 oct 2026](https://amanecerqro.com/hector-magana-registro-morena-tequisquiapan-2027/)). No encontré nada que diga que algún festival cambiará, pero es posible que durante las campañas de primavera el municipio publique menos o anuncie más tarde [PROBABLE].
+
+### Notas
+
+1. **Día de Reyes.** Lo que hace el municipio es el "Festival de Magia en tu Comunidad", que recorre las comunidades entregando juguetes, y no un evento en la plaza: en 2025 fue del 2 al 5 de enero en El Sauz, Fuentezuelas y La Fuente (Facebook del Municipio, posts del 3 y 5 ene 2025), y en 2026 del 7 de enero en adelante, comunidad por comunidad ([Al Minuto, 9 ene 2026](https://www.alminutonoticias.com.mx/tequisquiapan/lleva-tequisquiapan-festival-de-magia-en-tu-comunidad-a-todas-sus-localidades/2026/01/09/)). En 2026 también hubo globos con las cartas a los Reyes el 5 y 6 de enero en La Pila (ver `investigacion-agenda-2026-11.md`). No encontré ninguna rosca gigante en la plaza en ningún año. Para el visitante, el 6 de enero ya lo cubre la Villa Navideña, que cierra ese día.
+2. **Candelaria.** No sale en tequis.travel ni en el PDF de fiestas patronales, y ninguna nota de prensa local la menciona. Un buscador dio el *Anuario de fiestas* del gobierno del estado (`queretaro.gob.mx/documents/487042/1076423/AnuarioFiestas.pdf`) con una "Virgen de la Candelaria" en "Tequisquiapan cabecera", pero el archivo no abrió (el servidor no respondió) y el resumen no deja claro que la fecha sea de Tequis [SIN CONFIRMAR]. Sin una fuente que muestre una fiesta pública, no se da de alta.
+3. **Carnaval.** Ninguna evidencia, ni en 2025 ni en 2026. Lo que hay en esas semanas es Enamórate (municipal) y los Papalotes (privado).
+4. **Semana Santa en Tequis.** tequis.travel describe el programa: el miércoles, la captura de Jesús; el Vía Crucis en la plaza principal; el Sábado de Gloria, quema de judas y diablos y bendición del fuego y el agua; el domingo, fiesta de Resurrección. En 2026 el municipio no publicó un programa: solo el operativo de seguridad ([AlertaQro, 1 abr 2026](https://www.alertaqronoticias.com/2026/04/01/inicia-operativo-semana-santa-en-tequisquiapan/)) y el balance de 85 % de ocupación hotelera ([AlertaQro, 8 abr 2026](https://www.alertaqronoticias.com/2026/04/08/tequisquiapan-llega-al-85-de-ocupacion-hotelera-en-semana-santa/)). En Facebook, el Viernes Santo 2026 (3 abr) hubo viacrucis en el barrio de Los Tepetates (página de noticias "Despierta Tequis") y en la colonia Adolfo López Mateos (Bomberos Voluntarios Tequisquiapan, que dieron cobertura). Son páginas de terceros: sirven como evidencia de que hay viacrucis públicos, no como fuente de fotos.
+5. **Vendimias.** Freixenet, Viñedos Azteca, De Cote y La Redonda están en **Ezequiel Montes**, no en Tequis. Las de Tequis son Los Rosales (El Sauz) y CR Vinos MX (camino Tejocote–San José La Laja); Viña Magal hizo la suya dentro de las Fiestas Patrias (septiembre). Ninguna vinícola tiene fecha de 2027: los sitios de Freixenet ("Fiesta de la Vendimia 2026") y CR Vinos MX ("2da Fiesta de la Vendimia", 8 ago 2026, finalizado) siguen en 2026. Se mantiene la idea de un solo evento "Temporada de vendimias" con texto de temporada.
+6. **Festival del Globo.** Sin cambios: no hay festival de globos en Tequis entre enero y agosto. La "Fiesta en el Aire" era de diciembre y no se hace desde 2021.
+7. **Tejedores de Luz** (octubre–noviembre) queda fuera de este periodo.
+
+### Fotos: qué hay y qué falta
+
+La regla es la de CLAUDE.md: solo fotos del propio evento, del sitio o las redes oficiales del organizador (para los municipales, el [Facebook del Municipio](https://www.facebook.com/tequismpio) o tequis.travel); nunca carteles, ni fotos de páginas de noticias o de particulares.
+- **Ya en el servidor** (`/srv/tequis/uploads/eventos/`, ver `creditos-imagenes.md`, sección Eventos): Villa Navideña, Enamórate, Santa Cruz, Queso y Vino, Fiesta del Pueblo y Asunción.
+- **Falta y hay de dónde sacarla:** Papalotes, del Instagram oficial [@fiestaenelcielotequis](https://www.instagram.com/fiestaenelcielotequis/) o del de la sede, [@cavabocanegra](https://www.instagram.com/cavabocanegra/), escogiendo a mano una foto del evento (no el cartel con fechas y precio).
+- **Falta y no la encontré:** Semana Santa (el Municipio no publica fotos de las procesiones; seguir con la de Commons de la parroquia), Festival del Artesano y Espíritus de Primavera (en tequis.travel solo hay banners; habría que buscar en el Facebook del Municipio las publicaciones del 13 al 22 de marzo de 2026), fiestas de La Magdalena (buscar en el Facebook del Municipio las del 19 al 26 de julio de 2026), Expo Cactus (la de tequis.travel, [media 6814](https://tequis.travel/wp-content/uploads/2024/07/expo-cactus.jpg), parece cartel: revisar).
+
 ---
 
 ## Avisos antes de editar el calendario
@@ -22,6 +115,8 @@ El Sol de San Juan del Río y Diario de Querétaro (`oem.com.mx`) me devolvieron
 ---
 
 ## Tabla resumen
+
+Del 9 nov 2026. Para enero a agosto de 2027 manda la tabla de la revisión del 2 dic 2026 (arriba).
 
 | # | Evento | Fecha que tenemos | Fecha correcta 2027 (o "sin anunciar") | Estado | Fuente |
 |---|---|---|---|---|---|
@@ -200,10 +295,10 @@ Fuente: [Principales fiestas patronales comunitarias](https://tequis.travel/wp-c
 
 ## Lo que busqué y no encontré (no agregar)
 
-- **Carnaval de Tequisquiapan**: ninguna evidencia.
-- **Día de la Candelaria (2 de febrero)**: ninguna evidencia de una fiesta propia en Tequis. No sale en tequis.travel ni en el PDF municipal.
+- **Carnaval de Tequisquiapan**: ninguna evidencia (revisado otra vez el 2 dic 2026).
+- **Día de la Candelaria (2 de febrero)**: ninguna evidencia de una fiesta propia en Tequis. No sale en tequis.travel ni en el PDF municipal (revisado otra vez el 2 dic 2026; ver la nota 2 de la revisión).
 - **Fiesta de San Juan Bautista (24 de junio)**: ninguna evidencia. La fiesta del **Barrio de San Juan** es a **San Juan Evangelista**, el 25 y 26 de diciembre (PDF municipal), y la del 3 de mayo es la Santa Cruz. SECTUR pone el 24 de junio como fecha de la fundación ([sectur.gob.mx](https://www.sectur.gob.mx/gobmx/pueblos-magicos/tequisquiapan-queretaro/)), pero eso choca con todo lo demás (ficha 3).
 - **Festivales del Parque La Pila**: La Pila no tiene festivales propios; es sede del Festival del Queso y Vino, del cine de Enamórate, de la Villa Navideña y de conciertos. Ver además el aviso 5 de `investigacion-guias-2026-11.md` sobre su estado después de la inundación de 2025.
 - **"Festival Aniversario del Pueblo Mágico" (octubre)**: tequis.travel lo lista sin descripción ([Fiestas y Eventos](https://tequis.travel/fiestas_y_eventos_tequisquiapan/)) y no encontré ninguna edición con fecha. El nombramiento fue el 17 de octubre de 2012.
 - **Fiesta en el Aire 2025 o 2026**: ninguna (ver ficha 15).
-- **Ediciones 2027 de cualquier evento**: a la fecha de consulta, **el municipio no ha anunciado ninguna**. Lo único confirmado hacia adelante es la Villa Navideña (13-dic-2026 al 6-ene-2027) y Estrellas y Raíces (14-nov-2026).
+- **Ediciones 2027 de cualquier evento**: a la fecha de consulta, **el municipio no ha anunciado ninguna**. Sigue igual el 2 dic 2026. Lo único confirmado hacia adelante es la Villa Navideña (13-dic-2026 al 6-ene-2027) y Estrellas y Raíces (14-nov-2026).

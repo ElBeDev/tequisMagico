@@ -13,6 +13,7 @@ import { SectionTitle } from '@/components/Section';
 import OpenNow from '@/components/OpenNow';
 import { FacebookIcon, InstagramIcon, instagramHandle } from '@/components/SocialIcons';
 import SaveButton from '@/components/SaveButton';
+import ShareButtons from '@/components/ShareButtons';
 import PlacesMap from '@/components/PlacesMap';
 import { BeaconLink, TrackView } from '@/components/Track';
 import { OutLinks, AFFILIATE_NOTE } from '@/components/OutLinks';
@@ -268,7 +269,10 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
           )}
           <OpenNow schedule={place.schedule} lang={lang} />
         </div>
-        <SaveButton id={placeKey(place.id)} name={place.name} lang={lang} variant="full" className="mt-6" />
+        <div className="mt-6 flex flex-wrap gap-3">
+          <SaveButton id={placeKey(place.id)} name={place.name} lang={lang} variant="full" />
+          <ShareButtons url={`${SITE_URL}${href(lang, `/lugar/${place.slug}`)}`} title={place.name} lang={lang} />
+        </div>
       </header>
 
       <Gallery photos={photos} name={place.name} label={place.subcategory} />
@@ -429,6 +433,17 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
                 <li key={t}>#{t}</li>
               ))}
             </ul>
+          )}
+
+          {place.updatedAt && (
+            <p className="meta text-muted">
+              {en ? 'Listing updated in ' : 'Ficha actualizada en '}
+              {new Intl.DateTimeFormat(en ? 'en-US' : 'es-MX', { month: 'long', year: 'numeric', timeZone: 'America/Mexico_City' }).format(new Date(place.updatedAt))}
+              {' · '}
+              <Link href={href(lang, '/quienes-somos#' + (en ? 'how' : 'como'))} className="underline decoration-1 underline-offset-4 hover:text-ink">
+                {en ? 'How we check places' : 'Cómo confirmamos los datos'}
+              </Link>
+            </p>
           )}
 
           {/* Para que los negocios lleguen solos (plan de monetización). */}

@@ -8,6 +8,8 @@ import { dict } from '@/lib/dict';
 import { LANGS, alternates, href, langOf } from '@/lib/i18n';
 import { JsonLd, Photo } from '@/components/Cards';
 import SaveButton from '@/components/SaveButton';
+import ShareButtons from '@/components/ShareButtons';
+import AddToCalendar from '@/components/AddToCalendar';
 import PlacesMap from '@/components/PlacesMap';
 
 export const revalidate = 300;
@@ -122,7 +124,13 @@ export default async function EventoPage({ params }: PageProps<'/[lang]/evento/[
               : `Este evento ya pasó${event.isRecurring ? '. Se celebra cada año; publicaremos la próxima fecha en cuanto se anuncie.' : '.'}`}
           </p>
         )}
-        {status !== 'past' && <SaveButton id={eventKey(event.id)} name={event.title} lang={lang} variant="full" className="mt-6" />}
+        {status !== 'past' && (
+          <div className="mt-6 flex flex-wrap gap-3">
+            <SaveButton id={eventKey(event.id)} name={event.title} lang={lang} variant="full" />
+            <AddToCalendar event={event} url={pageUrl} lang={lang} />
+            <ShareButtons url={pageUrl} title={event.title} lang={lang} />
+          </div>
+        )}
       </header>
 
       <div className="frame">

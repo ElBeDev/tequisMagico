@@ -1,3 +1,4 @@
+import Weather from '@/components/Weather';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { PHOTOS } from '@/lib/photos';
@@ -578,6 +579,8 @@ export default async function GuiaPracticaPage({ params }: PageProps<'/[lang]/gu
         </ol>
         <p className="meta mt-8 max-w-[80ch] text-muted">{c.yearNote}</p>
       </section>
+
+      <Weather lang={lang} title={lang === 'en' ? 'The next few days' : 'Los próximos días'} className="frame pb-16 pt-12" />
 
       <Feature id="info-util" photo={PHOTOS.callejonPiojo} alt={c.infoAlt} title={c.info} reverse>
         <ul className="list-disc space-y-3 pl-5">

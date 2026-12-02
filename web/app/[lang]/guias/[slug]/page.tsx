@@ -9,6 +9,8 @@ import { PageHero } from '@/components/PageHero';
 import { ArchPhoto } from '@/components/Frame';
 import { JsonLd, PlaceRow } from '@/components/Cards';
 import GuideText from '@/components/GuideText';
+import ShareButtons from '@/components/ShareButtons';
+import Weather from '@/components/Weather';
 import { bookingCtas, isAffiliatePlatform, linkHref, linkRel, relFor } from '@/lib/go';
 
 export const revalidate = 300;
@@ -94,6 +96,8 @@ export default async function GuidePage({ params }: PageProps<'/[lang]/guias/[sl
             <p key={p}><GuideText text={p} lang={lang} /></p>
           ))}
         </div>
+        <ShareButtons url={`${SITE_URL}${href(lang, `/guias/${p.slug}`)}`} title={guide.title} lang={lang} className="mt-8" />
+        {p.slug === 'clima' && <Weather lang={lang} count={7} title={en ? 'Forecast for the next few days' : 'Pronóstico de los próximos días'} className="mt-16" />}
         {hasAffiliate && (
           <p className="meta mt-6 max-w-[60ch] text-muted">
             {en

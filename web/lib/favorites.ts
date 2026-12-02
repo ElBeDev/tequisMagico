@@ -64,5 +64,7 @@ export function useFavorites() {
     toggle: (key: string) => write(ids.includes(key) ? ids.filter((k) => k !== key) : [...ids, key]),
     remove: (key: string) => write(ids.filter((k) => k !== key)),
     clear: () => write([]),
+    /** Agrega varias claves al final, sin repetir (para guardar un viaje compartido). */
+    addAll: (keys: string[]) => write([...ids, ...keys.filter((k) => !ids.includes(k))]),
   };
 }

@@ -153,7 +153,7 @@ export default function ExploreTequis({ places, lang }: { places: PlaceSummary[]
                         data-cursor={d.cursorView}
                         className="-mx-4 flex items-center gap-5 py-4 pl-4 pr-16 transition-colors duration-300 hover:bg-white/[0.06] sm:gap-7"
                       >
-                        <Photo src={p.thumbnailUrl} alt="" label={p.subcategory} sizes="64px" className="h-20 w-16 shrink-0 rounded-t-full" />
+                        <Photo src={p.thumbnailUrl} alt={p.name} label={p.subcategory} sizes="64px" className="h-20 w-16 shrink-0 rounded-t-full" />
                         <span className="min-w-0 flex-1">
                           <span className="block font-display text-lead leading-[1.05] tracking-[-0.015em] sm:text-title">{p.name}</span>
                           <span className="meta mt-2 block text-white/70">

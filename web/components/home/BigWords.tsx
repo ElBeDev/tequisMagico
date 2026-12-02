@@ -78,7 +78,7 @@ export default function BigWords({ items, cursor = 'Ver' }: { items: BigWord[]; 
               className={`group flex items-center gap-5 py-3 transition-colors duration-500 sm:py-4 ${active !== null && active !== i ? 'text-ink/25' : 'text-ink'} hover:text-ink`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img {...photoAttrs(w.image, '64px')} alt="" loading="lazy" className="h-20 w-16 shrink-0 rounded-t-full object-cover lg:hidden" />
+              <img {...photoAttrs(w.image, '64px')} alt={w.label} loading="lazy" className="h-20 w-16 shrink-0 rounded-t-full object-cover lg:hidden" />
               <span className="font-display text-display leading-[0.95] tracking-[-0.03em] transition-transform duration-500 group-hover:translate-x-4">
                 {w.label}
               </span>
