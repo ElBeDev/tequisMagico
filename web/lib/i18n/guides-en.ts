@@ -217,6 +217,7 @@ export const GUIDES_EN: Guide[] = [
   {
     slug: 'christmas',
     title: 'Christmas and New Year in Tequis',
+    metaTitle: 'Christmas and New Year in Tequisquiapan 2026: Villa Navideña and parade',
     heroTitle: 'Christmas and New Year',
     lead: 'The Villa Navideña, the parade, the posadas and the night of the 31st.',
     description:
@@ -480,6 +481,7 @@ export const GUIDES_EN: Guide[] = [
         paragraphs: [
           'All three have camping. Termas del Rey and El Oasis publish the price on their websites, and Termas del Rey also rents tents and grills. You can also camp at La Vega, according to adn40; its website lists rooms, camping and palapas or cabins, but with no prices or details, so ask by phone.',
           'If you are looking for a water park with a hotel, none of those on the corridor has a confirmed hotel of its own. Fantasía Acuática, at kilometer 9, has lodging and a camping area according to its tequis.travel listing, but it has no website and no published prices or hours.',
+          'If you would rather have the pool where you sleep, see the [hotels with a pool](/lugares/hospedaje/con-alberca); several have a heated one.',
         ],
       },
       {
@@ -640,6 +642,7 @@ export const GUIDES_EN: Guide[] = [
         paragraphs: [
           'Tequis became a destination because of its hot springs, and there are still several balnearios (hot-spring pool parks) less than twenty minutes from town. Termas del Rey is a water park with thirteen pools and a kids’ area; El Oasis, on the highway to Ezequiel Montes, has thermal pools at 36 °C; and La Vega, in the Barrio de la Magdalena, is right in town.',
           'Outside summer, almost all of them open only Friday to Sunday, and none of the three publishes its hours on its own website: call before you go.',
+          'For a weekend where the kids can swim any time, look through the [hotels with a pool](/lugares/hospedaje/con-alberca).',
         ],
         photo: PHOTOS.alberca,
         photoAlt: 'A hotel pool in Tequisquiapan',

@@ -13,10 +13,12 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/guia-pract
   const lang = langOf(await params);
   return lang === 'en'
     ? {
-        // Las búsquedas en inglés son "mexico city to tequisquiapan", con shuttle, transfer o drop off
-        // (Search Console, nov 2026). La guía habla de traslados privados sin recomendar a nadie.
-        title: 'Mexico City to Tequisquiapan: bus, car, airport and transfers',
-        description: 'How to get from Mexico City to Tequisquiapan: the direct ETN bus, driving and tolls, from the airport, private door-to-door transfers, and Querétaro and Bernal.',
+        // Las búsquedas de traslado en inglés ("shuttle / pickup / drop off from mexico city to
+        // tequisquiapan") caían aquí en posición 55–90 y no en /en/transfers, que es la página para eso:
+        // los dos títulos decían "Mexico City to Tequisquiapan" (Search Console, 2 dic 2026). Esta se
+        // queda con "travel tips" y el traslado es de /en/transfers.
+        title: 'Tequisquiapan travel tips: getting there, when to go and what to know',
+        description: 'Practical tips for Tequisquiapan: the direct bus and the drive from Mexico City, the nearest airports, the best time to go, the festival calendar, money and weather.',
         alternates: alternates(lang, '/guia-practica'),
       }
     : {
@@ -103,6 +105,7 @@ const COPY = {
     jump: 'En esta guía',
     gettingThere: 'Cómo llegar',
     gettingThereLead: 'En el sureste de Querétaro, a unos 175 km de la Ciudad de México.',
+    transferLink: '¿Prefieres que te lleven? Ve los [traslados de la CDMX a Tequisquiapan](/traslados): privado puerta a puerta, taxi del aeropuerto y autobús.',
     routes: [
       {
         from: 'Desde la CDMX en autobús',
@@ -273,6 +276,7 @@ const COPY = {
     jump: 'In this guide',
     gettingThere: 'Getting there',
     gettingThereLead: 'In southeastern Querétaro, about 175 km from Mexico City.',
+    transferLink: 'Rather be driven? See [shuttle and private transfers from Mexico City to Tequisquiapan](/traslados), with pickup at the airport or your hotel.',
     routes: [
       {
         from: 'Mexico City by bus',
@@ -507,6 +511,7 @@ export default async function GuiaPracticaPage({ params }: PageProps<'/[lang]/gu
 
       <section id="como-llegar" className="frame scroll-mt-28 pt-32">
         <SectionTitle title={c.gettingThere} lead={c.gettingThereLead} />
+        <p className="mt-6 max-w-[60ch]"><GuideText text={c.transferLink} lang={lang} /></p>
         <div data-reveal="stagger" className="mt-14 grid grid-cols-1 gap-2 md:grid-cols-2 lg:grid-cols-3">
           {c.routes.map(({ from, key, lines }, i) => (
             <div key={from} className="flex flex-col bg-surface p-8">

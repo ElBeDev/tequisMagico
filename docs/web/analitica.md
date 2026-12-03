@@ -23,16 +23,9 @@ Plan: [`plan-crecimiento-2026-12.md`](plan-crecimiento-2026-12.md) (B1).
 
 Los clics de salida (Booking, WhatsApp, web…) se siguen contando aparte, en `/go/` y en la página "Clics y vistas" del panel. Umami cuenta las visitas y lo que pasa dentro del sitio.
 
-## Pendiente: abrir el tablero (lo hace el dueño)
+## Tablero
 
-Umami se instala con un usuario `admin` y una contraseña de fábrica que es pública (`umami`). Por eso Caddy solo deja pasar `/stats/script.js` y `/stats/api/send`, y el resto de `/stats/` da 404. La contraseña la cambia el dueño, no Claude:
-
-1. En la Terminal de la Mac: `ssh -L 3300:127.0.0.1:3300 root@72.60.173.175` y dejarla abierta.
-2. En el navegador: `http://localhost:3300/stats/login`, entrar con `admin` / `umami`.
-3. Settings → Profile → Change password. Guardar la nueva en el gestor de contraseñas.
-4. Avisar a Claude para quitar el `respond 404` de `/stats/*` en `deploy/Caddyfile`. Así el tablero queda en `https://panel.tequismagico.com/stats`.
-
-Desde el 2 dic 2026 el tablero ya abre en `https://panel.tequismagico.com/stats/login`, pero solo desde la IP del dueño (`@stats_dueno` en `deploy/Caddyfile`, `remote_ip`), para que cambie la contraseña sin túnel. Desde cualquier otra IP sigue dando 404. Cuando la cambie, se quitan `@stats_dueno` y el `respond 404` y el tablero queda abierto con su login.
+En `https://panel.tequismagico.com/stats/login`, con el usuario `admin` y la contraseña que puso el dueño el 2 dic 2026 (la de fábrica, `umami`, ya da 401). Caddy pasa todo `/stats*` a Umami (`deploy/Caddyfile`). La contraseña no va en el repo ni la guarda Claude.
 
 ## Actualizar Umami
 
@@ -50,4 +43,4 @@ Dos trampas de la instalación del 2 dic 2026:
 
 ## Respaldo
 
-La base `umami` no entra en el respaldo diario de `tequis`, que es solo esa base. Si las estadísticas importan, agregar `pg_dump -d umami` a `tequis-backup.service`.
+Desde el 2 dic 2026, `deploy/tequis-backup` (en el VPS, `/usr/local/bin/tequis-backup`) guarda también `umami-<fecha>.dump` cada día, con el usuario de Umami (lee `DATABASE_URL` de `/etc/tequis/umami.env`, que el grupo `tequis` puede leer). Se borran a los 14 días, como los demás.

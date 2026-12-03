@@ -329,3 +329,17 @@ Datos del 3 nov al 1 dic (`gsc-report.mjs` y consultas `query × page`): 14,031 
 | S5 | Mandar la guía de Navidad a medios de Querétaro antes de que abra la Villa (13 dic): un enlace desde AM Querétaro o Diario de Querétaro mueve las búsquedas grandes | Dueño manda; Claude redacta |
 | E1 | Cambiar la contraseña de Umami para tener datos de comportamiento (de dónde llegan, cuánto leen, qué botones usan; los botones ya están marcados) | Dueño |
 | E2 | Canal de WhatsApp con "Este fin de semana" cada jueves, empezando el 10 dic | Dueño |
+
+### Avance (2 dic 2026, desplegado el mismo día)
+
+| # | Estado |
+|---|---|
+| S1 | ✅ `/en/travel-tips` se llama "Tequisquiapan travel tips: getting there, when to go and what to know"; `/en/transfers`, "Mexico City to Tequisquiapan shuttle: private transfer, pickup and drop-off", con "one way or round trip" en la descripción y en el texto (es y en). Las dos guías prácticas enlazan a traslados arriba de las rutas |
+| S2 | ✅ `metaTitle` de la guía de Navidad con "Tequisquiapan 2026" (es y en). La portada la enlaza del 1 dic al 6 ene |
+| S3 | ✅ Portada: "Lo más buscado" (`components/home/Intro.tsx`) con Navidad en temporada, este fin de semana, hoteles con alberca, pet friendly, balnearios y cómo llegar. Las guías de balnearios y de niños enlazan "hoteles con alberca" |
+| S4 | ⬜ Dueño: "Solicitar indexación" en Search Console de `/en/travel-tips`, `/en/transfers`, `/guias/navidad` y `/lugares/hospedaje/con-alberca`. IndexNow ya se avisó |
+| S5 | ⬜ Correo a medios con la guía de Navidad (antes del 13 dic) |
+| E1 | ✅ El dueño cambió la contraseña de Umami (la de fábrica da 401). Tablero abierto con login en `panel.tequismagico.com/stats`; su base entra al respaldo diario |
+| E2 | ⬜ Canal de WhatsApp |
+
+Medir el 9 y el 16 dic: posición de las búsquedas de traslado en inglés (hoy 53–90) y de "hoteles con alberca" (hoy 11.7).

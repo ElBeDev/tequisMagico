@@ -49,22 +49,10 @@ panel.tequismagico.com {
 		file_server
 	}
 	# Analítica (Umami en 127.0.0.1:3300, servicio tequis-umami, BASE_PATH=/stats; ver
-	# docs/web/analitica.md). Públicos solo el script y el envío de visitas. El tablero (/stats/login…)
-	# se abre cuando el dueño cambie la contraseña de fábrica: hasta entonces, por túnel SSH.
-	@stats_publico path /stats/script.js /stats/api/send
-	handle @stats_publico {
+	# docs/web/analitica.md). Tablero abierto con su login desde el 2 dic 2026, cuando el dueño cambió
+	# la contraseña de fábrica.
+	handle /stats* {
 		reverse_proxy 127.0.0.1:3300
-	}
-	# Temporal (2 dic 2026): tablero abierto solo para la IP del dueño mientras cambia la contraseña.
-	@stats_dueno {
-		path /stats /stats/*
-		remote_ip 189.180.6.186
-	}
-	handle @stats_dueno {
-		reverse_proxy 127.0.0.1:3300
-	}
-	handle /stats/* {
-		respond 404
 	}
 	handle {
 		reverse_proxy 127.0.0.1:3100

@@ -98,7 +98,7 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
 
       {nextEvent && <EventStrip event={nextEvent} today={today} lang={lang} />}
 
-      <Intro doors={doors} lang={lang} />
+      <Intro doors={doors} lang={lang} today={today} />
 
       <ExploreTequis places={places.map(toSummary)} lang={lang} />
 

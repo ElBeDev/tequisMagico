@@ -257,6 +257,8 @@ export const GUIDES: Guide[] = [
   {
     slug: 'navidad',
     title: 'Navidad y Año Nuevo en Tequis',
+    // Se busca con "Tequisquiapan" y el año ("villa navideña tequisquiapan 2026"; Search Console, 2 dic 2026).
+    metaTitle: 'Navidad y Año Nuevo en Tequisquiapan 2026: Villa Navideña, desfile y posadas',
     heroTitle: 'Navidad y Año Nuevo',
     lead: 'La Villa Navideña, el desfile, las posadas y la noche del 31.',
     description:
@@ -520,6 +522,7 @@ export const GUIDES: Guide[] = [
         paragraphs: [
           'Los tres tienen campamento. Termas del Rey y El Oasis publican su precio en su web, y Termas del Rey renta además casas de campaña y asadores. En La Vega también se puede acampar, según adn40; su web anuncia habitaciones, campamento y palapas o cabañas, pero sin precios ni detalles, así que pregunta por teléfono.',
           'Si buscas balneario con hotel, ninguno de los del corredor tiene hotel propio confirmado. Fantasía Acuática, en el kilómetro 9, tiene hospedaje y área para acampar según su ficha de tequis.travel, pero no tiene web ni precio ni horario publicados.',
+          'Si prefieres la alberca sin salir de donde duermes, ve los [hoteles con alberca](/lugares/hospedaje/con-alberca); varios la tienen climatizada.',
         ],
       },
       {
@@ -680,6 +683,7 @@ export const GUIDES: Guide[] = [
         paragraphs: [
           'Tequis se hizo destino por sus aguas termales, y alrededor del pueblo sigue habiendo varios balnearios a menos de veinte minutos. Termas del Rey es un parque acuático con trece albercas y área infantil; El Oasis, en la carretera a Ezequiel Montes, tiene albercas termales a 36 °C; y La Vega, en el Barrio de la Magdalena, está en el mismo pueblo.',
           'Fuera del verano casi todos abren solo de viernes a domingo, y ninguno de los tres publica sus horarios en un sitio propio: llama antes de ir.',
+          'Para que los niños naden todo el fin de semana, busca entre los [hoteles con alberca](/lugares/hospedaje/con-alberca).',
         ],
         photo: PHOTOS.alberca,
         photoAlt: 'Alberca de un hotel en Tequisquiapan',

@@ -17,8 +17,9 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/traslados'
   const lang = langOf(await params);
   return lang === 'en'
     ? {
-        title: 'Mexico City to Tequisquiapan: shuttle, private transfer and airport taxi',
-        description: 'How to get a transfer from Mexico City or its airport to Tequisquiapan: private door-to-door transfer, Querétaro airport taxi, car rental and the direct ETN bus, with times and 2026 prices.',
+        // Con las palabras que busca la gente: shuttle, pickup, drop-off, round trip (Search Console, 2 dic 2026).
+        title: 'Mexico City to Tequisquiapan shuttle: private transfer, pickup and drop-off',
+        description: 'Door-to-door shuttle and private transfer from Mexico City or its airport to Tequisquiapan, one way or round trip, plus the Querétaro airport taxi, a rental car and the direct ETN bus, with 2026 prices.',
         alternates: alternates(lang, '/traslados'),
       }
     : {
@@ -54,6 +55,7 @@ const COPY: Record<Lang, {
         lines: [
           'Un chofer te recoge en tu hotel o en el aeropuerto de la CDMX (AICM) y te deja en tu hotel en Tequis. Son unos 180 km por la autopista México–Querétaro.',
           'Se cobra por vehículo, no por persona: en noviembre de 2026, el sedán sencillo desde el aeropuerto costaba de unos 215 a 300 dólares según la empresa. Pide siempre el precio total, con casetas y tiempo de espera.',
+          'Sencillo o redondo: las mismas empresas te recogen en Tequis para regresar a la CDMX o al aeropuerto.',
           'Conviene para grupos, familias con maletas o si llegas de noche.',
         ],
         links: [
@@ -125,7 +127,7 @@ const COPY: Record<Lang, {
   },
   en: {
     title: 'Transfers to Tequisquiapan',
-    lead: 'How to get from Mexico City or its airport: private transfer, Querétaro airport taxi, rental car or the direct bus.',
+    lead: 'From Mexico City or its airport, and back: private shuttle with pickup and drop-off, Querétaro airport taxi, rental car or the direct bus.',
     options: [
       {
         title: 'Private transfer from Mexico City',
@@ -133,6 +135,7 @@ const COPY: Record<Lang, {
         lines: [
           'A driver picks you up at your hotel or at Mexico City airport (MEX) and drops you at your hotel in Tequis. It’s about 180 km on the Mexico–Querétaro toll road.',
           'Priced per vehicle, not per person: in November 2026, a one-way sedan from the airport cost about US$215 to 300 depending on the company. Always ask for the total price, with tolls and waiting time.',
+          'One way or round trip: the same companies pick you up in Tequis for the drive back to Mexico City or the airport.',
           'Best for groups, families with luggage or late arrivals.',
         ],
         links: [
