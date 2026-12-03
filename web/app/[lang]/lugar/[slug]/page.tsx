@@ -16,7 +16,7 @@ import SaveButton from '@/components/SaveButton';
 import ShareButtons from '@/components/ShareButtons';
 import PlacesMap from '@/components/PlacesMap';
 import { BeaconLink, TrackView } from '@/components/Track';
-import { OutLinks, AFFILIATE_NOTE } from '@/components/OutLinks';
+import { OutLinks } from '@/components/OutLinks';
 import { StayNearby, isAlcoholRelated, staysNear } from '@/components/StayNearby';
 import { toursFor } from '@/lib/placeTours';
 import StayDates from '@/components/StayDates';
@@ -166,7 +166,6 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
   // Reservar (solo hospedaje): plataforma con afiliado primero, contacto directo siempre a la vista.
   // Plan: docs/negocio/plan-monetizacion-hoteles.md.
   const booking = place.category === 'hospedaje' ? bookingCtas(place, 'ficha', lang) : null;
-  const hasAffiliate = !!booking && [booking.primary, ...booking.others].some((x) => x?.affiliate);
   const go = (channel: string) => goHref(place.id, channel, 'ficha', lang);
   // Tours en línea que visitan este lugar (lib/placeTours.ts) y, en fichas que no son de hospedaje ni
   // de alcohol, dónde dormir cerca (Booking no se anuncia junto a vino, cerveza o bares).
@@ -327,7 +326,6 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
                 {en ? 'Tours you can book online that stop here, according to their itinerary.' : 'Tours que se reservan en línea y pasan por aquí, según su itinerario.'}
               </p>
               <OutLinks links={tours} src="ficha-tour" lang={lang} className="mt-5" />
-              <p className="meta mt-4 text-muted">{AFFILIATE_NOTE[lang]}</p>
             </section>
           )}
 
@@ -352,28 +350,15 @@ export default async function LugarPage({ params }: PageProps<'/[lang]/lugar/[sl
               <h2 className="font-display text-lead leading-none tracking-[-0.01em]">{en ? 'Book your stay' : 'Reserva tu estancia'}</h2>
               <StayDates lang={lang}>
               <CtaLink cta={booking.primary} placeId={place.id} lang={lang} className="btn w-full justify-center" />
-              {booking.others.length > 0 && (
-                <p className="text-muted">
-                  {en ? 'Also on ' : 'También en '}
-                  {booking.others.map((o, i) => (
-                    <span key={o.channel}>
-                      {i > 0 && ' · '}
-                      <CtaLink cta={o} placeId={place.id} lang={lang} className="underline decoration-1 underline-offset-4 hover:decoration-2">{PLATFORM_LABELS[o.channel] ?? o.channel}</CtaLink>
-                    </span>
-                  ))}
-                </p>
-              )}
+              {booking.others.map((o) => (
+                <CtaLink key={o.channel} cta={o} placeId={place.id} lang={lang} className="btn-outline w-full justify-center">
+                  {en ? 'Also on ' : 'También en '}{PLATFORM_LABELS[o.channel] ?? o.channel}
+                </CtaLink>
+              ))}
               </StayDates>
               {booking.primary.external && booking.direct.length > 0 && (
                 <p className="text-muted">
                   {en ? 'Or ask the hotel directly: it may have a better rate.' : 'O pregúntale directo al hotel: puede tener mejor precio.'}
-                </p>
-              )}
-              {hasAffiliate && (
-                <p className="meta text-muted">
-                  {en
-                    ? 'Some links are affiliate links: if you book, we may earn a commission at no extra cost to you.'
-                    : 'Algunos enlaces son de afiliado: si reservas, podemos recibir una comisión sin costo extra para ti.'}
                 </p>
               )}
             </div>

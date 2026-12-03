@@ -175,9 +175,6 @@ struct PlaceDetailView: View {
                     .tmBody()
                     .foregroundStyle(.tmMuted)
             }
-            Text("Algunos enlaces son de afiliado: si reservas, podemos recibir una comisión sin costo extra para ti.")
-                .tmMeta()
-                .foregroundStyle(.tmMuted)
         }
         .padding(24)
         .frame(maxWidth: .infinity, alignment: .leading)

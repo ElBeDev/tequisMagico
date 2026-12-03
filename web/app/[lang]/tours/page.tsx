@@ -3,7 +3,7 @@ import { alternates, langOf, type Lang } from '@/lib/i18n';
 import type { OutLink } from '@/lib/go';
 import { JsonLd } from '@/components/Cards';
 import { PageIntro } from '@/components/Section';
-import { AFFILIATE_NOTE, OutLinks } from '@/components/OutLinks';
+import { OutLinks } from '@/components/OutLinks';
 import GuideText from '@/components/GuideText';
 
 // Tours y paseos con reserva en línea: lo que vende GetYourGuide (afiliado activo) y Civitatis
@@ -433,7 +433,6 @@ export default async function ToursPage({ params }: PageProps<'/[lang]/tours'>) 
       <JsonLd data={faqJsonLd} />
       <PageIntro title={c.title} lead={c.lead}>
         <p data-reveal="up" className="mt-8 max-w-[60ch]">{c.intro}</p>
-        <p className="meta mt-4 max-w-[60ch] text-muted">{AFFILIATE_NOTE[lang]}</p>
         <nav className="mt-8 flex flex-wrap gap-x-6 gap-y-2" aria-label={lang === 'en' ? 'On this page' : 'En esta página'}>
           {c.groups.map((g) => (
             <a key={g.id} href={`#${g.id}`} className="font-medium underline decoration-1 underline-offset-4 hover:decoration-2">{g.title}</a>
@@ -468,7 +467,6 @@ export default async function ToursPage({ params }: PageProps<'/[lang]/tours'>) 
             ))}
           </div>
           <p className="meta mt-8 text-muted">{c.note}</p>
-          <p className="meta mt-1 text-muted">{AFFILIATE_NOTE[lang]}</p>
         </div>
         <div>
           <h2 data-split="lines" className="heading max-w-[14ch]">{c.faqTitle}</h2>

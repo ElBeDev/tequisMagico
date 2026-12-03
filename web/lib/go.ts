@@ -102,8 +102,8 @@ export function relFor(cta: Pick<Cta, 'affiliate' | 'external'>): string | undef
 // Enlaces que no son de un lugar: /go/x/<clave> (tabla affiliate_links del panel). Traslados, renta
 // de autos, tours y autobuses que se enlazan desde la guía práctica, /traslados y las guías.
 
-/** Plataformas con programa de afiliados (aprobado o pedido): sus enlaces van con rel="sponsored" y
- *  la página lleva el aviso de afiliado. ETN no tiene programa: solo se mide. Expedia, Hoteles.com y
+/** Plataformas con programa de afiliados (aprobado o pedido): sus enlaces van con rel="sponsored".
+ *  ETN no tiene programa: solo se mide. Expedia, Hoteles.com y
  *  Vrbo son del Travel Creator Program de Expedia Group (docs/negocio/afiliados/expedia.md). */
 const AFFILIATE_PLATFORMS = new Set(['booking', 'getyourguide', 'discovercars', 'suntransfers', 'civitatis', 'expedia', 'hotelscom', 'vrbo']);
 

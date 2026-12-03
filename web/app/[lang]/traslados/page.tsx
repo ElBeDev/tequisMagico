@@ -40,7 +40,6 @@ const COPY: Record<Lang, {
   back: string;
   more: string;
   moreLink: string;
-  disclosure: string;
   note: string;
   faqTitle: string;
   faq: { q: string; a: string }[];
@@ -115,7 +114,6 @@ const COPY: Record<Lang, {
     back: 'Las mismas opciones al revés: el traslado privado se puede reservar ida y vuelta, y el autobús ETN sale de la misma terminal de Tequis.',
     more: 'Más sobre cómo llegar, cuándo ir y qué saber antes de salir:',
     moreLink: 'la guía práctica',
-    disclosure: 'Algunos enlaces son de afiliado: si reservas, podemos recibir una comisión sin costo extra para ti.',
     note: 'Tiempos y precios cambian; confírmalos al reservar.',
     faqTitle: 'Preguntas frecuentes',
     faq: [
@@ -195,7 +193,6 @@ const COPY: Record<Lang, {
     back: 'The same options in reverse: private transfers can be booked round trip, and the ETN bus leaves from the same Tequis terminal.',
     more: 'More on getting there, when to go and what to know before you leave:',
     moreLink: 'travel tips',
-    disclosure: 'Some links are affiliate links: if you book, we may earn a commission at no extra cost to you.',
     note: 'Times and prices change; check them when you book.',
     faqTitle: 'FAQ',
     faq: [
@@ -249,8 +246,7 @@ export default async function TrasladosPage({ params }: PageProps<'/[lang]/trasl
             </div>
           ))}
         </div>
-        <p className="meta mt-6 text-muted">{c.disclosure}</p>
-        <p className="meta mt-1 text-muted">{c.note}</p>
+        <p className="meta mt-6 text-muted">{c.note}</p>
       </section>
 
       <section className="frame mt-28">

@@ -548,11 +548,6 @@ export default async function GuiaPracticaPage({ params }: PageProps<'/[lang]/gu
           ))}
         </div>
         <p className="meta mt-6 text-muted">{c.routesNote}</p>
-        <p className="meta mt-2 text-muted">
-          {lang === 'en'
-            ? 'Some links are affiliate links: if you book, we may earn a commission at no extra cost to you.'
-            : 'Algunos enlaces son de afiliado: si reservas, podemos recibir una comisión sin costo extra para ti.'}
-        </p>
       </section>
 
       <Feature id="cuando-ir" photo={PHOTOS.quiosco} alt={c.whenAlt} title={c.when}>

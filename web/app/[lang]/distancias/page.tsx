@@ -1,10 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { alternates, href, langOf, type Lang } from '@/lib/i18n';
+import { alternates, href, langOf } from '@/lib/i18n';
 import { CITY_KEYS, DESTINATIONS, driveTime, type Destination } from '@/lib/distancias';
 import { JsonLd } from '@/components/Cards';
 import { PageIntro } from '@/components/Section';
-import { AFFILIATE_NOTE } from '@/components/OutLinks';
 import { Faq, InfoSections, faqJsonLd, type InfoSection } from '@/components/InfoSections';
 
 // Distancias desde Tequis a ~35 destinos. Existe por la cola larga de "distancia / cuántas horas /
@@ -173,7 +172,6 @@ export default async function DistanciasPage({ params }: PageProps<'/[lang]/dist
       <JsonLd data={faqJsonLd(faq)} />
       <PageIntro title={c.title} lead={c.lead}>
         <p className="meta mt-6 max-w-[60ch] text-muted">{c.method}</p>
-        <p className="meta mt-2 max-w-[60ch] text-muted">{AFFILIATE_NOTE[lang]}</p>
       </PageIntro>
 
       {groups.map((g, gi) => (

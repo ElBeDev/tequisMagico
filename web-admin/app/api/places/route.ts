@@ -17,7 +17,7 @@ export async function GET(request: Request) {
   try {
     // booking_links: en qué plataformas está el lugar (sin la URL: la web y la app mandan a
     // /go/<id>/<plataforma>, que la resuelve). `affiliate` dice si ya tenemos afiliado ahí, para
-    // elegir el botón principal y poner el aviso de afiliado.
+    // elegir el botón principal.
     let query = `SELECT places.*,
       COALESCE((SELECT json_agg(b.platform ORDER BY b.platform) FROM place_booking_links b WHERE b.place_id = places.id), '[]') AS booking_platforms
       FROM places WHERE is_active = true`;

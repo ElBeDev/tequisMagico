@@ -23,8 +23,3 @@ export function OutLinks({ links, src, lang, className = '' }: { links: OutLink[
     </div>
   );
 }
-
-export const AFFILIATE_NOTE: Record<Lang, string> = {
-  es: 'Algunos enlaces son de afiliado: si reservas, podemos recibir una comisión sin costo extra para ti.',
-  en: 'Some links are affiliate links: if you book, we may earn a commission at no extra cost to you.',
-};

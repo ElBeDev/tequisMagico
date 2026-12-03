@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { alternates, langOf, type Lang } from '@/lib/i18n';
 import { JsonLd } from '@/components/Cards';
 import { PageIntro } from '@/components/Section';
-import { AFFILIATE_NOTE } from '@/components/OutLinks';
 import GuideText from '@/components/GuideText';
 import { Faq, InfoSections, faqJsonLd, type InfoSection } from '@/components/InfoSections';
 
@@ -221,7 +220,6 @@ export default async function MoversePage({ params }: PageProps<'/[lang]/moverse
     <>
       <JsonLd data={faqJsonLd(c.faq)} />
       <PageIntro title={c.title} lead={c.lead}>
-        <p className="meta mt-6 max-w-[60ch] text-muted">{AFFILIATE_NOTE[lang]}</p>
       </PageIntro>
       <InfoSections sections={c.sections} src="moverse" lang={lang} />
       <section className="frame mt-28 grid grid-cols-1 gap-12 lg:grid-cols-2">

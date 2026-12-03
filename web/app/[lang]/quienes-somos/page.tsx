@@ -57,7 +57,7 @@ function copy(lang: Lang, n: Counts): { title: string; lead: string; sections: I
           id: 'money',
           title: 'How the site makes money',
           paragraphs: [
-            'Some booking buttons (Booking.com, Expedia, GetYourGuide, Civitatis and others) are affiliate links: if you book, we may earn a commission at no extra cost to you. Every page with those links says so.',
+            'Some booking buttons (Booking.com, Expedia, GetYourGuide, Civitatis and others) are affiliate links: if you book, we may earn a commission at no extra cost to you.',
             'A business can pay to show up first in its category during high season; it always carries the “Sponsored” label. Guides and recommendations are not for sale: nobody pays to be in them.',
             'We don’t use advertising or tracking cookies. Details are in the [privacy notice](/privacidad).',
           ],
@@ -100,7 +100,7 @@ function copy(lang: Lang, n: Counts): { title: string; lead: string; sections: I
         id: 'dinero',
         title: 'De qué vive el sitio',
         paragraphs: [
-          'Algunos botones de reserva (Booking.com, Expedia, GetYourGuide, Civitatis y otros) son enlaces de afiliado: si reservas, podemos recibir una comisión sin costo extra para ti. Toda página con esos enlaces lo avisa.',
+          'Algunos botones de reserva (Booking.com, Expedia, GetYourGuide, Civitatis y otros) son enlaces de afiliado: si reservas, podemos recibir una comisión sin costo extra para ti.',
           'Un negocio puede pagar por salir primero en su categoría en temporada; siempre lleva la etiqueta «Patrocinado». Las guías y las recomendaciones no se venden: nadie paga por aparecer en ellas.',
           'No usamos cookies de publicidad ni de seguimiento. El detalle está en el [aviso de privacidad](/privacidad).',
         ],

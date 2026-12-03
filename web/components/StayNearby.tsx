@@ -3,7 +3,7 @@ import { toSummary, type Place } from '@/lib/data';
 import { bookingCtas, relFor } from '@/lib/go';
 import { href, type Lang } from '@/lib/i18n';
 import { PlaceRow } from '@/components/Cards';
-import { AFFILIATE_NOTE, OutLinks } from '@/components/OutLinks';
+import { OutLinks } from '@/components/OutLinks';
 
 // "Dónde dormir cerca": los alojamientos confirmados (content_verified) con una plataforma de reserva,
 // del más cercano al más lejano, con su botón principal medido por /go/ (src, p. ej. `evento:villa-navidena`).
@@ -53,7 +53,6 @@ export function bookable(places: Place[], ids?: Set<string>, limit = 10): Place[
 export function StayNearby({ stays, src, lang, title, lead, showAll = true }: { stays: Place[]; src: string; lang: Lang; title?: string; lead?: string; showAll?: boolean }) {
   if (stays.length === 0) return null;
   const en = lang === 'en';
-  const anyAffiliate = stays.some((p) => p.bookingLinks.some((l) => l.affiliate));
   return (
     <section className="mt-16" aria-labelledby={`dormir-${src}`}>
       <h2 id={`dormir-${src}`} className="font-display text-title leading-none tracking-[-0.01em]">{title ?? (en ? 'Where to stay nearby' : 'Dónde dormir cerca')}</h2>
@@ -75,7 +74,6 @@ export function StayNearby({ stays, src, lang, title, lead, showAll = true }: { 
           {en ? 'All places to stay' : 'Todo el hospedaje'}
         </Link>
       </p>}
-      {anyAffiliate && <p className="meta mt-3 text-muted">{AFFILIATE_NOTE[lang]}</p>}
     </section>
   );
 }
@@ -99,7 +97,6 @@ export function MoreStays({ src, lang, cabins = false }: { src: string; lang: La
           : 'Las plataformas de reserva tienen alojamientos que todavía no están en nuestra lista, con precios para tus fechas.'}
       </p>
       <OutLinks links={cabins ? [vrbo, expedia] : [expedia, vrbo]} src={src} lang={lang} className="mt-6" />
-      <p className="meta mt-3 text-muted">{AFFILIATE_NOTE[lang]}</p>
     </section>
   );
 }

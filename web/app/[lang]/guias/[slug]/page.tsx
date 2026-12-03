@@ -11,7 +11,7 @@ import { JsonLd, PlaceRow } from '@/components/Cards';
 import GuideText from '@/components/GuideText';
 import ShareButtons from '@/components/ShareButtons';
 import Weather from '@/components/Weather';
-import { bookingCtas, isAffiliatePlatform, linkHref, linkRel, relFor } from '@/lib/go';
+import { bookingCtas, linkHref, linkRel, relFor } from '@/lib/go';
 
 export const revalidate = 300;
 
@@ -46,16 +46,6 @@ export default async function GuidePage({ params }: PageProps<'/[lang]/guias/[sl
   const places = await getPlaces(lang).catch(() => []);
   const byName = new Map(places.map((p) => [p.name, p]));
   const translated = guidesFor(lang);
-  // Aviso de afiliado: botones de /go/x/ con afiliado, o un alojamiento de la guía cuyo botón principal
-  // es una plataforma con afiliado (Expedia, Booking…).
-  const hasAffiliate = guide.sections.some(
-    (s) =>
-      s.links?.some((l) => isAffiliatePlatform(l.platform)) ||
-      s.places?.some((name) => {
-        const place = byName.get(name);
-        return place?.category === 'hospedaje' && !!bookingCtas(place, `guia:${guide.slug}`, lang).primary?.affiliate;
-      }),
-  );
   const others = GUIDES.map((g, i) => ({ esSlug: g.slug, title: translated[i].title })).filter((g) => g.esSlug !== p.slug);
 
   return (
@@ -98,13 +88,6 @@ export default async function GuidePage({ params }: PageProps<'/[lang]/guias/[sl
         </div>
         <ShareButtons url={`${SITE_URL}${href(lang, `/guias/${p.slug}`)}`} title={guide.title} lang={lang} className="mt-8" />
         {p.slug === 'clima' && <Weather lang={lang} count={7} title={en ? 'Forecast for the next few days' : 'Pronóstico de los próximos días'} className="mt-16" />}
-        {hasAffiliate && (
-          <p className="meta mt-6 max-w-[60ch] text-muted">
-            {en
-              ? 'Some links are affiliate links: if you book, we may earn a commission at no extra cost to you.'
-              : 'Algunos enlaces son de afiliado: si reservas, podemos recibir una comisión sin costo extra para ti.'}
-          </p>
-        )}
       </div>
 
       {guide.sections.map((s) => {
