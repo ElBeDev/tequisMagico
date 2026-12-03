@@ -305,3 +305,27 @@ Parecía que bajaba porque se veían los últimos días contra el fin de semana.
 - Para sacar la serie diaria sin el reporte completo se consultó `searchAnalytics/query` con `dimensions: ['date']` (y `['date', 'page']` por tipo de página). Vale la pena agregarlo a `deploy/gsc-report.mjs` si se vuelve a pedir.
 
 - **Siguiente plan:** [`plan-crecimiento-2026-12.md`](plan-crecimiento-2026-12.md) (Bing corregido el 2 dic, propuestas de alcance y de regreso).
+
+## 8. Revisión del 2 de diciembre de 2026 (noche): qué sigue
+
+Datos del 3 nov al 1 dic (`gsc-report.mjs` y consultas `query × page`): 14,031 apariciones, 159 clics, CTR 1.1 %, posición 11. México 92 %, EE. UU. 3 %. Celular en posición 8.5, escritorio en 20.9. Umami lleva 8 horas (7 visitas): sin datos de comportamiento todavía.
+
+### Hallazgos
+
+1. **Traslados en inglés, en la página equivocada.** Unas 400 apariciones al mes de búsquedas como "shuttle / pickup / drop off / transportation service from Mexico City to Tequisquiapan" caen en `/en/travel-tips` o en `/guia-practica` (en español), en posición 53–90. La página hecha para eso, `/en/transfers`, no sale: Google la indexó apenas el 30 nov. `/en/travel-tips` (rastreada por última vez el 3 nov) tiene casi el mismo título que `/en/transfers` ("Mexico City to Tequisquiapan: …"), así que compiten. Son las búsquedas que más pagan (Suntransfers).
+2. **Navidad es lo que trae gente ahora.** `/evento/villa-navidena`: 699 apariciones, 26 clics, posición 4.7. `/guias/navidad`: 123 apariciones, 11 clics (9 % de CTR, el mejor del sitio), posición 5.6, pero su título dice "Tequis" y no "Tequisquiapan", que es como se busca. `/evento/ano-nuevo-en-la-plaza`: 77 apariciones, posición 6.5. La temporada dura hasta el 6 de enero.
+3. **Hoteles con alberca, a un paso de la primera página.** `/lugares/hospedaje/con-alberca`: 543 apariciones, 0 clics, posición 11.7 (siete variantes de la búsqueda). Solo la enlaza `/lugares/hospedaje` (y las fichas, en "Más lugares así"). Google no la rastrea desde el 11 nov.
+4. **Las búsquedas grandes no llegan.** "tequisquiapan" (portada en posición 61), "que hacer en tequisquiapan" (27), "hoteles en tequisquiapan" (14–25). Lo que falta son enlaces de otros sitios (A6 del plan de crecimiento), no cambios en el sitio.
+5. **Fichas de restaurantes por nombre** (Pizzas Don Rigo, Chiltepín, Madre Selva, Quilombo): posición 6–9, casi sin clics. Para el nombre de un negocio, Google pone antes el mapa y las redes del negocio. No se persigue.
+
+### Propuestas
+
+| # | Qué | Quién |
+|---|---|---|
+| S1 | Separar traslados de consejos en inglés: `/en/travel-tips` con título de guía práctica (cuándo ir, clima, dinero, cómo llegar), `/en/transfers` con las palabras que usa la gente (shuttle, pickup, drop-off, round trip). Enlace a traslados en el primer párrafo de las dos guías prácticas. IndexNow | Código |
+| S2 | Título de `/guias/navidad` con "Tequisquiapan" y el año. Enlace a la guía y a Año Nuevo desde la portada mientras dure la temporada | Código |
+| S3 | Enlazar "hoteles con alberca" desde la portada y las guías de familia, balnearios y pareja | Código |
+| S4 | Pedir indexación en Search Console (botón "Solicitar indexación") de `/en/travel-tips`, `/en/transfers`, `/guias/navidad` y `/lugares/hospedaje/con-alberca` tras desplegar S1–S3. El API no puede hacerlo | Dueño |
+| S5 | Mandar la guía de Navidad a medios de Querétaro antes de que abra la Villa (13 dic): un enlace desde AM Querétaro o Diario de Querétaro mueve las búsquedas grandes | Dueño manda; Claude redacta |
+| E1 | Cambiar la contraseña de Umami para tener datos de comportamiento (de dónde llegan, cuánto leen, qué botones usan; los botones ya están marcados) | Dueño |
+| E2 | Canal de WhatsApp con "Este fin de semana" cada jueves, empezando el 10 dic | Dueño |
