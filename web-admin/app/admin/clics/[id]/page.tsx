@@ -37,17 +37,17 @@ export default async function ReportePage({ params }: PageProps<'/admin/clics/[i
               COUNT(*) FILTER (WHERE kind = 'click') AS clicks,
               (SELECT json_object_agg(channel, n) FROM (
                  SELECT channel, COUNT(*) AS n FROM click_events c2
-                  WHERE c2.place_id = $1 AND c2.kind = 'click'
+                  WHERE c2.place_id = $1 AND c2.kind = 'click' AND NOT c2.suspect
                     AND date_trunc('month', c2.created_at AT TIME ZONE 'America/Mexico_City') = m
                   GROUP BY channel) x) AS channels
          FROM (SELECT date_trunc('month', created_at AT TIME ZONE 'America/Mexico_City') AS m, kind
-                 FROM click_events WHERE place_id = $1 AND created_at > NOW() - INTERVAL '6 months') e
+                 FROM click_events WHERE place_id = $1 AND NOT suspect AND created_at > NOW() - INTERVAL '6 months') e
         GROUP BY m ORDER BY m DESC`,
       [id],
     ),
     pool.query<{ source: string; n: string }>(
       `SELECT source, COUNT(*) AS n FROM click_events
-        WHERE place_id = $1 AND created_at > NOW() - INTERVAL '90 days'
+        WHERE place_id = $1 AND NOT suspect AND created_at > NOW() - INTERVAL '90 days'
         GROUP BY source ORDER BY 2 DESC LIMIT 10`,
       [id],
     ),
@@ -59,7 +59,7 @@ export default async function ReportePage({ params }: PageProps<'/admin/clics/[i
               COUNT(*) FILTER (WHERE e.kind = 'view' AND e.place_id = $1) AS mine_views,
               COUNT(*) FILTER (WHERE e.kind = 'click' AND e.place_id = $1) AS mine_clicks
          FROM click_events e JOIN places p ON p.id = e.place_id
-        WHERE p.category = $2 AND e.created_at > NOW() - INTERVAL '30 days'`,
+        WHERE p.category = $2 AND NOT e.suspect AND e.created_at > NOW() - INTERVAL '30 days'`,
       [id, place.category],
     ),
   ]);

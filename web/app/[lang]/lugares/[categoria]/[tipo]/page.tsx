@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Suspense } from 'react';
-import { CATEGORIES, SITE_URL, categoryFromSlug, categoryInfo, getPlaces, subcategoriesOf, toSummary } from '@/lib/data';
+import { CATEGORIES, SITE_URL, categoryFromSlug, categoryInfo, getPlaces, subcategoriesOf, toSummary, type PlaceSummary } from '@/lib/data';
 import { LANGS, alternates, href, langOf } from '@/lib/i18n';
 import { MIN_PLACES, activeTypePages, isNeedPage, placesOfType, typePage, typePageByKey } from '@/lib/tipos';
 import { JsonLd } from '@/components/Cards';
@@ -103,7 +103,11 @@ export default async function TipoPage({ params }: PageProps<'/[lang]/lugares/[c
   // preguntas frecuentes armadas con los mismos datos (no se escriben cifras a mano).
   const lodging = category === 'hospedaje';
   const stays = lodging ? bookable(full, new Set(places.map((p) => p.id))) : [];
-  const faq = lodging ? lodgingFaq(lang, type.title[lang], places.length, places.filter((p) => full.find((f) => f.id === p.id)?.contentVerified).length, stays.map((p) => p.name)) : [];
+  const verifiedIds = new Set(full.filter((f) => f.contentVerified).map((f) => f.id));
+  const pool = lodging && type.features?.some((f) => f.startsWith('Alberca')) ? poolFacts(lang, places, verifiedIds, type.label[lang].toLowerCase()) : null;
+  const faq = lodging
+    ? [...(pool?.faq ?? []), ...lodgingFaq(lang, type.title[lang], places.length, places.filter((p) => verifiedIds.has(p.id)).length, stays.map((p) => p.name))]
+    : [];
 
   return (
     <>
@@ -111,6 +115,7 @@ export default async function TipoPage({ params }: PageProps<'/[lang]/lugares/[c
       {faq.length > 0 && <JsonLd data={faqJsonLd(faq)} />}
       <PageIntro title={title}>
         <GuideText text={type.intro[lang]} lang={lang} />
+        {pool && <p className="mt-4">{pool.summary}</p>}
       </PageIntro>
       <div className="frame">
         <TypeTabs types={siblings} category={category} active={type.slug} lang={lang} />
@@ -141,6 +146,64 @@ export default async function TipoPage({ params }: PageProps<'/[lang]/lugares/[c
       </div>
     </>
   );
+}
+
+/** Páginas de alberca: un resumen arriba (respuesta primero) y preguntas con lo que la gente agrega
+ *  al buscar ("climatizada", "techada", "en el centro", "cabañas", "pet friendly"; Search Console, dic
+ *  2026). Todo se cuenta del listado; los nombres, solo de lugares confirmados (content_verified).
+ *  Una pregunta cuyo grupo es el listado entero (en la página de climatizada, "¿cuáles son
+ *  climatizadas?") se omite. */
+function poolFacts(lang: 'es' | 'en', places: PlaceSummary[], verified: Set<string>, label: string) {
+  const en = lang === 'en';
+  const and = en ? 'and' : 'y';
+  const list = (names: string[], max = 8) => {
+    const shown = names.slice(0, max);
+    const rest = names.length - shown.length;
+    if (rest > 0) return `${shown.join(', ')} ${and} ${rest} ${en ? 'more' : 'más'}`;
+    return shown.length > 1 ? `${shown.slice(0, -1).join(', ')} ${and} ${shown[shown.length - 1]}` : shown[0];
+  };
+  const has = (f: string) => (p: PlaceSummary) => p.featureKeys.includes(f);
+  const cabin = (p: PlaceSummary) => ['Cabañas', 'Glamping', 'Camping'].includes(p.subcategoryKey ?? '');
+  const groups = {
+    heated: places.filter(has('Alberca climatizada')),
+    indoor: places.filter(has('Alberca techada')),
+    centre: places.filter(has('Centro')),
+    cabins: places.filter(cabin),
+    pets: places.filter(has('Pet Friendly')),
+    family: places.filter(has('Familiar')),
+  };
+  const names = (g: PlaceSummary[]) => g.filter((p) => verified.has(p.id)).map((p) => p.name);
+  const useful = (g: PlaceSummary[]) => g.length > 0 && g.length < places.length && names(g).length > 0;
+
+  const parts = [
+    useful(groups.heated) ? (en ? `${groups.heated.length} with a heated pool` : `${groups.heated.length} con alberca climatizada`) : '',
+    useful(groups.indoor) ? (en ? `${groups.indoor.length} with an indoor one` : `${groups.indoor.length} con alberca techada`) : '',
+    useful(groups.centre) ? (en ? `${groups.centre.length} in the center (a few blocks from the main square)` : `${groups.centre.length} en el centro (a pocas cuadras de la plaza)`) : '',
+    useful(groups.cabins) ? (en ? `${groups.cabins.length} cabins or glamping sites` : `${groups.cabins.length} son cabañas o glamping`) : '',
+  ].filter(Boolean);
+  const head = en ? `This list has ${places.length} places to stay ${label}` : `En este listado hay ${places.length} hospedajes ${label}`;
+  const summary = parts.length ? `${head}: ${list(parts, 9)}.` : `${head}.`;
+
+  const faq: { q: string; a: string }[] = [];
+  const add = (g: PlaceSummary[], q: string, lead: string) => {
+    if (useful(g)) faq.push({ q, a: `${lead} ${list(names(g))}.` });
+  };
+  if (en) {
+    add(groups.heated, 'Which hotels in Tequisquiapan have a heated pool?', `${groups.heated.length} on our list; among the confirmed ones:`);
+    add(groups.indoor, 'Are there hotels with an indoor pool?', 'Yes:');
+    add(groups.centre, 'Which hotels with a pool are in the town center?', `${groups.centre.length} are within walking distance of the main square, among them`);
+    add(groups.cabins, 'Are there cabins with a pool?', 'Yes:');
+    add(groups.pets, 'Are there pet-friendly places with a pool?', 'Yes:');
+    add(groups.family, 'Which ones are good for families?', 'The ones that welcome families include');
+  } else {
+    add(groups.heated, '¿Qué hoteles de Tequisquiapan tienen alberca climatizada?', `En nuestro listado, ${groups.heated.length}; de los confirmados:`);
+    add(groups.indoor, '¿Hay hoteles con alberca techada?', 'Sí:');
+    add(groups.centre, '¿Qué hoteles con alberca están en el centro?', `${groups.centre.length} están a pie de la plaza principal, entre ellos`);
+    add(groups.cabins, '¿Hay cabañas con alberca?', 'Sí:');
+    add(groups.pets, '¿Hay hospedajes con alberca que acepten mascotas?', 'Sí:');
+    add(groups.family, '¿Cuáles son buenos para ir en familia?', 'Entre los que reciben familias están');
+  }
+  return { summary, faq };
 }
 
 /** Preguntas de las páginas de hospedaje, con las cifras del listado. Sin mencionar vino ni ferias de

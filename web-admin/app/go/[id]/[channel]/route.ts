@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import { pool } from '@/lib/db';
 import {
-  UUID_RE, cleanParams, cleanStay, clickSid, hasAffiliate, isBot, isChannel, isPlatform, mapsUrl, platformUrl, whatsappUrl, withStay,
+  UUID_RE, cleanParams, cleanStay, clickSid, hasAffiliate, isBot, isChannel, isGenuine, isPlatform, mapsUrl, platformUrl, whatsappUrl, withStay,
   type Channel, type Stay,
 } from '@/lib/go';
 
@@ -10,6 +10,9 @@ import {
 //          con el mensaje y el código del lugar, web propia, Maps, redes.
 //   POST → solo registra (sendBeacon): vistas de ficha (canal "view") y los enlaces que no se pueden
 //          redirigir (tel:, mailto:).
+// Un clic sin la marca ?h= que pone el JavaScript de la web (ni p=app) es casi seguro un rastreador:
+// se guarda con suspect = true, no cuenta en el panel y redirige SIN afiliado, para que la
+// plataforma no reciba clics inválidos con nuestro código (isGenuine en lib/go.ts).
 // Caddy manda tequismagico.com/go/* aquí, así la web y la app usan la misma URL. Es pública a
 // propósito (proxy.ts no la cubre). Sin cookies, sin IP, sin datos personales: ver
 // docs/negocio/plan-monetizacion-hoteles.md.
@@ -37,11 +40,11 @@ type PlaceRow = {
   longitude: string;
 };
 
-async function record(placeId: string, kind: 'click' | 'view', channel: string | null, params: ReturnType<typeof cleanParams>) {
+async function record(placeId: string, kind: 'click' | 'view', channel: string | null, params: ReturnType<typeof cleanParams>, suspect: boolean) {
   try {
     await pool.query(
-      'INSERT INTO click_events (place_id, kind, channel, source, lang, platform) VALUES ($1, $2, $3, $4, $5, $6)',
-      [placeId, kind, channel, params.source, params.lang, params.platform],
+      'INSERT INTO click_events (place_id, kind, channel, source, lang, platform, suspect) VALUES ($1, $2, $3, $4, $5, $6, $7)',
+      [placeId, kind, channel, params.source, params.lang, params.platform, suspect],
     );
   } catch (error) {
     // Un clic sin registrar nunca debe dejar a la persona sin llegar a su destino.
@@ -49,9 +52,11 @@ async function record(placeId: string, kind: 'click' | 'view', channel: string |
   }
 }
 
-function destination(place: PlaceRow, channel: Channel, link: string | null, params: ReturnType<typeof cleanParams>, stay: Stay | null): string | null {
+function destination(place: PlaceRow, channel: Channel, link: string | null, params: ReturnType<typeof cleanParams>, stay: Stay | null, affiliate: boolean): string | null {
   if (isPlatform(channel)) {
-    return link ? platformUrl(channel, withStay(channel, link, stay), clickSid(place.ref_code, params.source, params.lang)) : null;
+    if (!link) return null;
+    const url = withStay(channel, link, stay);
+    return affiliate ? platformUrl(channel, url, clickSid(place.ref_code, params.source, params.lang)) : url;
   }
   switch (channel) {
     case 'whatsapp':
@@ -87,7 +92,8 @@ export async function GET(request: NextRequest, ctx: RouteContext<'/go/[id]/[cha
     [id, channel],
   );
   const place = result.rows[0];
-  const target = place ? destination(place, channel, place.link, params, cleanStay(request.nextUrl.searchParams)) : null;
+  const genuine = isGenuine(request.nextUrl.searchParams);
+  const target = place ? destination(place, channel, place.link, params, cleanStay(request.nextUrl.searchParams), genuine) : null;
 
   // Si el dato cambió entre la caché de la web (5 min) y ahora, a la portada y sin registrar nada.
   if (!place || !target || !/^https:\/\//.test(target)) {
@@ -95,7 +101,7 @@ export async function GET(request: NextRequest, ctx: RouteContext<'/go/[id]/[cha
   }
 
   if (!isBot(request.headers.get('user-agent'))) {
-    await record(place.id, 'click', channel, params);
+    await record(place.id, 'click', channel, params, !genuine);
   }
   // Desde la app, Safari abre /go/ sin página de origen, y un 302 tampoco la pone: la plataforma
   // recibiría el clic sin origen y CJ lo reporta (docs/negocio/afiliados/booking.md). Con afiliado, se
@@ -123,7 +129,7 @@ export async function POST(request: NextRequest, ctx: RouteContext<'/go/[id]/[ch
 
   if (UUID_RE.test(id) && (kind === 'view' || isChannel(channel)) && !isBot(request.headers.get('user-agent'))) {
     const exists = await pool.query('SELECT 1 FROM places WHERE id = $1 AND is_active = true', [id]);
-    if (exists.rowCount) await record(id, kind, kind === 'view' ? null : channel, params);
+    if (exists.rowCount) await record(id, kind, kind === 'view' ? null : channel, params, !isGenuine(request.nextUrl.searchParams));
   }
   return new NextResponse(null, { status: 204, headers: NO_STORE });
 }

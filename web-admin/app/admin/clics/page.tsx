@@ -22,9 +22,9 @@ export default async function ClicsPage({ searchParams }: PageProps<'/admin/clic
   const category = typeof sp.cat === 'string' ? sp.cat : '';
   const since = `NOW() - INTERVAL '${period} days'`;
 
-  const [byChannel, byPlace, bySource, byWeek, byLink] = await Promise.all([
+  const [byChannel, byPlace, bySource, byWeek, byLink, suspects] = await Promise.all([
     pool.query<{ channel: string; clicks: string }>(
-      `SELECT channel, COUNT(*) AS clicks FROM click_events WHERE kind = 'click' AND created_at > ${since}
+      `SELECT channel, COUNT(*) AS clicks FROM click_events WHERE kind = 'click' AND NOT suspect AND created_at > ${since}
        GROUP BY channel ORDER BY 2 DESC`,
     ),
     pool.query<{ id: string; name: string; ref_code: string | null; category: string; views: string; clicks: string; channels: Record<string, number> | null }>(
@@ -33,20 +33,20 @@ export default async function ClicsPage({ searchParams }: PageProps<'/admin/clic
               COUNT(*) FILTER (WHERE e.kind = 'click') AS clicks,
               (SELECT json_object_agg(channel, n) FROM (
                  SELECT channel, COUNT(*) AS n FROM click_events
-                  WHERE place_id = p.id AND kind = 'click' AND created_at > ${since} GROUP BY channel) c) AS channels
+                  WHERE place_id = p.id AND kind = 'click' AND NOT suspect AND created_at > ${since} GROUP BY channel) c) AS channels
          FROM click_events e JOIN places p ON p.id = e.place_id
-        WHERE e.created_at > ${since} AND ($1 = '' OR p.category = $1)
+        WHERE e.created_at > ${since} AND NOT e.suspect AND ($1 = '' OR p.category = $1)
         GROUP BY p.id ORDER BY clicks DESC, views DESC LIMIT 200`,
       [category],
     ),
     pool.query<{ source: string; clicks: string }>(
-      `SELECT source, COUNT(*) AS clicks FROM click_events WHERE kind = 'click' AND created_at > ${since}
+      `SELECT source, COUNT(*) AS clicks FROM click_events WHERE kind = 'click' AND NOT suspect AND created_at > ${since}
        GROUP BY source ORDER BY 2 DESC LIMIT 20`,
     ),
     pool.query<{ week: string; views: string; clicks: string }>(
       `SELECT to_char(date_trunc('week', created_at AT TIME ZONE 'America/Mexico_City'), 'DD Mon') AS week,
               COUNT(*) FILTER (WHERE kind = 'view') AS views, COUNT(*) FILTER (WHERE kind = 'click') AS clicks
-         FROM click_events WHERE created_at > NOW() - INTERVAL '12 weeks'
+         FROM click_events WHERE created_at > NOW() - INTERVAL '12 weeks' AND NOT suspect
         GROUP BY date_trunc('week', created_at AT TIME ZONE 'America/Mexico_City') ORDER BY 1 DESC`,
     ),
     // Enlaces que no son de un lugar (/go/x/<clave>): traslados, autos, tours, autobuses.
@@ -54,9 +54,10 @@ export default async function ClicsPage({ searchParams }: PageProps<'/admin/clic
       `SELECT a.key, a.platform, COUNT(e.id) AS clicks,
               string_agg(DISTINCT e.source, ', ') AS sources
          FROM affiliate_links a
-         LEFT JOIN click_events e ON e.link_key = a.key AND e.created_at > ${since}
+         LEFT JOIN click_events e ON e.link_key = a.key AND NOT e.suspect AND e.created_at > ${since}
         GROUP BY a.key, a.platform ORDER BY 3 DESC, 1`,
     ),
+    pool.query<{ n: string }>(`SELECT COUNT(*) AS n FROM click_events WHERE suspect AND created_at > ${since}`),
   ]);
 
   const link = (d: string, cat: string) => `/admin/clics?d=${d}${cat ? `&cat=${cat}` : ''}`;
@@ -73,7 +74,9 @@ export default async function ClicsPage({ searchParams }: PageProps<'/admin/clic
       <main className="max-w-7xl mx-auto px-4 py-8 space-y-6">
         <p className="text-sm text-gray-600">
           Lo que registra /go/: cada botón de salida de una ficha (Booking, WhatsApp, web…) y cada vista de ficha. Sin
-          cookies ni datos personales; los bots conocidos no cuentan.
+          cookies ni datos personales; los bots conocidos no cuentan. Tampoco los clics que llegan sin la marca que
+          pone el JavaScript de la página (rastreadores que solo leen el HTML): en este periodo,{' '}
+          <strong>{suspects.rows[0]?.n ?? 0}</strong> descartados, que además salieron sin afiliado.
         </p>
 
         <nav className="flex flex-wrap gap-2 text-sm">

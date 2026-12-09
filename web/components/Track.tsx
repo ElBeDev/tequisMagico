@@ -7,7 +7,9 @@ import { beaconUrl } from '@/lib/go';
 // Avisos a /go/ que no son redirecciones: la vista de una ficha y los enlaces tel:/mailto:.
 // sendBeacon no espera respuesta ni bloquea la navegación; sin cookies ni datos personales.
 
-function send(url: string) {
+// La misma marca que GO_STAMP (app/[lang]/layout.tsx): sin ella, el panel lo toma por un bot.
+function send(raw: string) {
+  const url = `${raw}&h=${Date.now().toString(36)}`;
   try {
     if (navigator.sendBeacon) navigator.sendBeacon(url);
     else void fetch(url, { method: 'POST', keepalive: true });

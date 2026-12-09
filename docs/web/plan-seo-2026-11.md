@@ -343,3 +343,39 @@ Datos del 3 nov al 1 dic (`gsc-report.mjs` y consultas `query × page`): 14,031 
 | E2 | ⬜ Canal de WhatsApp |
 
 Medir el 9 y el 16 dic: posición de las búsquedas de traslado en inglés (hoy 53–90) y de "hoteles con alberca" (hoy 11.7).
+
+## 9. Revisión general del 4 de diciembre de 2026
+
+Todas las herramientas: Search Console (`gsc-report.mjs --inspect`), PageSpeed (`psi-report.mjs --runs 3`, detalle en `plan-rendimiento-2026-11.md`), Umami, `click_events` y los logs de Caddy.
+
+**Search Console (5 nov – 2 dic):** 15,580 apariciones y 175 clics (el periodo anterior, cuando el sitio arrancaba: 107 y 2). CTR 1.1 %, posición 11.1; celular 8.5, escritorio 20.8. Las 26 URLs clave están indexadas con nuestra canónica. Sitemap con 1,464 URLs y 0 errores. Lo que más trae: Villa Navideña (881 apariciones, 32 clics, posición 4.9) y `/eventos` (CTR 5.1 %). `/lugares/hospedaje/con-alberca`: 601 apariciones, 0 clics, posición 11.6, rastreada por última vez el 11 nov (lo mismo `/pet-friendly`, `/con-jacuzzi`, `/guias/navidad`): sigue pendiente S4 (solicitar indexación).
+
+**Umami (2–4 dic, 3 días):** 37 visitantes, 120 páginas vistas; 65 % celular, casi todo México (Querétaro, San Juan del Río, CDMX, Guadalajara). Llegan directo (25, aquí cuentan las pruebas del dueño) o de Google (17). Ninguno de Bing, ChatGPT ni redes todavía. Un evento `compartir`.
+
+**Clics de salida (`click_events`): la mayoría son de un bot.** Desde el 2 dic pasaron de ~5 a ~80 al día, sobre todo a Expedia, Booking y Vrbo desde `/con-alberca-climatizada`, `/en/…/with-heated-pool` y `/con-pozas-privadas`. Umami no registra ni una visita a esas páginas. En Caddy, los 68 "clics" de esas tres páginas vienen de **68 IPs distintas** (India, Brasil, Marruecos, Rusia, Taiwán…), cada una con **una sola petición** (el `/go/`, con `Referer` falso y User-Agent de Chrome o Firefox de escritorio), sin haber cargado la página ni su JavaScript. Es una red de proxies residenciales que ignora `robots.txt` y que `isBot` no puede detectar. Con IPs que sí cargaron alguna página: 1–4 clics reales al día. Riesgo: las plataformas de afiliados (CJ con Expedia y Vrbo, Booking) pueden marcar tráfico inválido. Pendiente decidir el filtro (p. ej. contar el clic solo si llega con una cookie o un parámetro firmado que pone la página al cargar, o validar con el POST de `Track.tsx`).
+
+**Rastreadores (Caddy, 77 h):** OAI-SearchBot hizo 17,645 peticiones (el índice de búsqueda de ChatGPT nos está leyendo completo) y hubo 78 visitas de ChatGPT-User (gente que le pidió a ChatGPT abrir una página nuestra). meta-webindexer 3,090, Googlebot 730, **bingbot solo 46**: Bing sigue casi sin rastrear tras el sitemap del 2 dic. Casi todas las peticiones de OAI-SearchBot y Meta son `?_rsc=` (prefetch de Next).
+
+**Servidor:** 29 días arriba, carga 0.4, 2.6 GB de RAM libres, disco al 27 %, cinco servicios activos y ningún 5xx en el último log. Tiempos de Caddy para páginas: mediana 67 ms, p90 316 ms; imágenes: mediana 19 ms, p99 5.9 s (las AVIF nuevas que se generan la primera vez).
+
+## 10. Revisión del 8 de diciembre de 2026
+
+Fuentes: `gsc-report.mjs` (28 y 7 días), Umami (base `umami`), `click_events` y el log de Caddy (21 nov – 8 dic).
+
+**Search Console (9 nov – 6 dic):** 19,148 apariciones y 207 clics (periodo anterior: 833 y 10). CTR 1.1 %, posición 11.5; celular 8.6, escritorio 21.7. **Semana 30 nov – 6 dic contra la anterior:** 6,804 contra 5,296 apariciones (+28 %), pero 66 contra 75 clics y posición 13.1 contra 9.9. La posición baja porque entraron muchas apariciones de `/en/transfers` en la posición 42–52 (búsquedas "shuttle from mexico city to tequisquiapan"): suman apariciones sin clics. Villa Navideña sigue siendo lo que más trae (1,219 apariciones, 41 clics, posición 5.1).
+
+**Metas del 7 dic (§3), no se cumplieron:** CTR del sitio 1.1 % (meta ≥ 2 %). `/lugares/hospedaje/con-alberca`: 721 apariciones, 0 clics, posición 11.6 (meta ≥ 3 clics). Las búsquedas de traslado en inglés subieron de 53–90 a 46–52, todavía lejos de la primera página.
+
+**Umami (2–8 dic):** 309 páginas vistas y ~135 visitantes; el 8 dic fue el mejor día (94 vistas, 38 visitantes). Unos 27 visitantes de Singapur y Beijing con `zh-CN` son casi seguro bots. Del resto: México (Querétaro, Guadalajara, San Juan del Río, CDMX), 58 % celular. Llegan directo (85) o de Google (60). **ChatGPT ya manda gente:** 12 visitas con `utm_source=chatgpt.com` (antes, 0). Lo más visto: portada, Balneario La Vega, Villa Navideña, guía de Navidad, hospedaje y Año Nuevo en la Plaza. Eventos: `compartir` 7, `cerca-de-mi` 4.
+
+**Clics de salida:** `click_events` tiene 397 clics y 139 vistas (29 nov – 8 dic), pero el filtro del bot (§9) **sigue sin ponerse**. Del log de Caddy: de 633 peticiones a `/go/`, 78 son del dueño (la IP que entra al panel) y 41 de 29 IPs que cargaron alguna página antes; de esas, unas 10 IPs `62.109.14x` del 6 dic con 1–4 páginas cada una se ven sospechosas. Clics de visitantes reales (IPs mexicanas, casi todas): ~25 en 10 días, unos 3–4 a Booking, 2–3 a Expedia, 3 a Civitatis, 5 a Maps, 4 a WhatsApp, y el resto a webs y redes de los negocios. El reporte del panel cuenta unas 15 veces más de lo real.
+
+**Hecho el 8 dic:**
+- Filtro del bot en `/go/` en producción e historial corregido (detalle en `docs/negocio/fase1-monetizacion-avance.md`). El panel ya cuenta solo los clics reales.
+- S4: se pidió la indexación de `/lugares/hospedaje/con-alberca`, `/lugares/hospedaje/con-alberca-climatizada`, `/guias/navidad`, `/en/transfers` y `/en/travel-tips`. Las cinco ya estaban indexadas; la petición es para que Google vuelva a leerlas.
+- Páginas de alberca (ES y EN): un resumen arriba con las cifras del listado ("47 hospedajes con alberca: 10 con alberca climatizada, 3 techada, 24 en el centro y 8 cabañas o glamping") y preguntas frecuentes por climatizada, techada, centro, cabañas, mascotas y familias, con nombres solo de lugares confirmados (`poolFacts` en `app/[lang]/lugares/[categoria]/[tipo]/page.tsx`). Son las variantes que la gente busca: "hoteles con alberca climatizada", "hoteles tequisquiapan centro", "hotel pet friendly", "cabañas con alberca".
+- La guía de Navidad (ES y EN) enlaza los hoteles con alberca climatizada, con la mínima de diciembre (5.6 °C).
+- S5: borrador del correo a medios en [`prensa-navidad-2026-12.md`](prensa-navidad-2026-12.md). Falta que el dueño lo mande antes del 13 dic.
+
+**Medir el 15 y el 22 dic:** la posición de "hoteles con alberca" (hoy 11.6) y de sus variantes, y los clics de la página. Con el filtro puesto, los clics de salida del panel ya sirven para comparar semana contra semana.
+

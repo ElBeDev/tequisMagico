@@ -249,6 +249,7 @@ export const GUIDES_EN: Guide[] = [
         paragraphs: [
           'For the Villa, it’s easiest to stay downtown and get around on foot. In 2025 the Villa took over Plaza Miguel Hidalgo, Plaza Santa Cecilia and Parque La Pila, and the hotels below are less than 350 meters from the main plaza. All of them have confirmed details.',
           'For New Year’s Eve and the December weekends, book ahead. There are more options in [hotels downtown](/lugares/hospedaje/en-el-centro) and [all places to stay](/lugares/hospedaje).',
+          'December nights are cold (the average low is 5.6 °C, 42 °F): if you want to swim, look at the [hotels with a heated pool](/lugares/hospedaje/con-alberca-climatizada) or [all the ones with a pool](/lugares/hospedaje/con-alberca).',
         ],
         places: ['Hotel La Plaza de Tequisquiapan', 'Suites Poza Real', 'Hotel Boutique Bello Atardecer', 'Posada del Virrey', 'Hotel Las Delicias', 'Hotel Boutique La Granja', 'Hotel Casa de Vino', 'Matian Hotel Boutique', 'Hotel Sauces'],
         links: [{ key: 'expedia-tequis-en', platform: 'expedia', label: 'All Tequis hotels on Expedia' }],

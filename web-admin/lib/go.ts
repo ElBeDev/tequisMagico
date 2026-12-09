@@ -68,6 +68,22 @@ export function isBot(userAgent: string | null): boolean {
   return !userAgent || BOT_RE.test(userAgent);
 }
 
+const DAY_MS = 86_400_000;
+
+/** ¿El clic viene de una persona en la web o en la app? La web le agrega ?h=<Date.now() en base 36> a
+ *  cada enlace /go/ con JavaScript justo al tocarlo (GO_STAMP en web/app/[lang]/layout.tsx; los
+ *  avisos de Track.tsx también la llevan). Un rastreador que solo lee el HTML pide el enlace sin ella:
+ *  así se detecta el que inflaba los clics desde el 2 dic 2026 (IPs rotativas, User-Agent normal), que
+ *  isBot no puede ver. La app arma sus enlaces en Swift y va con p=app. Margen amplio para relojes
+ *  desajustados y pestañas abiertas días. */
+export function isGenuine(search: URLSearchParams, now = Date.now()): boolean {
+  if (search.get('p') === 'app') return true;
+  const h = search.get('h') ?? '';
+  if (!/^[0-9a-z]{6,12}$/.test(h)) return false;
+  const t = parseInt(h, 36);
+  return t > now - 30 * DAY_MS && t < now + DAY_MS;
+}
+
 // Fechas del viaje (selector de la ficha de hospedaje): ?ci=AAAA-MM-DD&co=AAAA-MM-DD&ad=2. Booking solo
 // paga si la persona reserva en la misma sesión; con fechas, el enlace cae directo en la disponibilidad.
 // No se guardan en click_events.

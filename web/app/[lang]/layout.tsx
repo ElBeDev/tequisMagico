@@ -54,6 +54,12 @@ export const viewport: Viewport = {
 // animado (evita el parpadeo). Si en 4 s las animaciones no arrancaron, lo muestra todo.
 const MOTION_SCRIPT = `(function(){var d=document.documentElement;if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('motion');setTimeout(function(){if(!d.classList.contains('motion-ready'))d.classList.remove('motion')},4000)})()`;
 
+// Marca cada enlace a /go/ con ?h=<hora en base 36> justo antes de abrirlo (toque, clic, clic central,
+// menú contextual o foco con teclado). El panel solo cuenta, y solo pone el afiliado, a los clics que la
+// traen: un rastreador que lee el HTML pide el enlace sin ella (web-admin/lib/go.ts, isGenuine).
+// Va en <head> y no en un componente para que funcione aunque se toque antes de que cargue React.
+const GO_STAMP = `(function(){function s(e){var t=e.target;var a=t&&t.closest&&t.closest('a[href*="/go/"]');if(!a)return;try{var u=new URL(a.href,location.href);if(u.pathname.indexOf('/go/')!==0||u.searchParams.has('h'))return;u.searchParams.set('h',Date.now().toString(36));a.href=u.toString()}catch(_){}}['pointerdown','touchstart','focusin','click','auxclick','contextmenu'].forEach(function(n){document.addEventListener(n,s,{capture:true,passive:true})})})()`;
+
 const FOOTER_LINKS = (lang: Lang) => {
   const L = (es: string, en: string) => (lang === "en" ? en : es);
   return [
@@ -111,6 +117,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     <html lang={LOCALE[lang]} className={`${outfit.variable} ${gilda.variable} h-full antialiased`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: MOTION_SCRIPT }} />
+        <script dangerouslySetInnerHTML={{ __html: GO_STAMP }} />
         {/* Analítica propia sin cookies (Umami en nuestro VPS, docs/web/analitica.md). data-domains: solo
             cuenta en tequismagico.com (no en local). Respeta "No rastrear". Los botones con
             data-umami-event se cuentan como eventos. */}
