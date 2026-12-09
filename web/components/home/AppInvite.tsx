@@ -24,6 +24,11 @@ const COPY = {
     soon: 'Muy pronto en el App Store, para iPhone.',
     about: 'Conocer la app',
     trip: 'Ver mi viaje',
+    shots: {
+      home: 'Pantalla de inicio de la app Tequis Mágico',
+      map: 'Mapa de lugares en la app Tequis Mágico',
+      trip: 'Mi viaje en la app Tequis Mágico',
+    },
   },
   en: {
     title: 'Tequis in your pocket',
@@ -36,6 +41,11 @@ const COPY = {
     soon: 'Coming soon to the App Store, for iPhone.',
     about: 'About the app',
     trip: 'See my trip',
+    shots: {
+      home: 'Home screen of the Tequis Mágico app',
+      map: 'Map of places in the Tequis Mágico app',
+      trip: 'My trip in the Tequis Mágico app',
+    },
   },
 };
 
@@ -45,12 +55,12 @@ const COPY = {
  * lleva esquinas redondeadas aunque las fotos del sitio vayan rectas o en arco.
  * El parallax va afuera y el revelado adentro: los dos animan `transform`.
  */
-function Phone({ src, speed, className }: { src: string; speed: string; className: string }) {
+function Phone({ src, alt, speed, className }: { src: string; alt: string; speed: string; className: string }) {
   return (
     <div data-parallax={speed} className={`absolute ${className}`}>
       <div data-reveal="up" className="rounded-[14.5%/6.7%] bg-ink p-[3.4%]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={src} alt="" width={600} height={1304} loading="lazy" decoding="async" className="block h-auto w-full rounded-[12%/5.5%]" />
+        <img src={src} alt={alt} width={600} height={1304} loading="lazy" decoding="async" className="block h-auto w-full rounded-[12%/5.5%]" />
       </div>
     </div>
   );
@@ -85,9 +95,9 @@ export default function AppInvite({ lang }: { lang: Lang }) {
 
         {/* En celular los teléfonos salen por abajo: la sección los corta (overflow-hidden). */}
         <div aria-hidden className="relative mx-auto aspect-[5/6] w-full max-w-[30rem] lg:aspect-auto lg:max-w-[42rem] lg:self-stretch">
-          <Phone src={SHOTS.map} speed="-0.16" className="left-[-10%] top-[22%] w-[46%] lg:left-[-8%] lg:top-[32%] lg:w-[38%]" />
-          <Phone src={SHOTS.trip} speed="0.2" className="right-[-10%] top-[14%] w-[46%] lg:right-[-8%] lg:top-[23%] lg:w-[38%]" />
-          <Phone src={SHOTS.home} speed="0.06" className="left-[22%] top-0 z-10 w-[56%] lg:left-[28%] lg:top-[11%] lg:w-[44%]" />
+          <Phone src={SHOTS.map} alt={t.shots.map} speed="-0.16" className="left-[-10%] top-[22%] w-[46%] lg:left-[-8%] lg:top-[32%] lg:w-[38%]" />
+          <Phone src={SHOTS.trip} alt={t.shots.trip} speed="0.2" className="right-[-10%] top-[14%] w-[46%] lg:right-[-8%] lg:top-[23%] lg:w-[38%]" />
+          <Phone src={SHOTS.home} alt={t.shots.home} speed="0.06" className="left-[22%] top-0 z-10 w-[56%] lg:left-[28%] lg:top-[11%] lg:w-[44%]" />
         </div>
       </div>
     </section>

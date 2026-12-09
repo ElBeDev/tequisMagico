@@ -172,3 +172,25 @@ Accesibilidad, prácticas y SEO: 100 en las nueve páginas, en celular y escrito
 - **Salto de diseño en `/en`, sin reproducir.** En la medición final, la portada en inglés dio CLS 0.141 en celular (antes 0). Doce mediciones nuevas de las dos portadas dieron 0 las doce, así que no se supo qué elemento se movió. Posible explicación, sin comprobar: el fundido de `<main>` ocultaba la página justo cuando llega la tipografía, y los saltos de algo oculto no cuentan. Si vuelve a salir en un `--runs 3`, el aviso "culpables de CLS" del reporte dice qué elemento es.
 - **Calidad y formato de las fotos** (AVIF, calidad menor a 75): es lo que más peso quitaría en los listados en celular. Requiere medir cuánto tarda el VPS en codificar.
 - **Medir de nuevo el 7 de diciembre de 2026**, junto con la medición SEO, con `node deploy/psi-report.mjs --mobile --runs 3`.
+
+### Medición del 4 dic 2026
+
+`node deploy/psi-report.mjs --runs 3` (mediana de tres, celular y escritorio). Escritorio: 97–100 en las ocho páginas. Accesibilidad, prácticas y SEO: 100 en todas.
+
+**Celular, contra la medición del 26 nov (P6 de `plan-seo-2026-11.md`) y la de la tarea 11:**
+
+| Página | 26 nov | 4 dic | LCP 4 dic | TBT 4 dic | Peso 4 dic |
+|---|---|---|---|---|---|
+| `/` | 98 | 94 | 1.4 s | 151 ms | 788 kB |
+| `/lugares/hospedaje` | 97 | **87** | 1.9 s | **355 ms** | 1036 kB |
+| `/lugares/hospedaje/con-alberca` | 97 | 91 | 3.1 s | 225 ms | 913 kB |
+| `/lugar/plaza-miguel-hidalgo` | 95 | **89** | 3.5 s | 129 ms | 684 kB |
+| `/guias/balnearios` | 88 (tarea 11) | 92 | 3.2 s | 121 ms | 504 kB |
+| `/guia-practica` | 97 (tarea 11) | **86** | 3.7 s | 56 ms | 492 kB |
+| `/eventos` | 100 (tarea 11) | 97 | 1.2 s | 2 ms | 473 kB |
+| `/en` | 93 (tarea 11) | 94 | 2.0 s | 125 ms | 791 kB |
+
+**Lectura:**
+- Bajó 4 a 11 puntos en celular desde el 26 nov, sin salir de "bueno" salvo en tres páginas (86–89). El peso no subió: no son las fotos.
+- En la Plaza y la guía práctica la foto LCP baja en menos de 0.1 s, pero tarda 1.1–2.1 s en pintarse ("retraso de renderizado"): espera al CSS que bloquea (300–410 ms) y al hilo principal. En `/lugares/hospedaje` el hilo principal trabaja 3.1 s (TBT 355 ms).
+- Entre el 26 nov y hoy entraron: Umami, botones de compartir, clima, "Lo más buscado" en la portada, "Dónde dormir cerca" y los botones de plataformas. Falta saber cuál pesa: medir con `--runs 3` una ficha y `/lugares/hospedaje` con el panel Performance de Chrome antes de cambiar nada.

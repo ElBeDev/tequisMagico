@@ -97,7 +97,7 @@ export default function Activities({ items, lang }: { items: Activity[]; lang: L
           {items.map((a, i) => (
             <div key={a.title} data-act-img={i} className="absolute inset-0 overflow-hidden" style={{ zIndex: i === 0 ? 2 : 0 }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img {...photoAttrs(a.image, '(min-width: 1024px) 50vw, 100vw')} alt={i === index ? a.title : ''} loading="lazy" className="size-full object-cover" />
+              <img {...photoAttrs(a.image, '(min-width: 1024px) 50vw, 100vw')} alt={a.title} loading="lazy" className="size-full object-cover" />
             </div>
           ))}
         </div>

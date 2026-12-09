@@ -34,6 +34,14 @@ No repite lo que ya está hecho ni lo que ya está en [`plan-seo-2026-11.md`](pl
 - Cuando haya páginas indexadas, revisar el reporte **AI Performance** de Bing (beta desde feb 2026): dice cuántas veces nos cita Copilot y con qué búsquedas. Es el único reporte gratis de citas en IA que existe.
 - Bing marcó en la portada **45 imágenes con `alt` vacío**. Ver B4.
 
+**Revisión del 6 dic 2026:**
+- **La portada ya está indexada** ("Indexed successfully", inspección en vivo). `site:tequismagico.com` en Bing da **2 resultados** (`/lugares/gastronomia/restaurantes` y `/lugar/las-brasas`); antes, 0.
+- Sitemap procesado el 2 dic sin errores: 440 URLs descubiertas (880 contando el `sitemap.xml` conocido dos veces). Site Explorer sigue con datos viejos (última visita de julio 2026): no sirve todavía para medir.
+- bingbot sigue rastreando poco (Caddy): 40 peticiones el 2 dic y 4–6 al día del 3 al 6. Bing va lento, pero avanza.
+- Se enviaron **otras 100 URLs** (las del sitemap con más apariciones en Google que faltaban: traslados en inglés, restaurantes, spas, cabañas, fichas de hoteles y restaurantes…). Van 200 de 444.
+- La inspección de la portada bajó de 45 a **15 imágenes sin `alt`**: las de la sección de actividades (solo la visible lo llevaba), las fotos que siguen al cursor en "BigWords" y las tres capturas de la app. Ya lo llevan todas (`Activities.tsx`, `BigWords.tsx`, `AppInvite.tsx`); solo quedan los cuatro logos, que van con `alt=""` porque el enlace ya lleva el nombre.
+- Siguiente: otras 100 URLs (quedan 244, sobre todo fichas en inglés) y revisar el 9 dic `site:` y AI Performance.
+
 ## 3. Propuestas, en orden de impacto
 
 Esfuerzo: S = horas, M = un día, L = varios días. "Código" lo hace Claude; "Dueño", el dueño.
@@ -114,9 +122,28 @@ El dueño dijo "haz todo". Para "Quiénes somos" pidió usar lo mismo que se man
 | B1 Umami | ✅ Instalado y contando. **Falta que el dueño cambie la contraseña de fábrica** para abrir el tablero | [`analitica.md`](analitica.md) |
 | B2 Compartir | ✅ Menú del celular (o copiar enlace en escritorio) y "Mandar por WhatsApp" en fichas, guías, eventos y "Este fin de semana" | `web/components/ShareButtons.tsx` |
 | B3 Mi viaje compartible | ✅ Enlace `/mi-viaje?v=p.1a2b3c4d,…` (prefijos de 8 caracteres del id), aviso "Te compartieron este viaje" con "Guardar en mi viaje", e Imprimir (CSS de impresión sin menú, pie ni mapa) | `web/components/TripPlanner.tsx`, `web/app/globals.css` |
-| B4 `alt` | ✅ Tarjetas, renglones, rutas, mega menú y portada con el nombre del lugar. Se quedan con `alt=""` el logo, las capturas de la app y las fotos decorativas ocultas para lectores de pantalla | Varios |
+| B4 `alt` | ✅ Tarjetas, renglones, rutas, mega menú y portada con el nombre del lugar. Se quedan con `alt=""` solo el logo; desde el 6 dic también llevan `alt` las capturas de la app, todas las fotos de actividades y las que siguen al cursor | Varios |
 | B5 Calendario | ✅ "Agregar a mi calendario": `.ics` en `/evento/<slug>/calendario` (sin extensión: `proxy.ts` no reescribe rutas con extensión) y Google Calendar | `web/components/AddToCalendar.tsx`, `web/app/[lang]/evento/[slug]/calendario/route.ts` |
 | B6 Cerca de ti, abierto ahora | ✅ En `/mapa`: los 12 más cercanos a la plaza o a la ubicación de la persona (solo en su navegador), filtro de tipo y "abierto ahora" | `web/components/NearbyNow.tsx` |
 | B7 Clima | ✅ Pronóstico de MET Norway (caché de 1 h, crédito CC BY 4.0) en la guía de clima, la guía práctica y "Este fin de semana" | `web/lib/weather.ts`, `web/components/Weather.tsx` |
-| Bing | ✅ Sitemap y 100 URLs enviados (§2). ⬜ Enviar otras 100 al día y revisar en 2–3 días | Bing Webmaster Tools |
+| Bing | ✅ Sitemap y 100 URLs enviados (§2). ✅ 6 dic: portada indexada, 2 páginas en `site:`, otras 100 URLs (200 de 444). ⬜ Seguir con 100 al día | Bing Webmaster Tools |
 | A6, A7, A9, C1–C3 | ⬜ Dependen del dueño (medios, Search Console de redes, Pinterest, WhatsApp, Reels) | — |
+
+## 6. Revisión del 4 dic 2026: qué sigue para llegar a más gente
+
+El dueño pidió llegar a más gente y "ser los número 1 en todos los buscadores". Sale de la revisión general del 4 dic ([plan SEO §9](plan-seo-2026-11.md)). Casi todo lo que se puede hacer dentro del sitio ya está hecho (§5). Lo que frena el crecimiento ahora está **fuera** del sitio.
+
+**Meta realista:**
+- **Número 1 en cientos de búsquedas concretas:** eventos, "hoteles con alberca", "pet friendly", "balnearios", "cómo llegar". Ya estamos en la posición 3–12 en muchas.
+- **Primera página en las grandes** ("que hacer en tequisquiapan", hoy 27; "hoteles en tequisquiapan", 14–25; "tequisquiapan", 21–61): pide autoridad, es decir enlaces de otros sitios. Tarda de 6 a 12 meses.
+- **Ser los primeros en "tequisquiapan" a secas** es difícil: compiten Wikipedia, el municipio, TripAdvisor y México Desconocido.
+
+| # | Palanca | Por qué (dato del 4 dic) | Quién |
+|---|---|---|---|
+| G1 | **Enlaces de otros sitios** (A6): sello "Encuéntranos en Tequis Mágico" para los 133 negocios confirmados, medios de Querétaro con la guía de Navidad antes del 13 dic, municipio y tequis.travel, blogs de viaje | Sin enlaces, escritorio se queda en posición 20.8 y las búsquedas grandes en 20–60 | Dueño manda; Claude redacta y hace el sello |
+| G2 | **Que hagan clic los que ya nos ven:** títulos y descripciones de las páginas en posición 5–10 con 0 clics (mercados 180 apariciones, compras, jacuzzi, románticos, fichas de restaurantes): horario, "abierto hoy", precio, número de opciones | 15,580 apariciones y 1.1 % de CTR. Pasar al 3 % triplica las visitas sin subir de posición | Código |
+| G3 | **Que Google vuelva a pasar:** solicitar indexación (S4) y más enlaces internos a las páginas de hospedaje que no rastrea desde el 11 nov | "Con alberca" tiene 601 apariciones y está en la posición 11.6, justo antes de la primera página | Dueño (S4) + Código |
+| G4 | **Calendario lleno y publicado antes:** Reyes, Candelaria, Feria del Queso y el Vino 2027 (la página tiene que existir en marzo), Festival del Globo 2027 (ya en la posición 7 con 61 búsquedas) | Los eventos son lo que mejor convierte, y después del 6 ene el calendario queda vacío | Datos + Código |
+| G5 | **Bing y ChatGPT:** mandar 100 URLs al día a Bing (o automatizarlo con una llave del API de Bing Webmaster) | bingbot hizo 46 peticiones en 3 días. OAI-SearchBot ya nos lee completo (17,645 peticiones) | Dueño (llave) + Código |
+| G6 | **Canales propios** (C1–C3): canal de WhatsApp con "Este fin de semana" cada jueves; Reels de temporada; grupos de Facebook de Tequis y Querétaro | Umami: 0 visitas de redes. No depender solo de Google | Dueño |
+| G7 | **Recuperar la velocidad en celular** (87–89 en hoteles, Plaza y guía práctica; ver `plan-rendimiento-2026-11.md`) | Es secundario para la posición, pero ayuda en celular, que es el 65 % de las visitas | Código |
