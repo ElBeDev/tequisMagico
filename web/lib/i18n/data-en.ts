@@ -1045,8 +1045,8 @@ export const EVENTS_EN: Record<string, EventEn> = {
   },
   'fce52c67-31b7-4cee-9aaa-c46bd904e382': { // Villa Navideña
     title: 'Christmas Village (Villa Navideña)',
-    shortDescription: 'Wicker figures and a free carousel',
-    fullDescription: "Christmas village with wicker figures made by Tequis artisans, local producers, cultural and music events and a free two-story carousel. From December 13, 2026 to January 6, 2027. In 2025 it was set up on Plaza Santa Cecilia, Plaza Miguel Hidalgo and Parque La Pila.",
+    shortDescription: 'Free ice rink, carousel and snowfalls',
+    fullDescription: "The town's Christmas village, in Plaza Miguel Hidalgo and Parque La Pila, from December 13, 2026 to January 6, 2027, open every day from noon to 10 p.m. A free ice rink and two-story carousel (Monday to Thursday 3 to 10 p.m.; Friday to Sunday 2 to 11 p.m.), artificial snowfalls every night from 7 p.m. and more than 50 local vendors and producers. It opens on Sunday the 13th at 8 p.m. in Plaza Miguel Hidalgo.",
     locationName: 'Downtown Tequisquiapan',
     organizerName: 'Municipality of Tequisquiapan',
   },

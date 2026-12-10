@@ -221,15 +221,15 @@ export const GUIDES_EN: Guide[] = [
     heroTitle: 'Christmas and New Year',
     lead: 'The Villa Navideña, the parade, the posadas and the night of the 31st.',
     description:
-      'What to do in Tequisquiapan at Christmas and New Year 2026-27: Villa Navideña from December 13 to January 6, the parade on the 18th, posadas and Three Kings Day.',
+      'What to do in Tequisquiapan at Christmas and New Year 2026-27: Villa Navideña from December 13 to January 6, with a free ice rink, the parade on the 18th, posadas and Three Kings Day.',
     searchSubtitle: 'December and January, 2026-27 season',
     photo: PHOTOS.parroquiaNoche,
     photoAlt: 'The parish church of Tequisquiapan lit up at night',
-    updated: 'November 2026',
-    updatedISO: '2026-11-10',
+    updated: 'December 2026',
+    updatedISO: '2026-12-09',
     intro: [
       'In December, the season revolves around the Villa Navideña, the Christmas village the town puts on free of charge. In 2026 it runs from December 13 to January 6.',
-      'As of November 10, only two dates had been announced: the Villa’s and that of the Christmas parade on December 18. For the rest, here is how it went in 2025, as a guide rather than a promise.',
+      'On December 7 the town announced the Villa’s venues and hours, and the Christmas parade is on December 18. Concerts, posadas and New Year’s Eve have not been announced yet: for those, here is how it went in 2025, as a guide rather than a promise.',
     ],
     sections: [
       {
@@ -237,7 +237,8 @@ export const GUIDES_EN: Guide[] = [
         title: 'The Villa Navideña',
         paragraphs: [
           'The [Villa Navideña](/en/event/villa-navidena) opens on Sunday, December 13, 2026, and closes on January 6, 2027. It repeats the 2025 theme, Mexican products: local producers sell their goods and there is a two-story carousel, also free. According to the municipality, 700,000 people visited it in 2025, and at FITUR 2026 it was recognized as the Best Christmas Village in Mexico 2025.',
-          'The 2026 venues have not been announced yet. In 2025 it took over Plaza Miguel Hidalgo, Plaza Santa Cecilia, Parque La Pila and the Auditorio Municipal. The main square had the carousel, a Christmas market of local producers and the “Manitas en acción” workshops, and every night there were “snowfalls”: artificial snow with projections, in several shows between 7 and 10 p.m.',
+          'In 2026 it is in Plaza Miguel Hidalgo and Parque La Pila, open every day from noon to 10 p.m. This year it has an ice rink, free like the carousel: both run Monday to Thursday from 3 to 10 p.m., and Friday to Sunday from 2 to 11 p.m. There are more than 50 vendors and producers, according to the town’s tourism secretary, Iván Reséndiz Guerrero.',
+          'The “snowfalls” (artificial snow) happen every night: Monday to Thursday at 7, 8, 9 and 10 p.m., and Friday to Sunday every half hour from 7 to 10 p.m. In 2025 the main square also had a Christmas market of local producers and the “Manitas en acción” workshops.',
         ],
         places: ['Plaza Miguel Hidalgo', 'Parque La Pila'],
         photo: PHOTOS.quiosco,
@@ -258,8 +259,8 @@ export const GUIDES_EN: Guide[] = [
         id: 'encendido',
         title: 'Lighting the tree',
         paragraphs: [
-          'The Villa opens with the lighting of a handcrafted tree in Plaza Miguel Hidalgo. In 2024 it was made of basketry: some 500 pieces woven by about 35 artisan families, with fireworks after the lighting.',
-          'In both 2024 and 2025 the tree was lit on December 14; in 2025, at 8 p.m. The 2026 date has not been published. Since the Villa opens on Sunday the 13th, that is the likely day.',
+          'In 2026, the opening and lighting are on Sunday, December 13, at 8 p.m., in Plaza Miguel Hidalgo.',
+          'In both 2024 and 2025 the lighting was on December 14, with a handcrafted tree in the same square. In 2024 it was made of basketry: some 500 pieces woven by about 35 artisan families, with fireworks after the lighting.',
         ],
         photo: PHOTOS.artesanias,
         photoAlt: 'Crafts from Tequisquiapan',
@@ -269,7 +270,7 @@ export const GUIDES_EN: Guide[] = [
         title: 'Christmas parade',
         paragraphs: [
           'On Friday, December 18, 2026, at 7 p.m., the Festival Alegría parade comes through Tequis. Festival Alegría is the state’s Christmas festival, and this year it runs from November 28 to January 6. The route follows Avenida Juárez to Calle Francisco Martínez Elías, and it is free.',
-          'Tequis closes the state’s round of parades, which starts on December 9 in San Juan del Río. What the town will not have this year is an ice rink: the state calendar only puts them in San Juan del Río, from November 28 to December 12, and in Corregidora, from December 17 to 31.',
+          'Tequis closes the state’s round of parades, which starts on December 9 in San Juan del Río. The state calendar puts its ice rinks in San Juan del Río, from November 28 to December 12, and in Corregidora, from December 17 to 31; Tequis has its own, free, at the Villa Navideña.',
         ],
       },
       {
@@ -316,10 +317,13 @@ export const GUIDES_EN: Guide[] = [
         paragraphs: [
           'December is also the season of patron saint fiestas in the communities. According to the municipal calendar, the Virgin of Guadalupe is celebrated from December 10 to 14 in La Tortuga, Fuentezuelas, La Laja, Hacienda Grande and Bordo Blanco; the Niño Dios from the 23rd to the 27th in Santillán; and San Juan Evangelista on the 25th and 26th in the Barrio de San Juan.',
         ],
-        tip: 'Venues and times for 2026 have not been announced yet: check them in the [events calendar](/en/events) before you go. If you are going in early January, also check that the Villa is still open, because its closing date can change.',
+        tip: 'Concerts, posadas and local fiestas for 2026 have not been announced yet: check them in the [events calendar](/en/events) before you go. If you are going in early January, also check that the Villa is still open, because its closing date can change.',
       },
     ],
     sources: [
+      { label: 'AlertaQro: 2026 Villa Navideña hours (December 2026)', url: 'https://www.alertaqronoticias.com/2026/12/07/encenderan-la-villa-navidena-de-tequisquiapan-este-domingo-conoce-horarios-y-atractivos/' },
+      { label: 'Al Minuto: 2026 Villa Navideña and snowfall times (December 2026)', url: 'https://www.alminutonoticias.com.mx/tequisquiapan/tequisquiapan-abre-villa-navidena-del-13-de-diciembre-al-6-de-enero/2026/12/07/' },
+      { label: 'Amanecer: free ice rink (December 2026)', url: 'https://amanecerqro.com/villa-navidena-tequisquiapan-2026/' },
       { label: 'AlertaQro: the Villa Navideña returns (November 2026)', url: 'https://www.alertaqronoticias.com/2026/11/09/volvera-la-villa-navidena-a-tequisquiapan-en-diciembre/' },
       { label: 'AlertaQro: Festival Alegría 2026', url: 'https://www.alertaqronoticias.com/2026/11/04/desfiles-pistas-de-hielo-y-un-pino-monumental-vuelve-el-festival-alegria/' },
       { label: 'Tiempo Libre Querétaro: Festival Alegría 2026 calendar', url: 'https://tiempolibreqro.com/anuncian-el-calendario-del-festival-alegria-2026-desfiles-pistas-de-hielo-y-pino-monumental-en-queretaro/' },
@@ -950,7 +954,7 @@ export const GUIDES_EN: Guide[] = [
         id: 'fiestas',
         title: 'Free festivals',
         paragraphs: [
-          'In May and June, the Festival Internacional del Arte, Queso y Vino (International Art, Cheese and Wine Festival) has free admission; for the 2026 tastings you had to register online in advance. In late July or August, the Expo Cactus fills Parque La Pila with plants from the semi-desert, also free. And in December, the Villa Navideña, which in 2026 runs from December 13 to January 6, has a free carousel.',
+          'In May and June, the Festival Internacional del Arte, Queso y Vino (International Art, Cheese and Wine Festival) has free admission; for the 2026 tastings you had to register online in advance. In late July or August, the Expo Cactus fills Parque La Pila with plants from the semi-desert, also free. And in December, the Villa Navideña, which in 2026 runs from December 13 to January 6, has a free carousel and ice rink.',
           'Each year’s dates are in the [calendar](/eventos).',
         ],
         photo: PHOTOS.feriaQuesoVino,

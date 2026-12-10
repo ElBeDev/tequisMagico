@@ -25,8 +25,8 @@ Este archivo dice en qué vamos y cómo se hace cada paso. **Al avanzar, se actu
 | Activar los mensajes de Instagram en la bandeja de Business Suite | ⬜ Opcional |
 | La web enlaza las redes: íconos en el pie de página (`rel="me"`) y `sameAs` de la organización en el JSON-LD de la portada y las guías (`SITE_SOCIAL`/`SITE_ORG` en `web/lib/data.ts`), y la pestaña "Más" de la app de iOS (sale en la siguiente versión) | ✅ 29 nov, desplegado |
 | Script `deploy/meta-post.mjs` para publicar en las dos redes | ✅ 29 nov (probado en ensayo; falta la primera publicación real) |
-| Primeras 6 a 9 publicaciones | ⬜ Falta |
-| Primeros mensajes a negocios | ⬜ Falta (después de las publicaciones) |
+| Primeras 6 a 9 publicaciones | ✅ 7 publicaciones: 4 el 29 nov y 3 el 9 dic (bitácora abajo) |
+| Primeros mensajes a negocios | ✅ 30 nov: 9 por Instagram ([bitácora](campana-correos-2026-11.md#mensajes-por-instagram-30-nov-2026)) |
 
 Revisado por dentro el 28 nov 2026: la página, el Instagram y la app ya están en el portafolio y el único administrador de la app es el dueño.
 
@@ -134,6 +134,16 @@ Los textos y fotos de cada publicación se guardan junto a este archivo en [`red
 | 03 | 29 nov 2026 | Fin de semana → `/guias/fin-de-semana` | Plaza y quiosco, AlejandroLinaresGarcia, CC BY-SA 3.0 | [post](https://www.facebook.com/122094221427574891/posts/122094222903574891) | [post](https://www.instagram.com/p/DgWE3S8oIRc/) |
 | 04 | 29 nov 2026 | Tequis en un día → `/guias/en-un-dia` | Portales (recortada a 4:5), A01703787 Edith, CC BY-SA 4.0 | [post](https://www.facebook.com/122094221427574891/posts/122094223467574891) | [post](https://www.instagram.com/p/DgWFe-tIDHm/) |
 | 01 | 29 nov 2026 | Tienda de Expedia (#ad) → `expedia.mx/shop/tequismagico` | Tarjeta de marca, [`../marca/redes/post-travel-shop.png`](../marca/redes/post-travel-shop.png) | [post](https://www.facebook.com/122094221427574891/posts/122094223965574891) | [post](https://www.instagram.com/p/DgWGHOzDVuo/) |
+| 05 | 9 dic 2026, 20:16 | Villa Navideña abre el domingo: encendido, horario, pista de hielo y nevadas → `/guias/navidad` | Parroquia al anochecer (`Tequis.jpg`, recortada a 4:5), Jjos2018, CC BY-SA 4.0 | [post](https://www.facebook.com/122094221427574891/posts/122102489025574891) | [post](https://www.instagram.com/p/DgwD3TQIF6j/) |
+| 06 | 9 dic 2026, 21:15 | Hoteles con alberca climatizada (noches de 5.6 °C) → `/lugares/hospedaje/con-alberca-climatizada` | Tequis Hotel Pool (4), Carl Campbell, CC BY 2.0 | [post](https://www.facebook.com/122094221427574891/posts/122102524149574891) | [post](https://www.instagram.com/p/DgwLb-6oIje/) |
+| 07 | 9 dic 2026, 21:35 | Tequis sin gastar → `/guias/gratis` | Tequis Plaza I, Carl Campbell, CC BY-SA 2.0 | [post](https://www.facebook.com/122094221427574891/posts/122102532171574891) | [post](https://www.instagram.com/p/DgwM3OUIICt/) |
+
+### 9 dic 2026: Villa Navideña y más movimiento
+
+- Del 29 nov al 9 dic no salió nada. Antes de publicar sobre la Villa se buscaron noticias: el 7 dic el municipio (secretario de Turismo, Iván Reséndiz Guerrero) dio sede, horarios y **pista de hielo gratis**, con las mismas cifras en AlertaQro, Al Minuto y Amanecer. La guía `/guias/navidad` todavía decía que la sede no se anunciaba y que en Tequis no habría pista de hielo. Se corrigió en español e inglés (`web/lib/guides.ts`, `web/lib/i18n/guides-en.ts`, también la guía "gratis"), se actualizó el evento Villa Navideña en la base y en `data-en.ts`, y se desplegó la web **antes** de publicar.
+- **Regla que sale de esto:** antes de publicar sobre un evento, buscar noticias de esa semana y comparar con la guía o ficha a la que lleva el enlace. Si la web está desactualizada, se corrige y despliega primero.
+- Salieron a las 20:16, 21:15 y 21:35 (la 06 con un `sleep` en segundo plano; la 07 se adelantó a pedido del dueño). El script publica al momento: el API de Instagram no programa publicaciones.
+- Fotos de Commons sin usar todavía en redes: `Una_tarde_en_la_Parroquia.JPG` (Christian Espino Cruz, CC BY-SA 4.0) y `TemploSantaMaríaTequis.jpg` (Thelmadatter, CC BY-SA 3.0). Para el viernes conviene una sobre `/este-fin-de-semana`.
 
 ## Reglas para publicar
 

@@ -262,15 +262,15 @@ export const GUIDES: Guide[] = [
     heroTitle: 'Navidad y Año Nuevo',
     lead: 'La Villa Navideña, el desfile, las posadas y la noche del 31.',
     description:
-      'Qué hacer en Tequisquiapan en Navidad y Año Nuevo 2026-27: la Villa Navideña del 13 de diciembre al 6 de enero, el desfile del 18, posadas y Reyes.',
+      'Qué hacer en Tequisquiapan en Navidad y Año Nuevo 2026-27: la Villa Navideña del 13 de diciembre al 6 de enero, con pista de hielo gratis, el desfile del 18, posadas y Reyes.',
     searchSubtitle: 'Diciembre y enero, temporada 2026-27',
     photo: PHOTOS.parroquiaNoche,
     photoAlt: 'La parroquia de Tequisquiapan iluminada de noche',
-    updated: 'noviembre de 2026',
-    updatedISO: '2026-11-10',
+    updated: 'diciembre de 2026',
+    updatedISO: '2026-12-09',
     intro: [
       'En diciembre, la temporada gira alrededor de la Villa Navideña, que organiza el municipio y es gratis. En 2026 va del 13 de diciembre al 6 de enero.',
-      'Al 10 de noviembre solo se habían anunciado dos fechas: las de la Villa y la del desfile navideño del 18 de diciembre. Para lo demás va aquí cómo fue en 2025, que sirve de pauta pero no es promesa.',
+      'El 7 de diciembre, el municipio dio sedes y horarios de la Villa, y el desfile navideño es el 18 de diciembre. Conciertos, posadas y Año Nuevo todavía no se anuncian: para eso va aquí cómo fue en 2025, que sirve de pauta pero no es promesa.',
     ],
     sections: [
       {
@@ -278,7 +278,8 @@ export const GUIDES: Guide[] = [
         title: 'La Villa Navideña',
         paragraphs: [
           'La [Villa Navideña](/evento/villa-navidena) abre el domingo 13 de diciembre de 2026 y cierra el 6 de enero de 2027. Repite el tema de 2025, los productos mexicanos: venden productores locales y hay un carrusel de dos pisos, también gratis. En 2025 la visitaron 700 mil personas, según el municipio, y en FITUR 2026 la reconocieron como la Mejor Villa Navideña de México 2025.',
-          'La sede de 2026 todavía no se anuncia. En 2025 ocupó la Plaza Miguel Hidalgo, la Plaza Santa Cecilia, el Parque La Pila y el Auditorio Municipal. En la plaza principal estaban el carrusel, un mercadito navideño de productores locales y los talleres “Manitas en acción”, y todas las noches había “nevadas”: nieve artificial con proyección, en varias funciones entre las 19:00 y las 22:00.',
+          'En 2026 está en la Plaza Miguel Hidalgo y el Parque La Pila, y abre todos los días de 12:00 a 22:00. Este año trae pista de hielo, gratis como el carrusel: los dos funcionan de lunes a jueves de 15:00 a 22:00, y de viernes a domingo de 14:00 a 23:00. Hay más de 50 expositores y productores, según el secretario de Turismo municipal, Iván Reséndiz Guerrero.',
+          'Las “nevadas” (nieve artificial) son todas las noches: de lunes a jueves a las 19:00, 20:00, 21:00 y 22:00, y de viernes a domingo cada media hora, de 19:00 a 22:00. En 2025, la plaza principal tuvo además un mercadito navideño de productores locales y los talleres “Manitas en acción”.',
         ],
         places: ['Plaza Miguel Hidalgo', 'Parque La Pila'],
         photo: PHOTOS.quiosco,
@@ -288,7 +289,7 @@ export const GUIDES: Guide[] = [
         id: 'dormir',
         title: 'Dónde dormir',
         paragraphs: [
-          'Para la Villa, lo más cómodo es dormir en el centro y moverse a pie. En 2025 la Villa ocupó la Plaza Miguel Hidalgo, la Plaza Santa Cecilia y el Parque La Pila, y los hoteles de abajo quedan a menos de 350 metros de la plaza principal. Todos tienen sus datos confirmados.',
+          'Para la Villa, lo más cómodo es dormir en el centro y moverse a pie. En 2026 la Villa está en la Plaza Miguel Hidalgo y el Parque La Pila, y los hoteles de abajo quedan a menos de 350 metros de la plaza principal. Todos tienen sus datos confirmados.',
           'Para la noche del 31 y los fines de semana de diciembre, reserva con tiempo. Hay más opciones en [hoteles en el centro](/lugares/hospedaje/en-el-centro) y en [todo el hospedaje](/lugares/hospedaje).',
           'Las noches de diciembre son frías (la mínima media es de 5.6 °C): si quieres nadar, busca los [hoteles con alberca climatizada](/lugares/hospedaje/con-alberca-climatizada) o ve [todos los que tienen alberca](/lugares/hospedaje/con-alberca).',
         ],
@@ -299,8 +300,8 @@ export const GUIDES: Guide[] = [
         id: 'encendido',
         title: 'El encendido del árbol',
         paragraphs: [
-          'La Villa se inaugura con el encendido de un árbol artesanal en la Plaza Miguel Hidalgo. En 2024 era de cestería: unas 500 piezas tejidas por unas 35 familias de artesanos, y después del encendido hubo pirotecnia.',
-          'En 2024 y en 2025 el encendido fue el 14 de diciembre; en 2025, a las 20:00. La fecha de 2026 aún no se publica. Como la Villa abre el domingo 13, lo probable es que sea ese día.',
+          'En 2026, la inauguración y el encendido son el domingo 13 de diciembre a las 20:00, en la Plaza Miguel Hidalgo.',
+          'En 2024 y en 2025 el encendido fue el 14 de diciembre, con un árbol artesanal en la misma plaza. En 2024 era de cestería: unas 500 piezas tejidas por unas 35 familias de artesanos, y después del encendido hubo pirotecnia.',
         ],
         photo: PHOTOS.artesanias,
         photoAlt: 'Artesanías de Tequisquiapan',
@@ -310,7 +311,7 @@ export const GUIDES: Guide[] = [
         title: 'El desfile navideño',
         paragraphs: [
           'El viernes 18 de diciembre de 2026, a las 19:00, pasa por Tequis el desfile del Festival Alegría, el festival navideño del estado, que este año va del 28 de noviembre al 6 de enero. Recorre la avenida Juárez hasta la calle Francisco Martínez Elías y es gratis.',
-          'Tequis cierra la ronda de desfiles del estado, que empieza el 9 de diciembre en San Juan del Río. Lo que no habrá este año en el pueblo es pista de hielo: el calendario estatal solo las pone en San Juan del Río, del 28 de noviembre al 12 de diciembre, y en Corregidora, del 17 al 31 de diciembre.',
+          'Tequis cierra la ronda de desfiles del estado, que empieza el 9 de diciembre en San Juan del Río. Las pistas de hielo del calendario estatal están en San Juan del Río, del 28 de noviembre al 12 de diciembre, y en Corregidora, del 17 al 31 de diciembre; Tequis tiene la suya, gratis, en la Villa Navideña.',
         ],
       },
       {
@@ -357,10 +358,13 @@ export const GUIDES: Guide[] = [
         paragraphs: [
           'Diciembre también es de fiestas patronales en las comunidades. Según el calendario del municipio, la Virgen de Guadalupe se celebra del 10 al 14 de diciembre en La Tortuga, Fuentezuelas, La Laja, Hacienda Grande y Bordo Blanco; el Niño Dios, del 23 al 27 en Santillán, y San Juan Evangelista, el 25 y el 26 en el Barrio de San Juan.',
         ],
-        tip: 'Sedes y horarios de 2026 aún no se anuncian: confírmalos en el [calendario de eventos](/eventos) antes de ir. Si vas a principios de enero, revisa también que la Villa siga abierta, porque su fecha de cierre puede cambiar.',
+        tip: 'Conciertos, posadas y fiestas de barrio de 2026 aún no se anuncian: confírmalos en el [calendario de eventos](/eventos) antes de ir. Si vas a principios de enero, revisa también que la Villa siga abierta, porque su fecha de cierre puede cambiar.',
       },
     ],
     sources: [
+      { label: 'AlertaQro: horarios de la Villa Navideña 2026 (diciembre 2026)', url: 'https://www.alertaqronoticias.com/2026/12/07/encenderan-la-villa-navidena-de-tequisquiapan-este-domingo-conoce-horarios-y-atractivos/' },
+      { label: 'Al Minuto: Villa Navideña 2026 y horario de las nevadas (diciembre 2026)', url: 'https://www.alminutonoticias.com.mx/tequisquiapan/tequisquiapan-abre-villa-navidena-del-13-de-diciembre-al-6-de-enero/2026/12/07/' },
+      { label: 'Amanecer: pista de hielo gratis (diciembre 2026)', url: 'https://amanecerqro.com/villa-navidena-tequisquiapan-2026/' },
       { label: 'AlertaQro: vuelve la Villa Navideña (noviembre 2026)', url: 'https://www.alertaqronoticias.com/2026/11/09/volvera-la-villa-navidena-a-tequisquiapan-en-diciembre/' },
       { label: 'AlertaQro: Festival Alegría 2026', url: 'https://www.alertaqronoticias.com/2026/11/04/desfiles-pistas-de-hielo-y-un-pino-monumental-vuelve-el-festival-alegria/' },
       { label: 'Tiempo Libre Querétaro: calendario del Festival Alegría 2026', url: 'https://tiempolibreqro.com/anuncian-el-calendario-del-festival-alegria-2026-desfiles-pistas-de-hielo-y-pino-monumental-en-queretaro/' },
@@ -991,7 +995,7 @@ export const GUIDES: Guide[] = [
         id: 'fiestas',
         title: 'Fiestas con entrada libre',
         paragraphs: [
-          'En mayo y junio, el Festival Internacional del Arte, Queso y Vino tiene entrada libre; para las degustaciones de 2026 había que registrarse antes en línea. A fines de julio o en agosto, la Expo Cactus llena el Parque La Pila de plantas del semidesierto, también gratis. Y en diciembre, la Villa Navideña, que en 2026 va del 13 de diciembre al 6 de enero, tiene carrusel gratis.',
+          'En mayo y junio, el Festival Internacional del Arte, Queso y Vino tiene entrada libre; para las degustaciones de 2026 había que registrarse antes en línea. A fines de julio o en agosto, la Expo Cactus llena el Parque La Pila de plantas del semidesierto, también gratis. Y en diciembre, la Villa Navideña, que en 2026 va del 13 de diciembre al 6 de enero, tiene carrusel y pista de hielo gratis.',
           'Las fechas de cada año están en el [calendario](/eventos).',
         ],
         photo: PHOTOS.feriaQuesoVino,
