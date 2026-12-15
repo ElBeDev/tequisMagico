@@ -1,0 +1,14 @@
+{
+  "titulo": ["Navidad en la", "Villa Navideña"],
+  "subtitulo": "Tequisquiapan · del 21 al 27 de diciembre · gratis",
+  "filas": [
+    ["lun 21", "Wilfrido Peña y Mayca", "18:00 y 20:00 · Plaza Miguel Hidalgo"],
+    ["mar 22", "Kü, rock pop", "18:00 · Plaza Miguel Hidalgo"],
+    ["mié 23", "Thama y Goretti", "18:00 y 20:00 · Plaza Miguel Hidalgo"],
+    ["jue 24", "Gemah, en Nochebuena", "18:00 · Plaza Miguel Hidalgo"],
+    ["vie 25", "Daniel Sax Quartet, jazz pop", "18:00 · Plaza Miguel Hidalgo"],
+    ["sáb 26", "Tributo a José José", "20:00 · Plaza Miguel Hidalgo"],
+    ["dom 27", "Títeres: “Una Navidad con Santa”", "17:00 · Plaza Miguel Hidalgo"]
+  ],
+  "pie": "Programa completo, día por día: tequismagico.com"
+}

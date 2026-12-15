@@ -137,6 +137,8 @@ Los textos y fotos de cada publicación se guardan junto a este archivo en [`red
 | 05 | 9 dic 2026, 20:16 | Villa Navideña abre el domingo: encendido, horario, pista de hielo y nevadas → `/guias/navidad` | Parroquia al anochecer (`Tequis.jpg`, recortada a 4:5), Jjos2018, CC BY-SA 4.0 | [post](https://www.facebook.com/122094221427574891/posts/122102489025574891) | [post](https://www.instagram.com/p/DgwD3TQIF6j/) |
 | 06 | 9 dic 2026, 21:15 | Hoteles con alberca climatizada (noches de 5.6 °C) → `/lugares/hospedaje/con-alberca-climatizada` | Tequis Hotel Pool (4), Carl Campbell, CC BY 2.0 | [post](https://www.facebook.com/122094221427574891/posts/122102524149574891) | [post](https://www.instagram.com/p/DgwLb-6oIje/) |
 | 07 | 9 dic 2026, 21:35 | Tequis sin gastar → `/guias/gratis` | Tequis Plaza I, Carl Campbell, CC BY-SA 2.0 | [post](https://www.facebook.com/122094221427574891/posts/122102532171574891) | [post](https://www.instagram.com/p/DgwM3OUIICt/) |
+| 11 | 14 dic 2026, 20:49 | **Primer video:** reel de 23 s, "Así se encendió la Villa Navideña" → `/evento/villa-navidena` | Tomas de los reels del Municipio, con crédito en pantalla y en el texto; sin audio | [reel](https://www.facebook.com/reel/2223075951892824/) | [reel](https://www.instagram.com/reel/Dg8_nLGBEXy/) |
+| 08 | 14 dic 2026, 20:50 | Agenda de la Villa, 15 al 20 dic → `/evento/villa-navidena` | Tarjeta de marca [`post-villa-semana-15-20.png`](../marca/redes/post-villa-semana-15-20.png) | [post](https://www.facebook.com/122094221427574891/posts/122108745765574891) | [post](https://www.instagram.com/p/Dg8_vSUGmf4/) |
 
 ### 9 dic 2026: Villa Navideña y más movimiento
 
@@ -144,6 +146,31 @@ Los textos y fotos de cada publicación se guardan junto a este archivo en [`red
 - **Regla que sale de esto:** antes de publicar sobre un evento, buscar noticias de esa semana y comparar con la guía o ficha a la que lleva el enlace. Si la web está desactualizada, se corrige y despliega primero.
 - Salieron a las 20:16, 21:15 y 21:35 (la 06 con un `sleep` en segundo plano; la 07 se adelantó a pedido del dueño). El script publica al momento: el API de Instagram no programa publicaciones.
 - Fotos de Commons sin usar todavía en redes: `Una_tarde_en_la_Parroquia.JPG` (Christian Espino Cruz, CC BY-SA 4.0) y `TemploSantaMaríaTequis.jpg` (Thelmadatter, CC BY-SA 3.0). Para el viernes conviene una sobre `/este-fin-de-semana`.
+
+### 13 dic 2026: programa oficial de la Villa Navideña
+
+- **Fuente:** la página de Turismo municipal, [Tequisquiapan.travel](https://www.facebook.com/Tequisquiapan.travel) en Facebook (la mandó el dueño). Ahí salieron el programa oficial (8 carteles, 12 dic), la pista de hielo en el Parque La Pila (10 dic), "Alicia y la magia de la Navidad" sobre hielo (13 dic), la exposición "Geometría de invierno" y la Orquesta Comunitaria. Se cotejó con Amanecer y AlertaQro del 12 dic. **Para las siguientes semanas, revisar esa página primero:** es donde el municipio publica antes que nadie.
+- **Corrección:** la 05 dijo que la pista abre de lunes a jueves hasta las 22:00; son las 21:00, y está en el Parque La Pila (el carrusel y las nevadas, en la plaza). La 08 lo corrige en el texto. **La 05 de Facebook se editó por API** el 13 dic a las 23:26 ([`redes/05-villa-navidena-fb-corregido.txt`](redes/05-villa-navidena-fb-corregido.txt)), con un enlace a la ficha del evento; la de Instagram sigue con el dato viejo (el API no deja editar el texto).
+- Web corregida y desplegada antes de publicar: guía de Navidad con el programa por semana (es/en), guías de noche y en familia, y los eventos Villa Navideña y Año Nuevo en la Plaza (ver [bitácora de la web](../web/bitacora.md)).
+- **Imagen:** tarjeta de marca con la agenda de la semana, hecha con [`../marca/redes/gen_tarjeta_agenda.py`](../marca/redes/gen_tarjeta_agenda.py) y un JSON por semana (`agenda-08-villa-15-20.json`). No se usan los carteles del municipio: son suyos.
+- **Meta falló al publicar:** desde las 23:05 el API respondía "An unexpected error has occurred" (código 2, `is_transient`) a toda subida de foto: Facebook `/photos` (con archivo, JPEG o `url`) e Instagram `/media`. Editar texto sí funcionaba (así se corrigió la 05). No era la cuenta: cuota de Instagram 0/100, app sin restricciones. Nada quedó publicado a medias. Se dejó un reintento cada 5 minutos que revisa antes si ya salió (para no duplicar), **no publica de 00:00 a 08:30** y se rinde el lunes 14 a las 14:00. Una prueba de texto **sin publicar** (`published=false`, no visible) quedó en el feed por el mismo error; el reintento también la borra.
+- El enlace de la 08 y la 09 va a la **ficha del evento** (`/evento/villa-navidena`), no a la guía: Search Console mostró que la Villa se busca por ahí y ahora la ficha trae horarios y programa hora por hora.
+
+### 14 dic 2026: primer reel y fotos de la Villa 2026
+
+- **La 08 no salió el lunes temprano:** el reintento corría dentro de la sesión de Claude y murió al cerrarla. Salió a las 20:50, sin el lunes 14. Lección: un reintento en segundo plano no sobrevive a la sesión; si una publicación queda pendiente, hay que volver a lanzarla a mano. Meta ya acepta fotos y se borró la prueba oculta del día 13.
+- **Fuente:** los reels públicos del Municipio ([encendido](https://www.facebook.com/reel/2476259853114957/) y [paseo por la Villa](https://www.facebook.com/reel/1555833959641268/), 14 dic). tequis.travel no tiene fotos de la Villa 2026 (solo el cartel) y el Instagram que enlaza, @tequisquiapantravel, ya no existe.
+- **Imágenes del municipio en nuestras redes:** el dueño pidió el 14 dic tomar fotos y videos de ahí y adaptarlos. Van con crédito en pantalla y en el texto, sin quitar el logo de la Villa, y con "somos una guía independiente". **No hay permiso escrito del municipio:** conviene pedirlo (Turismo, 414 265 1999). Si piden bajarlo, se borran la 11 y sus fotos. No se usan tomas con funcionarios ni con niños en primer plano, ni el audio original (puede traer música con derechos).
+- **Script:** `deploy/meta-post.mjs` ya publica video vertical: `--video reel.mp4 --portada cuadro.jpg`. En Instagram sale como reel.
+
+### Próximas (borradores listos)
+
+Antes de cada una: revisar Tequisquiapan.travel por cambios al programa y comparar con la guía.
+
+| # | Cuándo | Tema | Tarjeta | Textos |
+|---|---|---|---|---|
+| 09 | dom 20 dic, tarde | Navidad en la Villa: 21 al 27 dic | [`post-villa-semana-21-27.png`](../marca/redes/post-villa-semana-21-27.png) | `redes/09-villa-navidad-*.txt` |
+| 10 | dom 27 dic, tarde | Año Nuevo: 28 dic al 3 ene, el 31 en la plaza | [`post-villa-ano-nuevo.png`](../marca/redes/post-villa-ano-nuevo.png) | `redes/10-villa-ano-nuevo-*.txt` |
 
 ## Reglas para publicar
 

@@ -8,6 +8,7 @@
 //   node deploy/meta-post.mjs --foto img.png --texto post.txt --publicar       # FB + IG
 //   node deploy/meta-post.mjs --foto img.png --texto-fb fb.txt --texto-ig ig.txt --publicar
 //   node deploy/meta-post.mjs ... --solo fb|ig
+//   node deploy/meta-post.mjs --video reel.mp4 --portada cuadro.jpg --texto-fb … --texto-ig …  # video vertical: reel en IG
 //   node deploy/meta-post.mjs --estado                                         # token, página e IG
 //
 // Instagram pide la foto en una URL pública y en JPEG: el script la convierte (sips, macOS), la sube por
@@ -73,8 +74,11 @@ if (flag('estado')) {
   process.exit(0);
 }
 
+const video = opt('video');
+const portada = opt('portada'); // solo con --video: la imagen que sale en la cuadrícula de Instagram
 const foto = opt('foto');
-if (!foto || !existsSync(foto)) die('Falta --foto <archivo> (PNG o JPEG).');
+if (video ? !existsSync(video) : !foto || !existsSync(foto)) die('Falta --foto <archivo> (PNG o JPEG) o --video <archivo.mp4>.');
+if (portada && !existsSync(portada)) die(`No existe la portada ${portada}.`);
 const leer = (f) => (f ? readFileSync(f, 'utf8').trim() : undefined);
 const textoFb = leer(opt('texto-fb') || opt('texto'));
 const textoIg = leer(opt('texto-ig') || opt('texto'));
@@ -86,12 +90,54 @@ if (hacerIg && !textoIg) die('Falta el texto de Instagram (--texto o --texto-ig)
 if (hacerIg && textoIg.length > 2200) die(`El texto de Instagram tiene ${textoIg.length} caracteres (máximo 2,200).`);
 if (hacerIg && (textoIg.match(/#[\p{L}\p{N}_]+/gu) || []).length > 30) die('Instagram acepta 30 hashtags como máximo.');
 
-console.log(`Foto: ${foto}`);
+console.log(video ? `Video: ${video}${portada ? ` (portada ${portada})` : ''}` : `Foto: ${foto}`);
 if (hacerFb) console.log(`\n--- Facebook ---\n${textoFb}`);
 if (hacerIg) console.log(`\n--- Instagram ---\n${textoIg}`);
 
 if (!flag('publicar')) {
   console.log('\nEnsayo: no se publicó nada. Agrega --publicar cuando el dueño dé el sí.');
+  process.exit(0);
+}
+
+/** Sube un archivo al VPS con nombre por contenido y regresa su URL pública (Instagram la pide así). */
+async function subirPublico(archivo) {
+  const ext = extname(archivo).toLowerCase();
+  const hash = createHash('sha256').update(readFileSync(archivo)).digest('hex').slice(0, 10);
+  const nombre = `${basename(archivo, extname(archivo)).replace(/[^a-z0-9-]+/gi, '-').toLowerCase()}-${hash}${ext}`;
+  execFileSync('ssh', [HOST, `mkdir -p ${REMOTE_DIR}`]);
+  execFileSync('scp', ['-q', archivo, `${HOST}:${REMOTE_DIR}/${nombre}`]);
+  const url = `${PUBLIC_BASE}/${nombre}`;
+  const head = await fetch(url, { method: 'HEAD' });
+  if (!head.ok) die(`El archivo no quedó público en ${url} (${head.status}).`);
+  return url;
+}
+
+if (video) {
+  if (hacerFb) {
+    const token = await pageToken();
+    const fd = new FormData();
+    fd.set('source', new Blob([readFileSync(video)], { type: 'video/mp4' }), basename(video));
+    fd.set('description', textoFb);
+    const r = await api(`${PAGE_ID}/videos`, { method: 'POST', token, body: fd });
+    const v = await api(r.id, { token, body: { fields: 'permalink_url' } }).catch(() => ({}));
+    console.log(`\nFacebook: publicado ${v.permalink_url ? `https://www.facebook.com${v.permalink_url}` : r.id}`);
+  }
+  if (hacerIg) {
+    const body = { media_type: 'REELS', video_url: await subirPublico(video), caption: textoIg, share_to_feed: 'true' };
+    if (portada) body.cover_url = await subirPublico(portada);
+    const { id: creation } = await api(`${IG_ID}/media`, { method: 'POST', body });
+    let listo = false;
+    for (let i = 0; i < 60 && !listo; i++) {
+      const { status_code, status } = await api(creation, { body: { fields: 'status_code,status' } });
+      listo = status_code === 'FINISHED';
+      if (status_code === 'ERROR' || status_code === 'EXPIRED') die(`Instagram no aceptó el video (${status}).`);
+      if (!listo) await new Promise((r) => setTimeout(r, 5000));
+    }
+    if (!listo) die('Instagram no terminó de procesar el video en 5 minutos. No se publicó.');
+    const { id } = await api(`${IG_ID}/media_publish`, { method: 'POST', body: { creation_id: creation } });
+    const media = await api(id, { body: { fields: 'permalink' } }).catch(() => ({}));
+    console.log(`Instagram: publicado ${media.permalink || id}`);
+  }
   process.exit(0);
 }
 

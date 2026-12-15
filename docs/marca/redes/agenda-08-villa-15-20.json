@@ -1,0 +1,45 @@
+{
+  "titulo": [
+    "Esta semana en la",
+    "Villa Navideña"
+  ],
+  "subtitulo": "Tequisquiapan · del 15 al 20 de diciembre · gratis",
+  "filas": [
+    [
+      "mar 15",
+      "Ballet del Centro Cultural",
+      "18:00 · Plaza Miguel Hidalgo"
+    ],
+    [
+      "mié 16",
+      "Gerardo Ruiz: trova y villancicos",
+      "20:00 · Plaza Miguel Hidalgo"
+    ],
+    [
+      "jue 17",
+      "Banda del Estado de Querétaro",
+      "20:00 · Plaza Miguel Hidalgo"
+    ],
+    [
+      "vie 18",
+      "Desfile navideño",
+      "19:00 · calle Juárez"
+    ],
+    [
+      "sáb 19",
+      "Abre el Museo del Nacimiento",
+      "12:00 · Andador Niños Héroes"
+    ],
+    [
+      "sáb 19",
+      "Artistas de circo",
+      "16:00 · Auditorio Municipal"
+    ],
+    [
+      "dom 20",
+      "Pastorela “Entre diablos y pastores”",
+      "18:00 · Plaza Miguel Hidalgo"
+    ]
+  ],
+  "pie": "Programa completo, día por día: tequismagico.com"
+}
