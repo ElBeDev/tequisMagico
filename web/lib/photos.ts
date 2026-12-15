@@ -9,8 +9,20 @@ export type Photo = {
   page: string;
   title: string;
   author: string;
-  license: 'CC BY-SA 4.0' | 'CC BY-SA 3.0' | 'CC BY-SA 2.0' | 'CC BY 4.0' | 'CC BY 3.0' | 'CC BY 2.0';
+  // 'Facebook del Municipio': fotos de un evento que organiza el municipio, de su Facebook oficial (las mismas
+  // de la ficha del evento; origen en docs/datos/creditos-imagenes.md). No hay fotos libres de la Villa Navideña.
+  license: 'CC BY-SA 4.0' | 'CC BY-SA 3.0' | 'CC BY-SA 2.0' | 'CC BY 4.0' | 'CC BY 3.0' | 'CC BY 2.0' | 'Facebook del Municipio';
 };
+
+const municipio = (file: string, origin: string, title: string): Photo => ({
+  src: `https://panel.tequismagico.com/uploads/eventos/${file}`,
+  // `reel/<id>`: cuadro de un video del municipio; si no, el id de la foto. El `#archivo` la hace única: varias
+  // fotos salen del mismo video, y la app usa `page` como identificador de cada crédito.
+  page: origin.startsWith('reel/') ? `https://www.facebook.com/${origin}/#${file.replace('.jpg', '')}` : `https://www.facebook.com/photo/?fbid=${origin}`,
+  title,
+  author: 'Municipio de Tequisquiapan',
+  license: 'Facebook del Municipio',
+});
 
 /**
  * Wikimedia guarda cada archivo en /<md5[0]>/<md5[0..1]>/ de su nombre; con `width` pide la
@@ -97,6 +109,13 @@ export const PHOTOS = {
   ezequielMontesParroquia: commons('Parroquia_de_San_Sebastian_Martir,_Ezequiel_Montes,_Querétaro-_San_Sebastián_parish_(24457610941).jpg', 'Parroquia de San Sebastián Mártir, Ezequiel Montes', 'Comisión Mexicana de Filmaciones', 'CC BY-SA 2.0', 960),
   sanJuanDelRio: commons('Templo_de_San_Juan_de_Dios_SJR.JPG', 'Templo de San Juan de Dios, San Juan del Río', 'G2357', 'CC BY-SA 4.0', 960),
   acueductoQueretaro: commons('Acueducto_de_Querétaro_-_Santiago_de_Querétaro,_México.jpg', 'Acueducto de Querétaro', 'Juan Carlos Fonseca Mata', 'CC BY-SA 4.0', 960),
+  villaCarrusel: municipio('evento-villa-navidena-carrusel.jpg', '1282230813942290', 'Villa Navideña 2025: el carrusel frente a la parroquia'),
+  villaArbol: municipio('evento-villa-navidena-arbol.jpg', '1282230817275623', 'Villa Navideña 2025: el árbol y las casitas'),
+  villa2026Plaza: municipio('evento-villa-navidena-2026-plaza.jpg', 'reel/2476259853114957', 'Villa Navideña 2026: la plaza con globos de papel'),
+  villa2026Cupula: municipio('evento-villa-navidena-2026-cupula.jpg', 'reel/2476259853114957', 'Villa Navideña 2026: el árbol artesanal y la cúpula de la parroquia'),
+  villa2026Fuegos: municipio('evento-villa-navidena-2026-fuegos.jpg', 'reel/2476259853114957', 'Villa Navideña 2026: fuegos artificiales en el encendido'),
+  villa2026PapelPicado: municipio('evento-villa-navidena-2026-papel-picado.jpg', 'reel/2476259853114957', 'Villa Navideña 2026: papel picado sobre los puestos'),
+  villaAtardecer: municipio('evento-villa-navidena-atardecer.jpg', '1282230810608957', 'Villa Navideña 2025 al atardecer'),
 } satisfies Record<string, Photo>;
 
 // Título de cada foto en inglés, para /en/credits. Es `Record` de todas las claves a propósito:
@@ -158,6 +177,13 @@ export const PHOTO_TITLES_EN: Record<keyof typeof PHOTOS, string> = {
   ezequielMontesParroquia: 'Parish church of San Sebastián Mártir, Ezequiel Montes',
   sanJuanDelRio: 'Church of San Juan de Dios, San Juan del Río',
   acueductoQueretaro: 'Querétaro aqueduct',
+  villaCarrusel: '2025 Villa Navideña: the carousel in front of the parish church',
+  villaArbol: '2025 Villa Navideña: the tree and the little houses',
+  villa2026Plaza: '2026 Villa Navideña: the plaza under paper lanterns',
+  villa2026Cupula: '2026 Villa Navideña: the handcrafted tree and the church dome',
+  villa2026Fuegos: '2026 Villa Navideña: fireworks at the tree lighting',
+  villa2026PapelPicado: '2026 Villa Navideña: papel picado over the stalls',
+  villaAtardecer: '2025 Villa Navideña at sunset',
 };
 
 export const LICENSE_URLS: Record<Photo['license'], string> = {
@@ -167,4 +193,5 @@ export const LICENSE_URLS: Record<Photo['license'], string> = {
   'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/deed.es',
   'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/deed.es',
   'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/deed.es',
+  'Facebook del Municipio': 'https://www.facebook.com/tequismpio',
 };

@@ -997,9 +997,9 @@ export const EVENTS_EN: Record<string, EventEn> = {
   },
   '81d4781f-4b84-4003-885e-2cefbb70390b': { // Año Nuevo en la Plaza
     title: "New Year's on the Plaza",
-    shortDescription: "New Year's celebration",
-    fullDescription: "New Year's Eve party downtown from 10 PM, with live music and fireworks. In 2025 it was held on the Miguel Hidalgo and Santa Cecilia plazas, which are next to each other.",
-    locationName: 'Miguel Hidalgo and Santa Cecilia plazas',
+    shortDescription: "Free New Year's Eve on the plaza",
+    fullDescription: "Free New Year's Eve in Plaza Miguel Hidalgo, part of the 2026 Villa Navideña program: The Issues at 8 p.m. and DJ Diana Gil at 11 p.m., until the 2027 welcome at midnight. That day, at 1 p.m., there is also a gratitude ceremony (Ceremonia del poder de la gratitud) in the same plaza.",
+    locationName: 'Plaza Miguel Hidalgo',
     organizerName: 'Municipality of Tequisquiapan',
   },
   '016d54df-d9ee-4e15-9235-c590b1a5daa3': { // Enamórate en Tequisquiapan
@@ -1046,7 +1046,7 @@ export const EVENTS_EN: Record<string, EventEn> = {
   'fce52c67-31b7-4cee-9aaa-c46bd904e382': { // Villa Navideña
     title: 'Christmas Village (Villa Navideña)',
     shortDescription: 'Free ice rink, carousel and snowfalls',
-    fullDescription: "The town's Christmas village, in Plaza Miguel Hidalgo and Parque La Pila, from December 13, 2026 to January 6, 2027, open every day from noon to 10 p.m. A free ice rink and two-story carousel (Monday to Thursday 3 to 10 p.m.; Friday to Sunday 2 to 11 p.m.), artificial snowfalls every night from 7 p.m. and more than 50 local vendors and producers. It opens on Sunday the 13th at 8 p.m. in Plaza Miguel Hidalgo.",
+    fullDescription: "The town's Christmas village, from December 13, 2026 to January 6, 2027, free of charge. In Plaza Miguel Hidalgo: a two-story carousel (Monday to Thursday 3 to 10 p.m.; Friday to Sunday 2 to 11 p.m.), artificial snowfalls every night from 7 p.m. and a local makers' pavilion from noon to 10 p.m. In Parque La Pila: an ice rink (Monday to Thursday 3 to 9 p.m.; Friday to Sunday 2 to 11 p.m.). There is live music in the plaza almost every night: concerts, nativity plays, theater and circus.",
     locationName: 'Downtown Tequisquiapan',
     organizerName: 'Municipality of Tequisquiapan',
   },

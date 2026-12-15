@@ -379,3 +379,19 @@ Fuentes: `gsc-report.mjs` (28 y 7 días), Umami (base `umami`), `click_events` y
 
 **Medir el 15 y el 22 dic:** la posición de "hoteles con alberca" (hoy 11.6) y de sus variantes, y los clics de la página. Con el filtro puesto, los clics de salida del panel ya sirven para comparar semana contra semana.
 
+## 11. Revisión del 13 de diciembre de 2026: la Villa Navideña es lo que más se busca
+
+Datos de Search Console del 6 al 12 dic (y búsquedas de temporada del 15 nov al 13 dic, con `searchAnalytics` filtrado por consulta).
+
+- **Lo que más se busca es la Villa Navideña, y entra por la ficha del evento, no por la guía.** `/evento/villa-navidena` es la página con más apariciones del sitio: 789 en la semana (1,880 en 28 días), 25 clics, CTR 3.2 %, posición 5.2. `/guias/navidad`: 138 apariciones, CTR 6.5 %. `/evento/ano-nuevo-en-la-plaza`: 68 apariciones, CTR 10.3 %.
+- **Búsquedas (28 días):** "villa navideña tequisquiapan" 441 apariciones (posición 5.5), "villa navideña tequisquiapan 2026" 143 (5.3), "tequisquiapan villa navideña" 75, "viña navideña tequisquiapan" 42 (sic), "villa navideña en tequisquiapan" 34, "año nuevo en tequisquiapan" 26, "villa navideña tequisquiapan 2025" 18, "villa navideña queretaro" 14, "tequisquiapan navidad 2026" 13.
+- **Va subiendo:** las páginas de Navidad pasaron de ~20 apariciones al día a mediados de noviembre a 213 el 12 dic, y la Villa abrió el 13: lo fuerte viene ahora.
+
+**Hecho el 13 dic:**
+- La ficha del evento ahora trae lo que se busca: galería con 4 fotos (antes una), **horarios de cada atracción** (pista, carrusel, nevadas, pabellón, circuito holístico, venta de artesanos, exposición) y el **programa día por día** desde hoy, con los 7 días siguientes a la vista y el resto en un desplegable (`web/lib/programas.ts` y `components/EventProgram.tsx`). Los días que pasan se van solos.
+- Título y descripción propios mientras dure: "Villa Navideña Tequisquiapan 2026: horarios y programa" y, en Año Nuevo, "Año Nuevo en Tequisquiapan 2026-2027: fiesta gratis en la plaza" (antes "Villa Navideña 2026 en Tequisquiapan" y "Año Nuevo en la Plaza 2026 en Tequisquiapan").
+- Cada actividad del programa va como `subEvent` en el JSON-LD del evento (80 en la Villa, 7 en Año Nuevo), con hora y lugar.
+- La guía deja de competir con la ficha: su título pasa a "Navidad y Año Nuevo en Tequisquiapan 2026: qué hacer y programa" y enlaza a la ficha para el programa hora por hora. Su portada y dos secciones ya usan fotos reales de la Villa (las del Municipio, con crédito en `/creditos`), en vez de fotos genéricas de la parroquia y la plaza.
+
+**Medir el 20 dic:** CTR y posición de "villa navideña tequisquiapan" (hoy 3.2 % y 5.5) y si Google muestra la ficha con resultados de evento. Si la posición no mejora, la siguiente palanca es que algún medio o el municipio enlace la ficha.
+

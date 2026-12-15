@@ -6,7 +6,12 @@ import { SITE_URL, eventKey, eventStatus, formatDateRange, getEvent, getEvents, 
 import { StayNearby, isAlcoholRelated, staysNear } from '@/components/StayNearby';
 import { dict } from '@/lib/dict';
 import { LANGS, alternates, href, langOf } from '@/lib/i18n';
-import { JsonLd, Photo } from '@/components/Cards';
+import { JsonLd } from '@/components/Cards';
+import Gallery from '@/components/Gallery';
+import EventProgram from '@/components/EventProgram';
+import EventVideos from '@/components/EventVideos';
+import { photoAttrs } from '@/lib/images';
+import { itemStartISO, programFor, venueName } from '@/lib/programas';
 import SaveButton from '@/components/SaveButton';
 import ShareButtons from '@/components/ShareButtons';
 import AddToCalendar from '@/components/AddToCalendar';
@@ -38,11 +43,14 @@ export async function generateMetadata({ params }: PageProps<'/[lang]/evento/[sl
       ? `${event.shortDescription}. The ${year} edition ${oneDay ? 'was held on' : 'ran'} ${range}; ${year + 1} dates have not been announced yet. Tequisquiapan, Querétaro, Mexico.`
       : `${event.shortDescription}. La edición ${year} se celebró ${oneDay ? 'el' : 'del'} ${range}; las fechas de ${year + 1} aún no se anuncian. Tequisquiapan, Querétaro.`
     : `${event.shortDescription}. ${range} ${en ? 'in Tequisquiapan, Querétaro, Mexico.' : 'en Tequisquiapan, Querétaro.'}`;
+  // Eventos con programa (lib/programas.ts): título y descripción con lo que la gente busca (horarios,
+  // pista de hielo, programa), mientras el evento no haya pasado.
+  const seo = !pastRecurring ? programFor(event.id)?.seo[lang] : undefined;
   return {
-    title: pastRecurring ? `${event.title} ${town}` : `${event.title} ${year} ${town}`,
-    description,
+    title: seo?.title ?? (pastRecurring ? `${event.title} ${town}` : `${event.title} ${year} ${town}`),
+    description: seo?.description ?? description,
     alternates: alternates(lang, `/evento/${event.slug}`),
-    openGraph: { title: event.title, description, images: event.thumbnailUrl ? [event.thumbnailUrl] : undefined },
+    openGraph: { title: seo?.title ?? event.title, description: seo?.description ?? description, images: event.thumbnailUrl ? [event.thumbnailUrl] : undefined },
   };
 }
 
@@ -53,7 +61,9 @@ export default async function EventoPage({ params }: PageProps<'/[lang]/evento/[
   const en = lang === 'en';
   const event = await getEvent(p.slug, lang);
   if (!event) notFound();
-  const status = eventStatus(event, todayInTequis());
+  const today = todayInTequis();
+  const status = eventStatus(event, today);
+  const program = status !== 'past' ? programFor(event.id) : undefined;
   const hasLocation = event.latitude != null && event.longitude != null;
   const pageUrl = `${SITE_URL}${href(lang, `/evento/${event.slug}`)}`;
   // Dónde dormir: las búsquedas de eventos (Villa Navideña, Festival del Globo) traen gente que va a
@@ -102,11 +112,46 @@ export default async function EventoPage({ params }: PageProps<'/[lang]/evento/[
     },
     organizer: event.organizerName ? { '@type': 'Organization', name: event.organizerName } : undefined,
     offers,
+    // Cada actividad del programa que todavía no pasa, como evento propio (lo mismo que se ve en la ficha).
+    subEvent: program
+      ? program.days
+          .filter((d) => d.date >= today)
+          .flatMap((d) =>
+            d.items.map((it) => ({
+              '@type': 'Event',
+              name: it.title[lang],
+              startDate: itemStartISO(d.date, it.time),
+              eventStatus: 'https://schema.org/EventScheduled',
+              eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+              isAccessibleForFree: true,
+              image: event.imageUrls.length ? event.imageUrls[0] : undefined,
+              location: {
+                '@type': 'Place',
+                name: venueName(it.venue, lang),
+                address: { '@type': 'PostalAddress', addressLocality: 'Tequisquiapan', addressRegion: 'Querétaro', addressCountry: 'MX' },
+              },
+              organizer: event.organizerName ? { '@type': 'Organization', name: event.organizerName } : undefined,
+              superEvent: { '@type': 'Event', name: event.title, url: pageUrl },
+            })),
+          )
+      : undefined,
   };
+
+  const videosLd = program?.videos?.map((v) => ({
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: `${v.title[lang]}, ${event.title}`,
+    description: `${v.title[lang]}. ${event.shortDescription ?? event.title}. Tequisquiapan, Querétaro.`,
+    thumbnailUrl: v.poster,
+    uploadDate: v.date,
+    embedUrl: `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(v.url)}`,
+    publisher: { '@type': 'Organization', name: 'Municipio de Tequisquiapan' },
+  }));
 
   return (
     <article>
       <JsonLd data={jsonLd} />
+      {videosLd?.map((d) => <JsonLd key={d.thumbnailUrl} data={d} />)}
       <header className="frame pb-12 pt-40 sm:pt-48">
         <nav className="meta text-muted" aria-label={t.breadcrumb}>
           <Link href={href(lang, '/eventos')} className="hover:text-ink">{en ? 'Events' : 'Eventos'}</Link> · {event.category}
@@ -133,16 +178,36 @@ export default async function EventoPage({ params }: PageProps<'/[lang]/evento/[
         )}
       </header>
 
-      <div className="frame">
-        <div data-reveal="image" data-lcp className="overflow-hidden">
-          <Photo priority src={event.thumbnailUrl} alt={event.title} label={event.category} sizes="100vw" className="aspect-[16/9] w-full" />
-        </div>
-      </div>
+      <Gallery photos={event.imageUrls.length ? event.imageUrls : event.thumbnailUrl ? [event.thumbnailUrl] : []} name={event.title} label={event.category} />
 
       <div className="frame mt-20 grid grid-cols-1 gap-16 lg:grid-cols-[minmax(0,1fr)_380px] lg:gap-24">
         <div>
           {event.shortDescription && <p className="max-w-[26ch] font-display text-title leading-[1.15] tracking-[-0.01em]">{event.shortDescription}</p>}
           {event.fullDescription && <p className="mt-6 max-w-[62ch]">{event.fullDescription}</p>}
+
+          {program?.videos && (
+            <section id="videos" className="mt-16 scroll-mt-28">
+              <h2 className="font-display text-title leading-none tracking-[-0.01em]">{en ? 'Photos and video' : 'En fotos y video'}</h2>
+              <div className="mt-8 max-w-[640px]">
+                <EventVideos videos={program.videos} lang={lang} />
+              </div>
+              {event.imageUrls.length > 4 && (
+                <div className="mt-8 grid max-w-[640px] grid-cols-2 gap-2">
+                  {event.imageUrls.slice(4, 8).map((src) => (
+                    <div key={src} data-reveal="image" className="aspect-[4/3] overflow-hidden">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img {...photoAttrs(src, '(min-width: 1024px) 30vw, 50vw')} alt={event.title} loading="lazy" className="size-full object-cover" />
+                    </div>
+                  ))}
+                </div>
+              )}
+              <p className="meta mt-4 max-w-[60ch] text-muted">
+                {en ? 'Photos and videos: Municipality of Tequisquiapan. Videos load from Facebook when you press play.' : 'Fotos y videos: Municipio de Tequisquiapan. Los videos se cargan desde Facebook al darles play.'}
+              </p>
+            </section>
+          )}
+
+          {program && <EventProgram program={program} lang={lang} today={today} />}
 
           {hasLocation && (
             <section className="mt-12">

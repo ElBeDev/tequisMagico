@@ -26,12 +26,12 @@ export default async function CreditosPage({ params }: PageProps<'/[lang]/credit
     <>
       <PageIntro title={en ? 'Photo credits' : 'Créditos de las fotos'}>
         {en
-          ? 'The photos on this site come from Wikimedia Commons under Creative Commons licenses that require crediting the author. Some place photos are representative of their category, and those of some businesses come from their own website.'
-          : 'Las fotos de este sitio vienen de Wikimedia Commons bajo licencias Creative Commons que piden dar crédito a su autor. Algunas fotos de lugares son representativas de su categoría, y las de algunos negocios vienen de su propia web.'}
+          ? 'The photos on this site come from Wikimedia Commons under Creative Commons licenses that require crediting the author. Some place photos are representative of their category, and those of some businesses come from their own website. Those of the Villa Navideña come from the official Facebook page of the municipality, which organizes it.'
+          : 'Las fotos de este sitio vienen de Wikimedia Commons bajo licencias Creative Commons que piden dar crédito a su autor. Algunas fotos de lugares son representativas de su categoría, y las de algunos negocios vienen de su propia web. Las de la Villa Navideña vienen del Facebook oficial del municipio, que la organiza.'}
       </PageIntro>
       <ul className="frame grid grid-cols-1 gap-x-12 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
         {photos.map((c) => (
-          <li key={c.page}>
+          <li key={c.src}>
             <a href={c.page} target="_blank" rel="noopener" className="font-display text-lead leading-tight hover:underline">{c.title}</a>
             <p className="mt-1 text-muted">
               {c.author} ·{' '}

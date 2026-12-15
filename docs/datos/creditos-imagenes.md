@@ -930,6 +930,22 @@ Casi todos los eventos los organiza el Municipio, así que sus fotos salen de su
 | Fiesta de Santa María de la Asunción | `evento-asuncion-procesion.jpg` | [tequis.travel](https://tequis.travel/wp-json/wp/v2/media/2220) (procesión de la fiesta patronal) | nov 2023 |
 | Año Nuevo en la Plaza | `evento-ano-nuevo-plaza.jpg` | [tequis.travel](https://tequis.travel/wp-json/wp/v2/media/2116) (plaza con el árbol en Año Nuevo) | nov 2023 |
 
+Fotos de la Villa 2026, sacadas de los reels públicos del Municipio (sin permiso escrito todavía):
+
+| Evento | Archivo | Origen | Fecha |
+|---|---|---|---|
+| Villa Navideña 2026 | `evento-villa-navidena-2026-plaza.jpg` | [Reel del Municipio](https://www.facebook.com/reel/2476259853114957/), segundo 57.5 | 14 dic 2026 |
+| Villa Navideña 2026 | `evento-villa-navidena-2026-aerea.jpg` | [Reel del Municipio](https://www.facebook.com/reel/2476259853114957/), segundo 57.5 | 14 dic 2026 |
+| Villa Navideña 2026 | `evento-villa-navidena-2026-cupula.jpg` | [Reel del Municipio](https://www.facebook.com/reel/2476259853114957/), segundo 52 | 14 dic 2026 |
+| Villa Navideña 2026 | `evento-villa-navidena-2026-papel-picado.jpg` | [Reel del Municipio](https://www.facebook.com/reel/2476259853114957/), segundo 0.8 | 14 dic 2026 |
+| Villa Navideña 2026 | `evento-villa-navidena-2026-fuegos.jpg` | [Reel del Municipio](https://www.facebook.com/reel/2476259853114957/), segundo 22 | 14 dic 2026 |
+| Villa Navideña 2026 | `evento-villa-navidena-2026-letras.jpg` | [Reel del Municipio](https://www.facebook.com/reel/2476259853114957/), segundo 35.5 | 14 dic 2026 |
+| Villa Navideña 2026 | `evento-villa-navidena-2026-arbol-luz.jpg` | [Reel del Municipio](https://www.facebook.com/reel/1555833959641268/), segundo 6.5 | 14 dic 2026 |
+| Villa Navideña 2026 | `evento-villa-navidena-2026-video-encendido.jpg` | [Reel del Municipio](https://www.facebook.com/reel/2476259853114957/), segundo 52 | 14 dic 2026 |
+| Villa Navideña 2026 | `evento-villa-navidena-2026-video-banda.jpg` | [Reel del Municipio](https://www.facebook.com/reel/1555833959641268/), segundo 6.5 | 14 dic 2026 |
+
+Las fotos del carrusel, el árbol y el atardecer de la Villa Navideña también son la portada y dos secciones de la guía de Navidad (desde el 13 dic 2026): `PHOTOS.villaCarrusel`, `villaArbol` y `villaAtardecer` en `web/lib/photos.ts`, con el crédito "Municipio de Tequisquiapan · Facebook del Municipio" en `/creditos`. No hay fotos libres de la Villa en Commons.
+
 ## Ruta Histórica (19 nov 2026)
 
 Lugares públicos, no negocios: fotos de Wikimedia Commons del propio lugar, acreditadas también en `web/lib/photos.ts` (alimenta /creditos).

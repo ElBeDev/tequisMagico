@@ -19,10 +19,12 @@ import { LOCALE, alternates, href, langOf } from '@/lib/i18n';
 import { PHOTOS } from '@/lib/photos';
 import { ACTIVITY_DEFS, BIG_WORD_DEFS, HERO_PHOTOS, HOME_COPY as COPY } from '@/lib/home';
 import { NEARBY, TEQUIS } from '@/lib/surroundings';
+import { programFor } from '@/lib/programas';
 import { EventCard, EventTile, JsonLd, StoryCard } from '@/components/Cards';
 import Hero from '@/components/Hero';
 import Activities, { type Activity } from '@/components/Activities';
 import EventStrip from '@/components/home/EventStrip';
+import EventNow from '@/components/home/EventNow';
 import Intro from '@/components/home/Intro';
 import ExploreTequis from '@/components/home/ExploreTequis';
 import Featured from '@/components/home/Featured';
@@ -57,6 +59,10 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
   const today = todayInTequis();
   const current = events.filter((e) => eventStatus(e, today) !== 'past');
   const nextEvent = current[0];
+  // Temporada: mientras dura un evento con programa (la Villa Navideña, dic 2026), abre la portada con su foto
+  // y su botón, y lo que hay hoy va en grande debajo. Al terminar, la portada vuelve sola a la de siempre.
+  const nowProgram = nextEvent && eventStatus(nextEvent, today) === 'happening' ? programFor(nextEvent.id) : undefined;
+  const en = lang === 'en';
   const featured = pickFeatured(places, today);
   const guides = guidesFor(lang);
 
@@ -89,14 +95,27 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
         promisePrefix={c.promisePrefix}
         photosLabel={c.photosLabel}
         photoLabel={c.photoLabel}
-        slides={HERO_PHOTOS.map((p, i) => ({ src: p.src, alt: c.heroAlts[i], promise: c.promises[i] }))}
+        slides={[
+          ...(nowProgram
+            ? [{
+                src: PHOTOS.villaCarrusel.src,
+                alt: en ? 'The Villa Navideña carousel in front of the parish church' : 'El carrusel de la Villa Navideña frente a la parroquia',
+                promise: en ? 'Christmas on the plaza' : 'una Navidad en la plaza',
+              }]
+            : []),
+          ...HERO_PHOTOS.map((p, i) => ({ src: p.src, alt: c.heroAlts[i], promise: c.promises[i] })),
+        ]}
         actions={[
-          { label: c.thisMonth, href: h('/eventos') },
+          nowProgram ? { label: en ? 'Villa Navideña: what’s on today' : 'Villa Navideña: qué hay hoy', href: h(`/evento/${nextEvent.slug}`) } : { label: c.thisMonth, href: h('/eventos') },
           { label: c.thingsToDo, href: h('/lugares') },
         ]}
       />
 
-      {nextEvent && <EventStrip event={nextEvent} today={today} lang={lang} />}
+      {nowProgram ? (
+        <EventNow event={nextEvent} program={nowProgram} today={today} lang={lang} />
+      ) : (
+        nextEvent && <EventStrip event={nextEvent} today={today} lang={lang} />
+      )}
 
       <Intro doors={doors} lang={lang} today={today} />
 
