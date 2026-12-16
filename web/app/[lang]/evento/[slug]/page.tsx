@@ -113,6 +113,9 @@ export default async function EventoPage({ params }: PageProps<'/[lang]/evento/[
     organizer: event.organizerName ? { '@type': 'Organization', name: event.organizerName } : undefined,
     offers,
     // Cada actividad del programa que todavía no pasa, como evento propio (lo mismo que se ve en la ficha).
+    // Sin superEvent: ya van dentro del evento, y Google valida ese Event anidado como uno más (solo con
+    // nombre y url dio 73 errores de "falta location/startDate" en dic 2026). Sin endDate ni performer:
+    // el programa solo trae la hora de inicio y no se inventan.
     subEvent: program
       ? program.days
           .filter((d) => d.date >= today)
@@ -120,6 +123,9 @@ export default async function EventoPage({ params }: PageProps<'/[lang]/evento/[
             d.items.map((it) => ({
               '@type': 'Event',
               name: it.title[lang],
+              description: en
+                ? `${it.title.en}, at ${venueName(it.venue, lang)}. Free activity in the ${event.title} program, in Tequisquiapan, Querétaro, Mexico.`
+                : `${it.title.es}, en ${venueName(it.venue, lang)}. Actividad gratuita del programa de ${event.title}, en Tequisquiapan, Querétaro.`,
               startDate: itemStartISO(d.date, it.time),
               eventStatus: 'https://schema.org/EventScheduled',
               eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
@@ -131,7 +137,7 @@ export default async function EventoPage({ params }: PageProps<'/[lang]/evento/[
                 address: { '@type': 'PostalAddress', addressLocality: 'Tequisquiapan', addressRegion: 'Querétaro', addressCountry: 'MX' },
               },
               organizer: event.organizerName ? { '@type': 'Organization', name: event.organizerName } : undefined,
-              superEvent: { '@type': 'Event', name: event.title, url: pageUrl },
+              offers: { '@type': 'Offer', url: pageUrl, price: 0, priceCurrency: 'MXN', availability: 'https://schema.org/InStock' },
             })),
           )
       : undefined,
