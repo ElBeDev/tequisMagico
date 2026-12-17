@@ -11,6 +11,7 @@ Todo lo del proyecto en un solo lugar. Empieza por "El proyecto hoy" y luego ve 
 | [`web/plan-seo-2026-11.md`](web/plan-seo-2026-11.md) | Diagnóstico con datos de Search Console (API), plan SEO por fases con su estado, y línea base para medir |
 | [`web/busquedas-transporte-2026-11.md`](web/busquedas-transporte-2026-11.md) | Qué busca la gente sobre transporte a, dentro y desde Tequis (Search Console + autocompletado de Google), qué nos falta y qué páginas hacer |
 | [`web/plan-rendimiento-2026-11.md`](web/plan-rendimiento-2026-11.md) | Rendimiento con PageSpeed (API): diagnóstico, tareas con su estado, lo que se descartó y mediciones de antes y después |
+| [`web/revision-2026-12-17.md`](web/revision-2026-12-17.md) | Revisión del 17 dic 2026: PageSpeed, Search Console, Umami (con bots de Singapur y Beijing que hay que filtrar) y clics de `/go/`, con lo que sigue |
 | [`marca/README.md`](marca/README.md) | El logo: qué archivo usar en cada fondo, colores y reglas |
 | [`negocio/prospectos-presencia-digital.md`](negocio/prospectos-presencia-digital.md) | Negocios sin web, con la web caída o con poca presencia en línea, para ofrecerles servicios. Se agrega cada negocio al revisarlo |
 | [`negocio/campana-correos-2026-11.md`](negocio/campana-correos-2026-11.md) | Campaña de primer contacto con los negocios del registro: reparto, calendario y bitácora de envíos. Los textos están en [`negocio/campana-correos-mensajes.md`](negocio/campana-correos-mensajes.md) |

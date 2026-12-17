@@ -182,6 +182,8 @@ Antes de cada una: revisar Tequisquiapan.travel por cambios al programa y compar
 - **Solo lugares confirmados.** Lo que se presume en las redes cumple la misma regla que la portada de la web.
 - **Mismos datos que la web:** nada de calificaciones ni reseñas de la carga inicial, y nada que no tenga fuente.
 - El enlace de cada publicación va a la página de la web (ficha, guía o evento), no a la portada.
+- **Marca de origen (desde el 17 dic 2026):** `deploy/meta-post.mjs` agrega solo `?utm_source=facebook&utm_medium=social&utm_campaign=<archivo>` a los enlaces de tequismagico.com del texto de Facebook. En Instagram no, porque el enlace del texto no se puede tocar. Por qué: Umami no tenía **ni una** visita de Facebook o Instagram (ni siquiera el `fbclid` que Facebook agrega solo a cada clic), o sea que nadie ha tocado los enlaces de las publicaciones. Ver [`../web/revision-2026-12-17.md`](../web/revision-2026-12-17.md).
+- **Enlace de la biografía de Instagram** (lo cambia el dueño en la app, Editar perfil → Enlaces): `https://tequismagico.com/?utm_source=instagram&utm_medium=social&utm_campaign=bio`, para saber cuánta gente llega de ahí.
 - **Excepción: la Travel Shop de Expedia** (`expedia.mx/shop/tequismagico`). Expedia la hizo para compartirla en redes y sus términos (9.2) piden marcar la publicación con **#ad** en un lugar visible. Es el único enlace de afiliado que va directo en redes; los demás programas (Discover Cars, CJ) lo prohíben o piden declararlo aparte. Imagen: tarjeta de marca, sin fotos de los hoteles.
 
 ## Mensajes a los negocios

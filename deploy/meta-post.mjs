@@ -10,6 +10,8 @@
 //   node deploy/meta-post.mjs ... --solo fb|ig
 //   node deploy/meta-post.mjs --video reel.mp4 --portada cuadro.jpg --texto-fb … --texto-ig …  # video vertical: reel en IG
 //   node deploy/meta-post.mjs --estado                                         # token, página e IG
+//   Los enlaces a tequismagico.com del texto de Facebook salen con utm_source=facebook y la campaña del
+//   nombre del archivo (o --campana nombre). Ver conUtm abajo.
 //
 // Instagram pide la foto en una URL pública y en JPEG: el script la convierte (sips, macOS), la sube por
 // scp a /srv/tequis/uploads/redes/ del VPS y usa https://panel.tequismagico.com/uploads/redes/<archivo>.
@@ -80,7 +82,25 @@ const foto = opt('foto');
 if (video ? !existsSync(video) : !foto || !existsSync(foto)) die('Falta --foto <archivo> (PNG o JPEG) o --video <archivo.mp4>.');
 if (portada && !existsSync(portada)) die(`No existe la portada ${portada}.`);
 const leer = (f) => (f ? readFileSync(f, 'utf8').trim() : undefined);
-const textoFb = leer(opt('texto-fb') || opt('texto'));
+// Enlaces a tequismagico.com en Facebook: llevan utm_source=facebook para que Umami los cuente aparte
+// (el 17 dic 2026 no había ni una visita de redes, y sin marca no se sabe si es porque nadie toca o porque
+// el navegador de Facebook no manda el origen). La campaña es el nombre del archivo de texto
+// ("08-villa-programa-fb.txt" → "08-villa-programa") o --campana. En Instagram no se marca: el enlace del
+// texto no se puede tocar, la gente lo escribe a mano. El de la biografía se marca en la app (ver
+// docs/negocio/redes-sociales-meta.md).
+const campana = opt('campana') || basename(opt('texto-fb') || opt('texto') || 'post', '.txt').replace(/-(fb|ig)(-.*)?$/, '');
+const conUtm = (texto) =>
+  texto?.replace(/(?:https?:\/\/)?(?:www\.)?tequismagico\.com(?:\/[^\s)>\]]*)?/g, (m) => {
+    const punto = m.match(/[.,;:!?]+$/)?.[0] ?? ''; // "…/villa-navidena." al final de una frase
+    const limpio = m.slice(0, m.length - punto.length);
+    if (/[?&]utm_/.test(limpio)) return m;
+    const url = new URL(limpio.startsWith('http') ? limpio : `https://${limpio}`);
+    url.searchParams.set('utm_source', 'facebook');
+    url.searchParams.set('utm_medium', 'social');
+    url.searchParams.set('utm_campaign', campana);
+    return url.href + punto;
+  });
+const textoFb = conUtm(leer(opt('texto-fb') || opt('texto')));
 const textoIg = leer(opt('texto-ig') || opt('texto'));
 const solo = opt('solo');
 const hacerFb = solo !== 'ig';

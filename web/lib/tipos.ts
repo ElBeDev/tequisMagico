@@ -147,9 +147,15 @@ export const TYPE_PAGES: TypePage[] = [
     keys: ['Bar', 'Wine Bar'],
     label: { es: 'Bares', en: 'Bars' },
     title: { es: 'Bares y bares de vino en Tequisquiapan', en: 'Bars and wine bars in Tequisquiapan' },
+    // "bares en tequisquiapan" / "bar tequisquiapan": posición 8.6 sin clics (Search Console, dic 2026).
+    // El título dice cuántos son y dónde caen, como "hoteles con alberca".
+    metaTitle: {
+      es: (n) => `Bares en Tequisquiapan: ${n} para la noche, del centro a las terrazas`,
+      en: (n) => `Bars in Tequisquiapan: ${n} for a night out, downtown and rooftop terraces`,
+    },
     description: {
-      es: (n) => `${n} bares y bares de vino en Tequisquiapan, Querétaro, con mapa y cómo llegar.`,
-      en: (n) => `${n} bars and wine bars in Tequisquiapan, Querétaro, with a map and directions.`,
+      es: (n) => `${n} bares y bares de vino en Tequisquiapan, Querétaro: terrazas, cantina y bar de vino, con su ubicación en el mapa y cómo llegar.`,
+      en: (n) => `${n} bars and wine bars in Tequisquiapan, Querétaro: terraces, a cantina and a wine bar, with each one on the map and directions.`,
     },
     intro: { es: 'Bares y bares de vino para la noche en Tequis.', en: 'Bars and wine bars for a night out in Tequis.' },
   },
@@ -160,14 +166,16 @@ export const TYPE_PAGES: TypePage[] = [
     keys: ['Mercado'],
     label: { es: 'Mercados', en: 'Markets' },
     title: { es: 'Mercados de artesanías en Tequisquiapan', en: 'Craft markets in Tequisquiapan' },
-    // Se busca "mercado de artesanías tequisquiapan horario" (Search Console, nov 2026). Los tres tienen horario.
+    // Se busca "mercado de artesanías tequisquiapan (horario)" y "mercado tequisquiapan", en singular
+    // (Search Console, 18 nov – 16 dic 2026: 310 apariciones en la posición 8.6, sin clics). El título
+    // va en singular, como se busca; la descripción dice que son varios. Los tres tienen horario.
     metaTitle: {
-      es: () => 'Mercados de artesanías en Tequisquiapan: horarios y cómo llegar',
-      en: () => 'Craft markets in Tequisquiapan: opening hours and directions',
+      es: () => 'Mercado de artesanías de Tequisquiapan: horario, dónde está y qué venden',
+      en: () => 'Tequisquiapan craft market: opening hours, location and what to buy',
     },
     description: {
-      es: (n) => `${n} mercados de Tequisquiapan: artesanías, cestería y comida regional, con horarios y cómo llegar.`,
-      en: (n) => `${n} markets in Tequisquiapan: crafts, basketry and regional food, with opening hours and directions.`,
+      es: (n) => `El mercado de artesanías y los otros ${n - 1} mercados del centro de Tequisquiapan: horario de cada uno, dónde está en el mapa y qué venden: artesanías, cestería y comida regional.`,
+      en: (n) => `The craft market and the other ${n - 1} markets in downtown Tequisquiapan: opening hours, where each one is on the map and what they sell: crafts, basketry and regional food.`,
     },
     intro: {
       es: 'Los mercados de artesanías y el mercado municipal, casi todos a unas cuadras de la plaza. Lleva efectivo.',

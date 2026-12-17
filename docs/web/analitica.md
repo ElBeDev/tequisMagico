@@ -44,3 +44,7 @@ Dos trampas de la instalación del 2 dic 2026:
 ## Respaldo
 
 Desde el 2 dic 2026, `deploy/tequis-backup` (en el VPS, `/usr/local/bin/tequis-backup`) guarda también `umami-<fecha>.dump` cada día, con el usuario de Umami (lee `DATABASE_URL` de `/etc/tequis/umami.env`, que el grupo `tequis` puede leer). Se borran a los 14 días, como los demás.
+
+## Bots en el tablero
+
+Desde el 7 dic 2026 llegan ~25 sesiones diarias de **Singapur y Beijing** (idioma `zh-CN`, sin referente, una página, pantallas de laptop con tamaños distintos cada vez): un rastreador con navegador real. Son casi la mitad de los visitantes. Para ver lo real, elige el segmento **"Sin bots (sin Singapur ni China)"** arriba del tablero (creado el 17 dic 2026 directo en la tabla `segment` de Umami: país distinto de SG y de CN). Detalle en [`revision-2026-12-17.md`](revision-2026-12-17.md).

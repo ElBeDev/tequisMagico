@@ -112,7 +112,21 @@ Regla del dueño: **todo lo que hagamos tiene que dejar dinero**. Por eso cada f
 
 **Qué ya paga** (1 dic 2026): **GetYourGuide** (`AFFILIATE_GETYOURGUIDE="+partner_id=MWFKQ4L&cmp={sid}"`), **Booking** (taxi y hospedaje, `AFFILIATE_BOOKING`, CJ AID 17293137) y **Suntransfers** (`AFFILIATE_SUNTRANSFERS`, CJ AID 17183471), todas en `/etc/tequis/panel.env`; **Civitatis** desde el 2 dic (`AFFILIATE_CIVITATIS="+aid=117003&cmp={sid}"`). Discover Cars ya se mide y empieza a pagar en cuanto se ponga su plantilla, al aprobarse.
 
+## Avance (17 dic 2026): el regreso y las vans
+
+Search Console (18 nov – 16 dic): `/en/transfers` tuvo 900 apariciones y 0 clics, en la posición 36.8. La búsqueda más grande era **al revés**, de Tequis a la CDMX: "door to door shuttle from tequisquiapan to mexico city" (44, posición 14.6), "round trip shuttle from tequisquiapan to mexico city" (35), "private shuttle service…" (34), "drop off / pickup / ride service from tequisquiapan to mexico city" y "hotel transfer from tequisquiapan to mexico city". En `/traslados` (español) salían las de "van service" y "transportation service". La página solo tenía un párrafo de regreso.
+
+Cambios en `web/app/[lang]/traslados/page.tsx`:
+- **Título** en las dos direcciones: "Tequisquiapan to Mexico City shuttle and back: door to door, round trip, van" / "Traslado CDMX–Tequisquiapan, ida y vuelta: puerta a puerta, van y autobús". H1: "Tequis–Mexico City shuttle" / "Traslados CDMX–Tequis".
+- **Sección propia del regreso** (Tequis → hotel en la CDMX, AICM o AIFA, paradas, vuelo, viaje redondo, ETN y Uber Reserve).
+- **Tabla de precios por vehículo** (sedán a van de 18, con el costo por persona lleno): son las tarifas de la sección 3 de [`investigacion-transporte-2026-11.md`](../datos/investigacion-transporte-2026-11.md), sin nombrar a la empresa (la nota de esa investigación lo pide).
+- Fila "Van para grupos" en la tabla resumen y tres preguntas nuevas (regreso, redondo, van), que entran al FAQ de datos estructurados.
+
+También salen búsquedas "Mexico City to Querétaro" y "to Val'Quirico" (posición 40–57): no son nuestro tema y no se atacan.
+
 ## Pendiente
+
+- [ ] **Medir a mediados de enero de 2027** el efecto del cambio del 17 dic en `/en/transfers` (línea base: 900 apariciones, 0 clics, posición 36.8; "door to door shuttle from tequisquiapan to mexico city" en la 14.6).
 
 - [x] Punto 1 hecho (29 nov): `/traslados` y enlaces en la guía práctica. Falta desplegar.
 - [x] Desplegado el 29 nov: `/traslados`, la guía práctica y `/go/x/`.
