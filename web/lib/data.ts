@@ -165,15 +165,25 @@ export type PlaceSummary = Pick<
   'id' | 'slug' | 'name' | 'category' | 'subcategory' | 'subcategoryKey' | 'featureKeys' | 'shortDescription' | 'priceRange' | 'thumbnailUrl' | 'latitude' | 'longitude' | 'sponsored'
 >;
 
+/** ¿Tiene fotos del propio negocio? Las de Commons (directas o de nuestra copia) son la foto genérica. */
+export function hasOwnPhotos(p: Pick<Place, 'imageUrls'>): boolean {
+  return p.imageUrls.some((u) => !u.includes('wikimedia.org') && !u.includes('/uploads/commons/'));
+}
+
 /**
  * ¿La ficha va a Google? Las que no tienen datos confirmados (`content_verified`) ni web propia son
  * fichas delgadas (casi todas del DENUE o del directorio de Turismo, con foto genérica): Search
  * Console las marcaba "rastreada: actualmente sin indexar" y bajan la calidad del sitio entero. Siguen
  * en la web y en la app, pero con `noindex` y fuera del sitemap; salen solas en cuanto se confirman
  * o se les agrega su web en el panel.
+ *
+ * Desde el 17 dic 2026 (decisión del dueño) también se indexan las que tienen cuenta oficial de
+ * Facebook o Instagram y fotos propias, aunque la cuenta no publique en 2026 y por eso no estén
+ * confirmadas: ya no son delgadas, llevan el aviso "llama antes de ir", y Google las mostraba en la
+ * posición 5–10 (Gorditas Las Crucitas, Pizzas Don Rigo…: docs/web/revision-2026-12-17.md).
  */
-export function isIndexable(p: Pick<Place, 'contentVerified' | 'website'>): boolean {
-  return p.contentVerified || !!p.website;
+export function isIndexable(p: Pick<Place, 'contentVerified' | 'website' | 'facebookUrl' | 'instagramUrl' | 'imageUrls'>): boolean {
+  return p.contentVerified || !!p.website || (!!(p.facebookUrl || p.instagramUrl) && hasOwnPhotos(p));
 }
 
 export function toSummary(p: Place): PlaceSummary {

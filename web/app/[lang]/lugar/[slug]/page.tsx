@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { BadgeCheck, Globe, Info, Mail, MapPin, MessageCircle, Navigation, Phone } from 'lucide-react';
-import { SITE_URL, categoryInfo, foldText, fullAddress, getPlace, getPlaces, isIndexable, localityOf, placeKey, priceInfo, type Place } from '@/lib/data';
+import { SITE_URL, categoryInfo, foldText, fullAddress, getPlace, getPlaces, hasOwnPhotos, isIndexable, localityOf, placeKey, priceInfo, type Place } from '@/lib/data';
 import { PLATFORM_LABELS, bookingCtas, goHref, relFor, type Cta } from '@/lib/go';
 import { dict } from '@/lib/dict';
 import { LANGS, alternates, href, langOf, type Lang } from '@/lib/i18n';
@@ -69,7 +69,7 @@ function metaDescription(place: Place, lang: Lang): string {
     /\$\s?\d/.test(place.fullDescription) && (en ? 'prices' : 'precios'),
     place.phoneNumber && (en ? 'phone' : 'teléfono'),
     place.scheduleText && Object.keys(place.scheduleText).length > 0 && (en ? 'opening hours' : 'horario'),
-    place.imageUrls.some((u) => !u.includes('wikimedia.org') && !u.includes('/uploads/commons/')) && (en ? 'photos' : 'fotos'),
+    hasOwnPhotos(place) && (en ? 'photos' : 'fotos'),
   ].filter(Boolean) as string[];
   const list = [...has, en ? 'map and directions' : 'mapa y cómo llegar'].join(', ');
   const lead = place.shortDescription ? `${place.shortDescription}. ` : '';
