@@ -104,3 +104,10 @@ WHERE id IN ('05b8540e-e5c6-5b03-83ef-5d7a770fac7d', '518a2985-d59e-58fe-85ef-16
 UPDATE places SET name = 'Residencia La Herencia', phone_number = '55-8804-3636',
   content_verified = true, updated_at = now()
 WHERE id = 'b373a972-ed32-40d0-972d-679ce2ec93f3';
+
+-- Residencia La Herencia: el anuncio de Airbnb que enlaza su Facebook (sección Enlaces). Es la casa entera
+-- ("Casa para 14 con jardín privado y 5 recámaras", 4.5 con 4 evaluaciones) y no incluye la suite con jacuzzi.
+INSERT INTO place_booking_links (place_id, platform, url, checked_at, notes)
+VALUES ('b373a972-ed32-40d0-972d-679ce2ec93f3', 'airbnb', 'https://www.airbnb.mx/rooms/46491800', '2026-12-17',
+  'Residencia La Herencia: su Facebook (hotellaherencia) enlaza este anuncio. Casa entera para 14, 5 recámaras, 17 dic 2026')
+ON CONFLICT (place_id, platform) DO UPDATE SET url = EXCLUDED.url, checked_at = EXCLUDED.checked_at, notes = EXCLUDED.notes;
