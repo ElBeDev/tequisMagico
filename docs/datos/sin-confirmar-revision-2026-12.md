@@ -80,7 +80,7 @@ Leyenda: ✅ confirmada · ⏸ sigue sin confirmar (con la fecha de su última s
 ## Decidido por el dueño (17 dic 2026)
 
 - **Dados de baja** (soft-delete, siguen en prospectos): Asadero Ajúa, La Taberna Alemana, Alux Resto Café y Hotel Casa Frida.
-- **La Herencia confirmada** como **Residencia La Herencia**, con el teléfono 55 8804 3636; redirección `hotel-boutique-la-herencia` → `residencia-la-herencia`. Se le agregó el Airbnb que enlaza su Facebook (`airbnb.mx/rooms/46491800`): es la casa entera para 14 con 5 recámaras, sin la suite con jacuzzi.
+- **La Herencia confirmada** como **Residencia La Herencia**, con el teléfono 55 8804 3636; redirección `hotel-boutique-la-herencia` → `residencia-la-herencia`. Se le agregó el Airbnb que enlaza su Facebook (`airbnb.mx/rooms/46491800`): es la casa entera para 14 con 5 recámaras, sin la suite con jacuzzi. Descripción (es/en) reescrita como casa en renta y sin «Jacuzzi» en amenidades (sale de `/con-jacuzzi`); la subcategoría sigue en «Hotel Boutique».
 - Tras esto: 146 lugares activos confirmados y 28 sin confirmar.
 
 ## Para decidir (dueño)

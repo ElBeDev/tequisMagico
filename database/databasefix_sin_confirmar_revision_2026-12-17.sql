@@ -111,3 +111,13 @@ INSERT INTO place_booking_links (place_id, platform, url, checked_at, notes)
 VALUES ('b373a972-ed32-40d0-972d-679ce2ec93f3', 'airbnb', 'https://www.airbnb.mx/rooms/46491800', '2026-12-17',
   'Residencia La Herencia: su Facebook (hotellaherencia) enlaza este anuncio. Casa entera para 14, 5 recámaras, 17 dic 2026')
 ON CONFLICT (place_id, platform) DO UPDATE SET url = EXCLUDED.url, checked_at = EXCLUDED.checked_at, notes = EXCLUDED.notes;
+
+-- Residencia La Herencia: descripción de casa en renta (decisión del dueño, 17 dic 2026), con los datos del
+-- anuncio de Airbnb (14 huéspedes, 5 recámaras, 8 camas, 5 baños; no incluye la suite con jacuzzi) y lo que
+-- ya teníamos del jardín. Sin Jacuzzi en amenidades: no se renta con la casa. Se quita la fecha de cierre
+-- del 22 dic al 3 ene, que era de su ficha de hotel en Booking.
+UPDATE places SET
+  short_description = 'Casa entera para 14 personas, con 5 recámaras y jardín, al sur del centro',
+  full_description = 'Casa en renta en Noradino Rubio 45, sobre el Camino al Cerrito, a unos 1.9 km al sur de la Plaza Miguel Hidalgo. Se renta entera, para hasta 14 personas: 5 recámaras, 8 camas y 5 baños, con cocina equipada, comedor para 10, cantina, comedor al aire libre y fogata. Los edificios son de ladrillo y dan a un jardín con lavanda, cipreses y una fuente de cantera. La renta no incluye la suite con jacuzzi. Se reserva por Airbnb o por WhatsApp.',
+  amenities = array_remove(amenities, 'Jacuzzi'), updated_at = now()
+WHERE id = 'b373a972-ed32-40d0-972d-679ce2ec93f3';
