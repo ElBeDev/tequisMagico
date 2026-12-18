@@ -916,7 +916,7 @@ export const PLACES_EN: Record<string, PlaceEn> = {
     shortDescription: 'Hotel on Guillermo Prieto street, 150 m from the main square',
     fullDescription: 'A hotel at Guillermo Prieto 17, downtown, about 150 meters from Plaza Miguel Hidalgo. It is listed in the municipal tourism office’s lodging directory and in INEGI’s business census. It has no website of its own: confirm services and rates by email before booking.',
   },
-  'b373a972-ed32-40d0-972d-679ce2ec93f3': { // Hotel Boutique La Herencia (alta 1 dic 2026)
+  'b373a972-ed32-40d0-972d-679ce2ec93f3': { // Residencia La Herencia (alta 1 dic 2026; antes Hotel Boutique La Herencia)
     shortDescription: 'Boutique hotel with gardens, a fountain and an outdoor hot tub, south of downtown',
     fullDescription: 'A boutique hotel at Noradino Rubio 45, on the Camino al Cerrito, about 1.9 km south of Plaza Miguel Hidalgo. Its rooms, in brick buildings, open onto gardens with lavender, cypress trees, umbrellas and a stone fountain, and there is an outdoor hot tub and loungers. According to its listing on booking platforms, it closes from December 22 to January 3. Book by WhatsApp.',
   },

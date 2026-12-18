@@ -86,3 +86,21 @@ WHERE id = '05327264-455e-5fbb-96e6-9492f7cf0c4b';
 -- en dic 2025: se agrega la web, pero no se confirma.
 UPDATE places SET website = 'https://hotelelpedregal3.wixsite.com/hotel-el-pedregal', updated_at = now()
 WHERE id = '1f6a9890-b7d6-51c2-a948-a44262d6b891';
+
+-- Decisiones del dueño (17 dic 2026).
+
+-- Bajas (soft-delete; siguen en docs/negocio/prospectos-presencia-digital.md):
+-- Asadero Ajúa: cerró; Birria Los Compadres ocupa el local desde ago 2025.
+-- La Taberna Alemana: Google Maps "cerrado permanentemente"; nada desde feb 2024.
+-- Alux Resto Café: borró su Facebook y su Instagram; Maps "cerrado temporalmente".
+-- Hotel Casa Frida: Maps "cerrado temporalmente"; nada desde mar 2023.
+UPDATE places SET is_active = false, updated_at = now()
+WHERE id IN ('05b8540e-e5c6-5b03-83ef-5d7a770fac7d', '518a2985-d59e-58fe-85ef-168bc9bded15',
+             '793e71e8-82a3-5e04-8767-231bbea49167', '18962096-51ee-5d88-8f20-e663684b2440');
+
+-- Hotel Boutique La Herencia → Residencia La Herencia: su Facebook de siempre (facebook.com/hotellaherencia)
+-- ahora lleva ese nombre, publicó el 19 ene 2026 y da el 55 8804 3636 (ya era su WhatsApp). Cambia el slug:
+-- redirección hotel-boutique-la-herencia → residencia-la-herencia en web/lib/redirects.ts.
+UPDATE places SET name = 'Residencia La Herencia', phone_number = '55-8804-3636',
+  content_verified = true, updated_at = now()
+WHERE id = 'b373a972-ed32-40d0-972d-679ce2ec93f3';

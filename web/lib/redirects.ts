@@ -35,4 +35,6 @@ export const PLACE_REDIRECTS: Record<string, string> = {
   'villas-amalu': 'villas-amalur',
   // 19 nov 2026: "Querencia Media Luna" con el nombre de su página (databasefix_querencia_media_luna_2026-11-19.sql).
   'querencia-media-luna': 'taller-artesanal-querencia-media-luna',
+  // 17 dic 2026: "Hotel Boutique La Herencia" con el nombre actual de su Facebook (databasefix_sin_confirmar_revision_2026-12-17.sql).
+  'hotel-boutique-la-herencia': 'residencia-la-herencia',
 };

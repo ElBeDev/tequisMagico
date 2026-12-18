@@ -77,7 +77,16 @@ Leyenda: ✅ confirmada · ⏸ sigue sin confirmar (con la fecha de su última s
 - Datos corregidos o agregados: teléfono y horario de Rincón Austriaco; Instagram de El Atorón y de Casa Pahpaqui; Facebook nuevo de Capricho's; webs de Río 33, St. George, Posada San Francisco y El Pedregal.
 - Las 33 restantes ya se indexan si tienen cuenta oficial y fotos propias (regla del 17 dic), con el aviso "llama antes de ir".
 
+## Decidido por el dueño (17 dic 2026)
+
+- **Dados de baja** (soft-delete, siguen en prospectos): Asadero Ajúa, La Taberna Alemana, Alux Resto Café y Hotel Casa Frida.
+- **La Herencia confirmada** como **Residencia La Herencia**, con el teléfono 55 8804 3636; redirección `hotel-boutique-la-herencia` → `residencia-la-herencia`.
+- Tras esto: 146 lugares activos confirmados y 28 sin confirmar.
+
 ## Para decidir (dueño)
+
+Puntos 1 y 2: resueltos arriba.
+
 
 1. **Bajas probables** (la regla: el dueño decide):
    - **Asadero Ajúa:** cerró (otro negocio, Birria Los Compadres, ocupa el local desde ago 2025).
