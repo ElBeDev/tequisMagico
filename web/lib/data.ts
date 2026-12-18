@@ -231,6 +231,7 @@ const SUBCATEGORY_PLURALS: Record<string, string> = {
   'Spa': 'Spas',
   'Cabañas': 'Cabañas',
   'Glamping': 'Glamping',
+  'Casa de renta': 'Casas de renta',
   'Antojitos': 'Antojitos',
   'Mariscos': 'Mariscos',
   'Parrilla': 'Cortes y parrilla',

@@ -1094,6 +1094,7 @@ export const SUBCATEGORIES_EN: Record<string, { singular: string; plural: string
   'Wine Bar': { singular: 'Wine bar', plural: 'Wine bars' },
   'Cabañas': { singular: 'Cabin', plural: 'Cabins' }, // plural en español: Cabañas,
   'Glamping': { singular: 'Glamping', plural: 'Glamping sites' }, // plural en español: Glamping,
+  'Casa de renta': { singular: 'Rental house', plural: 'Rental houses' }, // plural en español: Casas de renta,
   'Parrilla': { singular: 'Grill', plural: 'Grills' },
   'Temazcal': { singular: 'Temazcal', plural: 'Temazcales' },
   'Centro Cultural': { singular: 'Cultural center', plural: 'Cultural centers' },

@@ -101,7 +101,7 @@ enum Subcategory {
         "Nevería": "Neverías", "Hotel": "Hoteles", "Hotel Boutique": "Hoteles boutique",
         "Monumento": "Monumentos", "Museo": "Museos", "Parque": "Parques", "Plaza": "Plazas",
         "Templo": "Templos", "Mercado": "Mercados", "Dulcería": "Dulcerías", "Spa": "Spas",
-        "Cabañas": "Cabañas", "Glamping": "Glamping", "Antojitos": "Antojitos", "Mariscos": "Mariscos",
+        "Cabañas": "Cabañas", "Glamping": "Glamping", "Casa de renta": "Casas de renta", "Antojitos": "Antojitos", "Mariscos": "Mariscos",
         "Parrilla": "Cortes y parrilla", "Panadería": "Panaderías", "Cervecería": "Cervecerías",
         "Temazcal": "Temazcales", "Cabalgata": "Cabalgatas", "Mina de ópalo": "Minas de ópalo",
         "Granja": "Granjas", "Hacienda": "Haciendas", "Galería": "Galerías",

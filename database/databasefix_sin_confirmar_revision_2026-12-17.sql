@@ -121,3 +121,8 @@ UPDATE places SET
   full_description = 'Casa en renta en Noradino Rubio 45, sobre el Camino al Cerrito, a unos 1.9 km al sur de la Plaza Miguel Hidalgo. Se renta entera, para hasta 14 personas: 5 recámaras, 8 camas y 5 baños, con cocina equipada, comedor para 10, cantina, comedor al aire libre y fogata. Los edificios son de ladrillo y dan a un jardín con lavanda, cipreses y una fuente de cantera. La renta no incluye la suite con jacuzzi. Se reserva por Airbnb o por WhatsApp.',
   amenities = array_remove(amenities, 'Jacuzzi'), updated_at = now()
 WHERE id = 'b373a972-ed32-40d0-972d-679ce2ec93f3';
+
+-- Subcategoría nueva "Casa de renta" (decisión del dueño, 17 dic 2026): la casa se renta entera. Plural y
+-- traducción en web/lib/data.ts, web/lib/i18n/data-en.ts y ModelsPlaceCategory.swift.
+UPDATE places SET subcategory = 'Casa de renta', updated_at = now()
+WHERE id = 'b373a972-ed32-40d0-972d-679ce2ec93f3';
