@@ -31,6 +31,7 @@ Todo lo del proyecto en un solo lugar. Empieza por "El proyecto hoy" y luego ve 
 | [`app-ios/roadmap.md`](app-ios/roadmap.md) | Estado completo y roadmap de la app iOS: qué está hecho, qué falta, bugs, auditoría, legal |
 | [`app-ios/app-store.md`](app-ios/app-store.md) | Subir la app al App Store: qué se dejó listo, pasos en App Store Connect, texto de la ficha, privacidad, capturas y riesgos de revisión |
 | [`panel/panel-admin.md`](panel/panel-admin.md) | El panel de administración (`web-admin/`): qué hace, cómo se protege, cómo correrlo |
+| [`datos/sin-confirmar-revision-2026-12.md`](datos/sin-confirmar-revision-2026-12.md) | Revisión del 17 dic 2026 de las 45 fichas sin confirmar: método para fechar publicaciones de Facebook e Instagram, resultado por ficha y bajas por decidir |
 | [`datos/base-de-datos.md`](datos/base-de-datos.md) | La base PostgreSQL: archivos SQL, qué datos están verificados y cuáles no |
 | [`datos/creditos-imagenes.md`](datos/creditos-imagenes.md) | Origen y licencia de cada foto (atribución obligatoria) |
 | [`datos/investigacion-guias-2026-11.md`](datos/investigacion-guias-2026-11.md) | Investigación con fuentes de las guías de la web: viñedos, queserías, familia, Bernal; lugares de la base que no existen |
