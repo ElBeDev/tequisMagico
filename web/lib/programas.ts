@@ -248,6 +248,56 @@ const PROGRAMS: Record<string, EventProgram> = {
 
 export const programFor = (eventId: string): EventProgram | undefined => PROGRAMS[eventId];
 
+// La siguiente edición de un evento anual que ya pasó, cuando la gente ya la busca por año. Search Console
+// (dic 2026): "feria del queso y el vino tequisquiapan 2027", posición 8.8. Solo lo que está en una fuente;
+// nunca una fecha sin anunciar. `after` es el año de la última edición: al poner la de 2027 en el panel se
+// quita solo. Investigación: docs/datos/investigacion-eventos-2027.md §2.
+export type NextEdition = {
+  after: number;
+  seo: EventProgram['seo'];
+  heading: Text;
+  /** Invitación corta para la portada. */
+  teaser: { text: Text; link: Text };
+  facts: Text[];
+  sources: { label: string; url: string }[];
+};
+
+const FERIA_2027: NextEdition = {
+  after: 2026,
+  seo: {
+    es: {
+      title: 'Feria del Queso y el Vino Tequisquiapan 2027: fechas por anunciar',
+      description: 'Las fechas de 2027 aún no se anuncian. Cuándo suele ser, dónde se hace y cómo fueron las ediciones de 2025 y 2026, con entrada libre. Tequisquiapan, Querétaro.',
+    },
+    en: {
+      title: 'Tequisquiapan Cheese and Wine Fair 2027: dates to be announced',
+      description: 'The 2027 dates have not been announced yet. When it is usually held, where it takes place and how the 2025 and 2026 editions went, with free admission. Querétaro, Mexico.',
+    },
+  },
+  heading: { es: 'Feria del Queso y el Vino 2027: lo que se sabe', en: 'Cheese and Wine Fair 2027: what we know' },
+  teaser: {
+    text: { es: 'La Feria del Queso y el Vino 2027 todavía no tiene fechas.', en: 'The 2027 Cheese and Wine Fair has no dates yet.' },
+    link: { es: 'Cuándo suele ser y dónde', en: 'When and where it is usually held' },
+  },
+  facts: [
+    { es: 'El municipio todavía no anuncia las fechas de 2027. Si ves un día exacto en otro sitio, confírmalo antes de reservar.', en: 'The town has not announced the 2027 dates yet. If you see exact days on another site, confirm them before you book.' },
+    { es: 'Las dos últimas ediciones empezaron en jueves: la de 2025 fue del 22 de mayo al 8 de junio y la de 2026, del 7 al 24 de mayo.', en: 'The last two editions started on a Thursday: May 22 to June 8 in 2025, and May 7 to 24 in 2026.' },
+    { es: 'La de 2026 se presentó el 14 de abril, unas tres semanas antes de empezar.', en: 'The 2026 edition was presented on April 14, about three weeks before it started.' },
+    { es: 'En 2025 y 2026 la entrada fue libre, en el Parque La Pila, la plaza principal y el Jardín del Arte.', en: 'In 2025 and 2026 admission was free, at Parque La Pila, the main square and the Jardín del Arte.' },
+  ],
+  sources: [
+    { label: 'Secretaría de Turismo (2026)', url: 'https://www.gob.mx/sectur/articulos/tequisquiapan-celebra-50-anos-del-festival-internacional-del-arte-queso-y-vino-2026' },
+    { label: 'El Universal Querétaro (2025)', url: 'https://www.eluniversalqueretaro.mx/vida-q/tequisquiapan-se-prepara-para-el-festival-internacional-del-arte-queso-y-vino-2025/' },
+  ],
+};
+
+const NEXT_EDITIONS: Record<string, NextEdition> = {
+  'de96a0ba-d0e4-4094-ad3a-a3974e6f2f95': FERIA_2027, // Feria Nacional del Queso y Vino
+};
+
+export const nextEditionFor = (eventId: string, lastYear: number): NextEdition | undefined =>
+  NEXT_EDITIONS[eventId]?.after === lastYear ? NEXT_EDITIONS[eventId] : undefined;
+
 /** "24:00" es la medianoche del día anterior en el cartel: en datos estructurados va como 00:00 del día siguiente. */
 export function itemStartISO(date: string, time: string): string {
   if (time === '24:00') {

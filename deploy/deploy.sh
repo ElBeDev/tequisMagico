@@ -11,6 +11,8 @@ case "${1:-}" in
   *) echo "Uso: $0 web|panel" >&2; exit 2 ;;
 esac
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+# Fechas del sitemap: salen de git, que en el servidor no está.
+if [ "$DIR" = web ]; then node "$ROOT/deploy/lastmod.mjs"; fi
 rsync -az --delete --exclude node_modules --exclude .next --exclude '.env*' \
   --exclude tsconfig.tsbuildinfo --exclude public/maplibre-gl-worker.mjs \
   "$ROOT/$DIR/" "$HOST:/srv/tequis/$DIR/"

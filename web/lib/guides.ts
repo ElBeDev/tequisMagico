@@ -475,7 +475,7 @@ export const GUIDES: Guide[] = [
         title: 'Vendimias y festival',
         paragraphs: [
           'La vendimia, la fiesta de la cosecha, va de julio a septiembre: cada viñedo pone su fecha, con pisado de uva, música y comida, y casi siempre con boleto aparte. En 2026 el calendario fue de principios de junio a mediados de septiembre.',
-          'En mayo y junio, el [Festival Internacional del Arte, Queso y Vino](/eventos) reúne bodegas y queserías en el pueblo, con entrada libre. Es la forma más fácil de probar muchos en una sola tarde.',
+          'En mayo y junio, el [Festival Internacional del Arte, Queso y Vino](/evento/feria-nacional-del-queso-y-vino) reúne bodegas y queserías en el pueblo, con entrada libre. Las fechas de 2027 todavía no se anuncian. Es la forma más fácil de probar muchos en una sola tarde.',
         ],
       },
     ],

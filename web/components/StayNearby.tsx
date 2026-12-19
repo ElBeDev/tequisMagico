@@ -20,7 +20,7 @@ export function isAlcoholRelated(...texts: (string | null | undefined)[]): boole
 
 const TEQUIS = { lat: 20.5234, lng: -99.8916 };
 
-function km(a: { lat: number; lng: number }, b: { lat: number; lng: number }): number {
+export function km(a: { lat: number; lng: number }, b: { lat: number; lng: number }): number {
   const r = (d: number) => (d * Math.PI) / 180;
   const h = Math.sin(r(b.lat - a.lat) / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(b.lat)) * Math.sin(r(b.lng - a.lng) / 2) ** 2;
   return 2 * 6371 * Math.asin(Math.sqrt(h));
@@ -54,7 +54,7 @@ export function StayNearby({ stays, src, lang, title, lead, showAll = true }: { 
   if (stays.length === 0) return null;
   const en = lang === 'en';
   return (
-    <section className="mt-16" aria-labelledby={`dormir-${src}`}>
+    <section id="dormir" className="mt-16 scroll-mt-28" aria-labelledby={`dormir-${src}`}>
       <h2 id={`dormir-${src}`} className="font-display text-title leading-none tracking-[-0.01em]">{title ?? (en ? 'Where to stay nearby' : 'Dónde dormir cerca')}</h2>
       {lead && <p className="mt-3 max-w-[60ch] text-muted">{lead}</p>}
       <ul className="mt-6 max-w-[640px]">

@@ -2,9 +2,9 @@ import type { Lang } from '@/lib/i18n';
 import { venueName, type EventProgram as Program, type ProgramDay } from '@/lib/programas';
 
 // Horarios y programa día por día de un evento grande (lib/programas.ts). Server Component: con el
-// revalidate de 5 min de la ficha, los días que ya pasaron se van solos. Se ven los próximos 7 días y el
+// revalidate de 5 min de la ficha, los días que ya pasaron se van solos. Se ven los próximos 3 días y el
 // resto queda en un <details> (sigue en el HTML para Google).
-const SHOWN_DAYS = 7;
+const SHOWN_DAYS = 3;
 
 export function dayLabel(date: string, lang: Lang): string {
   return new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : 'es-MX', { timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long' }).format(

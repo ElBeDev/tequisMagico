@@ -19,7 +19,7 @@ import { LOCALE, alternates, href, langOf } from '@/lib/i18n';
 import { PHOTOS } from '@/lib/photos';
 import { ACTIVITY_DEFS, BIG_WORD_DEFS, HERO_PHOTOS, HOME_COPY as COPY } from '@/lib/home';
 import { NEARBY, TEQUIS } from '@/lib/surroundings';
-import { programFor } from '@/lib/programas';
+import { nextEditionFor, programFor } from '@/lib/programas';
 import { EventCard, EventTile, JsonLd, StoryCard } from '@/components/Cards';
 import Hero from '@/components/Hero';
 import Activities, { type Activity } from '@/components/Activities';
@@ -62,6 +62,13 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
   // Temporada: mientras dura un evento con programa (la Villa Navideña, dic 2026), abre la portada con su foto
   // y su botón, y lo que hay hoy va en grande debajo. Al terminar, la portada vuelve sola a la de siempre.
   const nowProgram = nextEvent && eventStatus(nextEvent, today) === 'happening' ? programFor(nextEvent.id) : undefined;
+  // Un evento anual que ya pasó y cuya siguiente edición ya buscan (la Feria del Queso y el Vino 2027).
+  const soon = events
+    .filter((e) => eventStatus(e, today) === 'past')
+    .flatMap((e) => {
+      const next = nextEditionFor(e.id, Number(e.startDate.slice(0, 4)));
+      return next ? [{ slug: e.slug, ...next.teaser }] : [];
+    });
   const en = lang === 'en';
   const featured = pickFeatured(places, today);
   const guides = guidesFor(lang);
@@ -140,6 +147,12 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
               </div>
             )}
           </div>
+          {soon.map((s) => (
+            <p key={s.slug} data-reveal="up" className="mt-12 max-w-[60ch] text-lead leading-snug">
+              {s.text[lang]}{' '}
+              <Link href={h(`/evento/${s.slug}`)} className="underline decoration-1 underline-offset-4 hover:decoration-2">{s.link[lang]}</Link>
+            </p>
+          ))}
         </section>
       )}
 

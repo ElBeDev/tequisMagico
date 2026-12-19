@@ -432,7 +432,7 @@ export const GUIDES_EN: Guide[] = [
         title: 'Harvests and the festival',
         paragraphs: [
           'The vendimia, the harvest festival, runs from July to September: each vineyard sets its own date, with grape stomping, music and food, and almost always a separate ticket. In 2026 the calendar ran from early June to mid-September.',
-          'In May and June, the [Festival Internacional del Arte, Queso y Vino](/en/events) brings wineries and cheesemakers together in town, with free admission. It is the easiest way to try many of them in a single afternoon.',
+          'In May and June, the [Festival Internacional del Arte, Queso y Vino](/evento/feria-nacional-del-queso-y-vino) brings wineries and cheesemakers together in town, with free admission. The 2027 dates have not been announced yet. It is the easiest way to try many of them in a single afternoon.',
         ],
       },
     ],

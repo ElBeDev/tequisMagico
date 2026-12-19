@@ -103,6 +103,7 @@ export type TequisEvent = {
   isFeatured: boolean;
   organizerName: string | null;
   organizerContact: string | null;
+  updatedAt: string;
 };
 
 // Mismo orden, nombres y colores que `PlaceCategory` en ModelsPlaceCategory.swift.
@@ -482,6 +483,7 @@ export async function getEvents(lang: Lang = 'es'): Promise<TequisEvent[]> {
     isFeatured: !!e.is_featured,
     organizerName: e.organizer_name || null,
     organizerContact: e.organizer_contact || null,
+    updatedAt: e.updated_at,
   }));
   assignSlugs([...events].sort((a, b) => a.id.localeCompare(b.id)), (e) => e.title);
   return lang === 'en' ? events.map(eventToEnglish) : events;
