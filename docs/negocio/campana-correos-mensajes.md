@@ -2419,3 +2419,273 @@ Para quien tenga página web, el código del enlace:
 ```
 
 Anotar en la bitácora quién lo puso y dónde (columna "Respuesta"), para medir cuántos enlaces se consiguen.
+
+## Enlaces desde otros sitios (19 dic 2026)
+
+Para conseguir enlaces a la guía (G1 de [`plan-crecimiento-2026-12.md`](../web/plan-crecimiento-2026-12.md)). Sustituye al correo a medios del 8 dic, que nunca salió. Contactos tomados de la página de cada uno. **Sin mandar hasta el sí del dueño.** Los medios y Turismo no llevan oferta de páginas; los negocios tampoco: solo se les pide revisar su ficha y el enlace.
+
+### Enlace: Diario de Querétaro
+
+- Para: tuopinion@diariodequeretaro.com.mx
+- Asunto: Qué hay cada día en la Villa Navideña de Tequisquiapan
+
+```
+Buen día:
+
+Si van a publicar algo de Tequisquiapan en estos días, les puede servir nuestra guía. Trae lo que hay en la Villa Navideña cada día hasta el 6 de enero y la noche del 31 en la plaza, con horarios y sedes del programa oficial del municipio:
+
+tequismagico.com/guias/navidad
+
+Pueden usar los datos en sus notas. Solo les pedimos citar a Tequis Mágico con el enlace. Si les falta algún dato, contesten este correo y lo buscamos.
+
+Saludos,
+Tequis Mágico
+hola@tequismagico.com
+```
+
+### Enlace: Rotativo de Querétaro
+
+- Para: editor@rotativo.com.mx
+- Asunto: Qué hay cada día en la Villa Navideña de Tequisquiapan
+
+```
+Buen día:
+
+Si van a publicar algo de Tequisquiapan en estos días, les puede servir nuestra guía. Trae lo que hay en la Villa Navideña cada día hasta el 6 de enero y la noche del 31 en la plaza, con horarios y sedes del programa oficial del municipio:
+
+tequismagico.com/guias/navidad
+
+Pueden usar los datos en sus notas. Solo les pedimos citar a Tequis Mágico con el enlace. Si les falta algún dato, contesten este correo y lo buscamos.
+
+Saludos,
+Tequis Mágico
+hola@tequismagico.com
+```
+
+### Enlace: Al Diálogo
+
+- Para: editores@aldialogo.mx
+- Asunto: Qué hay cada día en la Villa Navideña de Tequisquiapan
+
+```
+Buen día:
+
+Si van a publicar algo de Tequisquiapan en estos días, les puede servir nuestra guía. Trae lo que hay en la Villa Navideña cada día hasta el 6 de enero y la noche del 31 en la plaza, con horarios y sedes del programa oficial del municipio:
+
+tequismagico.com/guias/navidad
+
+Pueden usar los datos en sus notas. Solo les pedimos citar a Tequis Mágico con el enlace. Si les falta algún dato, contesten este correo y lo buscamos.
+
+Saludos,
+Tequis Mágico
+hola@tequismagico.com
+```
+
+### Enlace: Al Minuto
+
+- Para: amnoticiasqro@gmail.com
+- Asunto: Qué hay cada día en la Villa Navideña de Tequisquiapan
+
+```
+Buen día:
+
+Si van a publicar algo de Tequisquiapan en estos días, les puede servir nuestra guía. Trae lo que hay en la Villa Navideña cada día hasta el 6 de enero y la noche del 31 en la plaza, con horarios y sedes del programa oficial del municipio:
+
+tequismagico.com/guias/navidad
+
+Pueden usar los datos en sus notas. Solo les pedimos citar a Tequis Mágico con el enlace. Si les falta algún dato, contesten este correo y lo buscamos.
+
+Saludos,
+Tequis Mágico
+hola@tequismagico.com
+```
+
+### Enlace: Tiempo Libre Querétaro
+
+- Para: tiempolibreqro@gmail.com
+- Asunto: Qué hacer en Tequisquiapan este fin de semana
+
+```
+Buen día:
+
+Llevamos Tequis Mágico, una guía de Tequisquiapan. Tenemos una página que cada semana junta los eventos del pueblo, el clima y los lugares que abren sábado y domingo:
+
+tequismagico.com/este-fin-de-semana
+
+Y para estas fechas, lo que hay cada día en la Villa Navideña hasta el 6 de enero:
+
+tequismagico.com/guias/navidad
+
+Pueden usar los datos en su agenda. Solo les pedimos citar a Tequis Mágico con el enlace.
+
+Saludos,
+Tequis Mágico
+hola@tequismagico.com
+```
+
+### Enlace: Turismo de Tequisquiapan
+
+- Para: turismo@tequisquiapan.gob.mx
+- Asunto: Un enlace en tequis.travel a la guía Tequis Mágico
+
+```
+Buen día:
+
+Llevamos Tequis Mágico, una guía independiente de Tequisquiapan, en español y en inglés: tequismagico.com
+
+Publicamos el programa de la Villa Navideña día por día y los citamos a ustedes como fuente: tequismagico.com/evento/villa-navidena
+
+¿Podrían poner un enlace a la guía en tequis.travel? Al visitante le sirve para ver qué hay cerca y qué está abierto.
+
+Si algún dato del pueblo está mal o cambia el programa, contesten este correo y lo corregimos.
+
+Saludos,
+Tequis Mágico
+hola@tequismagico.com
+```
+
+### Enlace: Turismo de Querétaro
+
+- Para: conocequeretaro@gmail.com
+- Asunto: Guía de Tequisquiapan en español y en inglés
+
+```
+Buen día:
+
+Llevamos Tequis Mágico, una guía independiente de Tequisquiapan, en español y en inglés. Trae hospedaje, restaurantes, eventos y cómo llegar:
+
+tequismagico.com
+tequismagico.com/en
+
+¿Podrían agregar el enlace en lo que publican de Tequisquiapan en queretaro.travel? Si eso lo ve otra persona, ¿nos dicen a quién escribirle?
+
+Saludos,
+Tequis Mágico
+hola@tequismagico.com
+```
+
+### Enlace: Hotel Maridelfi
+
+- Para: reservaciones@hotelmaridelfi.mx
+- Asunto: Hotel Maridelfi en la guía Tequis Mágico
+
+```
+Buen día:
+
+Hotel Maridelfi ya sale en Tequis Mágico, una guía de Tequisquiapan en internet. Es gratis y esta es su página:
+
+tequismagico.com/lugar/hotel-maridelfi
+
+¿Nos ayudan a revisarla? Si algún dato está mal o prefieren otra foto, contesten este correo y lo cambiamos.
+
+Y si les gusta cómo quedó, ¿pueden poner el enlace en su página web? Puede decir “Encuéntranos en Tequis Mágico”. A sus huéspedes les sirve para ver qué hacer en el pueblo.
+
+Saludos,
+Tequis Mágico
+hola@tequismagico.com
+```
+
+### Enlace: Hotel Villa Antigua
+
+- Para: reservaciones@villa-antigua.com.mx
+- Asunto: Hotel Villa Antigua en la guía Tequis Mágico
+
+```
+Buen día:
+
+Hotel Villa Antigua ya sale en Tequis Mágico, una guía de Tequisquiapan en internet. Es gratis y esta es su página:
+
+tequismagico.com/lugar/hotel-villa-antigua
+
+¿Nos ayudan a revisarla? Si algún dato está mal o prefieren otra foto, contesten este correo y lo cambiamos.
+
+Y si les gusta cómo quedó, ¿pueden poner el enlace en su página web? Puede decir “Encuéntranos en Tequis Mágico”. A sus huéspedes les sirve para ver qué hacer en el pueblo.
+
+Saludos,
+Tequis Mágico
+hola@tequismagico.com
+```
+
+### Enlace: Villa Bugambilia
+
+- Para: villabugambiliatx@gmail.com
+- Asunto: Villa Bugambilia en la guía Tequis Mágico
+
+```
+Buen día:
+
+Villa Bugambilia ya sale en Tequis Mágico, una guía de Tequisquiapan en internet. Es gratis y esta es su página:
+
+tequismagico.com/lugar/villa-bugambilia
+
+¿Nos ayudan a revisarla? Si algún dato está mal o prefieren otra foto, contesten este correo y lo cambiamos.
+
+Y si les gusta cómo quedó, ¿pueden poner el enlace en su página web? Puede decir “Encuéntranos en Tequis Mágico”. A sus huéspedes les sirve para ver qué hacer en el pueblo.
+
+Saludos,
+Tequis Mágico
+hola@tequismagico.com
+```
+
+### Enlace: El Maravillas
+
+- Para: contacto@elmaravillas.com.mx
+- Asunto: El Maravillas en la guía Tequis Mágico
+
+```
+Buen día:
+
+El Maravillas ya sale en Tequis Mágico, una guía de Tequisquiapan en internet. Es gratis y esta es su página:
+
+tequismagico.com/lugar/el-maravillas
+
+¿Nos ayudan a revisarla? Si algún dato está mal o prefieren otra foto, contesten este correo y lo cambiamos.
+
+Y si les gusta cómo quedó, ¿pueden poner el enlace en su página web? Puede decir “Encuéntranos en Tequis Mágico”.
+
+Saludos,
+Tequis Mágico
+hola@tequismagico.com
+```
+
+### Enlace: Rincón Austriaco
+
+- Para: contacto@rinconaustriaco.com.mx
+- Asunto: Rincón Austriaco en la guía Tequis Mágico
+
+```
+Buen día:
+
+Rincón Austriaco ya sale en Tequis Mágico, una guía de Tequisquiapan en internet. Es gratis y esta es su página:
+
+tequismagico.com/lugar/rincon-austriaco
+
+¿Nos ayudan a revisarla? Si algún dato está mal o prefieren otra foto, contesten este correo y lo cambiamos.
+
+Y si les gusta cómo quedó, ¿pueden poner el enlace en su página web? Puede decir “Encuéntranos en Tequis Mágico”.
+
+Saludos,
+Tequis Mágico
+hola@tequismagico.com
+```
+
+### Enlace: Xayu
+
+- Para: xayurestaurante@gmail.com
+- Asunto: Xayu en la guía Tequis Mágico
+
+```
+Buen día:
+
+Xayu ya sale en Tequis Mágico, una guía de Tequisquiapan en internet. Es gratis y esta es su página:
+
+tequismagico.com/lugar/xayu
+
+¿Nos ayudan a revisarla? Si algún dato está mal o prefieren otra foto, contesten este correo y lo cambiamos.
+
+Y si les gusta cómo quedó, ¿pueden poner el enlace en su página web? Puede decir “Encuéntranos en Tequis Mágico”.
+
+Saludos,
+Tequis Mágico
+hola@tequismagico.com
+```

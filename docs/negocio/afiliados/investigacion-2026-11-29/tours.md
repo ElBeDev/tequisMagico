@@ -1,5 +1,7 @@
 # Tours concretos para enlazar desde Tequis (GetYourGuide, Civitatis, Viator, Yumping, tranvía)
 
+> **19 dic 2026:** Civitatis quitó el tour a las Grutas de Tolantongo (en inglés ya no existe; en español, sin fechas). Se quita de `/distancias` y queda el de GetYourGuide, activo a 3,350 MXN. Los otros 21 tours de Civitatis que enlazamos siguen con fechas. Su sitio responde 406 a `curl`: hay que revisarlo en el navegador, y no basta con que la página abra, hay que buscar el letrero "no tenemos fechas previstas".
+
 Investigación del **29 nov 2026**, para las páginas "Paseos de un día desde Tequis" y "Distancias desde Tequis" (plan: [`../../plan-transporte-y-afiliados.md`](../../plan-transporte-y-afiliados.md), sección 3.4). Sigue a [`../investigacion-2026-11/tours.md`](../investigacion-2026-11/tours.md) (28 nov).
 
 **Método.** GetYourGuide y Viator, en Chrome (pestaña propia): se abrió cada ficha y se leyó su itinerario, su precio y su calificación (datos estructurados de la página). Civitatis, con `WebFetch`. Todas las páginas se vieron el 29 nov 2026. No se reservó nada, no hubo registro y no se contactó a nadie.

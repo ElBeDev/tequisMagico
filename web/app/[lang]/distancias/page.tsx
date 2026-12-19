@@ -50,7 +50,6 @@ const C = {
         ],
         links: [
           { key: 'gyg-qro-tolantongo', platform: 'getyourguide', label: 'Tour a Tolantongo desde Querétaro' },
-          { key: 'civitatis-qro-tolantongo', platform: 'civitatis', label: 'Otro, con recogida en tu hotel de Querétaro' },
         ],
       },
       {
@@ -114,7 +113,6 @@ const C = {
         ],
         links: [
           { key: 'gyg-qro-tolantongo', platform: 'getyourguide', label: 'Tolantongo tour from Querétaro' },
-          { key: 'civitatis-qro-tolantongo-en', platform: 'civitatis', label: 'Another, with pickup at your Querétaro hotel' },
         ],
       },
       {
